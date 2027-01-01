@@ -1,0 +1,13 @@
+{
+  "name": "ItemQueue",
+  "author": "Shmos",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Two artifacts: queue up the items you want before the run, and have monster drops go straight into players' inventories in turns. Use either or both.",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2122",
+    "RiskofThunder-R2API_Core-5.3.0",
+    "RiskofThunder-R2API_ContentManagement-1.1.0",
+    "RiskofThunder-R2API_Language-1.1.0"
+  ]
+}

@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>ItemQueue</AssemblyName>
+    <RootNamespace>ItemQueue</RootNamespace>
+    <Version>1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>CS0618;CS0612</NoWarn>
+    <PathMap>$(MSBuildProjectDirectory)=ItemQueue</PathMap>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <M Condition="'$(M)' == ''">E:\SteamLibrary\steamapps\common\Risk of Rain 2\Risk of Rain 2_Data\Managed</M>
+    <B Condition="'$(B)' == ''">$(APPDATA)\r2modmanPlus-local\RiskOfRain2\profiles\Shmos\BepInEx</B>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+    <EmbeddedResource Include="assets\*.png" LogicalName="%(Filename)%(Extension)" />
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.3" PrivateAssets="all" />
+    <Reference Include="$(M)\RoR2.dll" Private="false" Publicize="true" />
+    <Reference Include="$(M)\HG*.dll;$(M)\LegacyResourcesAPI.dll;$(M)\com.unity.multiplayer-hlapi.Runtime.dll;$(M)\Unity.Addressables.dll;$(M)\Unity.ResourceManager.dll;$(M)\Zio.dll;$(M)\Rewired_Core.dll;$(M)\Unity.TextMeshPro.dll;$(M)\UnityEngine.dll;$(M)\UnityEngine.CoreModule.dll;$(M)\UnityEngine.InputLegacyModule.dll;$(M)\UnityEngine.ImageConversionModule.dll;$(M)\UnityEngine.PhysicsModule.dll;$(M)\UnityEngine.UI.dll;$(M)\UnityEngine.UIModule.dll;$(M)\UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="$(B)\core\BepInEx.dll;$(B)\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(B)\plugins\RiskofThunder-R2API_Core\R2API.Core\R2API.Core.dll;$(B)\plugins\RiskofThunder-R2API_ContentManagement\R2API.ContentManagement\R2API.ContentManagement.dll;$(B)\plugins\RiskofThunder-R2API_Language\R2API.Language\R2API.Language.dll" Private="false" />
+    <Reference Include="$(B)\plugins\KingEnderBrine-ProperSave\ProperSave\ProperSave.dll" Private="false" />
+  </ItemGroup>
+</Project>
