@@ -1,0 +1,10 @@
+{
+  "name": "DpsMeter",
+  "author": "Shmos",
+  "version_number": "1.1.0",
+  "website_url": "",
+  "description": "Live DPS for everyone in the lobby, in the game's own HUD style. Client-side: only you need it.",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2122"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+    "name": "Menagerie",
+    "version_number": "0.1.0",
+    "website_url": "",
+    "description": "A new survivor: a courier with a blaster and a bracer that turns them into eight very different creatures, or whatever they last scanned.",
+    "dependencies": [
+        "bbepis-BepInExPack-5.4.2122",
+        "RiskofThunder-R2API_Core-5.3.0",
+        "RiskofThunder-R2API_ContentManagement-1.1.0",
+        "RiskofThunder-R2API_Language-1.1.0",
+        "RiskofThunder-R2API_Prefab-1.1.1",
+        "RiskofThunder-R2API_RecalculateStats-1.7.0",
+        "RiskofThunder-R2API_Skins-1.4.14"
+    ]
+}

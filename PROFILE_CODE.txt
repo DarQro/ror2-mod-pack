@@ -1,0 +1,2 @@
+﻿# Paste the r2modman profile code here (Shmos profile), then commit.
+# Until this line is replaced with a code, friends can't import the Thunderstore mods.

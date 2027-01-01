@@ -1,21 +1,21 @@
-﻿# Ashmane setup for Risk of Rain 2 / r2modman
-# Adds the Ashmane mod to one of your r2modman profiles.
+﻿# Shmos mod setup for Risk of Rain 2 / r2modman
+# Installs the Shmos mods in this folder (mods\) into one of your r2modman profiles.
 #
 # Run it: right-click setup.ps1 > Run with PowerShell
 # Or:     powershell -ExecutionPolicy Bypass -File setup.ps1
 #
-# Before running: install r2modman, select Risk of Rain 2, and import
-# r2modman-exports\Shmos.r2z as a profile (Profiles > Import) so the dependencies are there.
+# Before running: install r2modman, select Risk of Rain 2, and import the profile code
+# from PROFILE_CODE.txt (see SHARING-GUIDE.md). Those Thunderstore mods are the dependencies.
 
 $ErrorActionPreference = 'Stop'
-$Host.UI.RawUI.WindowTitle = 'Ashmane setup'
+$Host.UI.RawUI.WindowTitle = 'Shmos mod setup'
 
 # ---------- helpers ----------
 function Write-Banner {
     Clear-Host
     Write-Host ''
     Write-Host '   ╔══════════════════════════════════════════════╗' -ForegroundColor DarkMagenta
-    Write-Host '   ║           ASHMANE  ·  1.2.0  setup           ║' -ForegroundColor Magenta
+    Write-Host '   ║            SHMOS MODS  ·  setup              ║' -ForegroundColor Magenta
     Write-Host '   ╚══════════════════════════════════════════════╝' -ForegroundColor DarkMagenta
     Write-Host ''
 }
@@ -34,30 +34,39 @@ function Get-PluginFolders($profileDir) {
     if (Test-Path $plugins) { Get-ChildItem $plugins -Directory } else { @() }
 }
 
-function Get-InstalledAshmane($profileDir) {
-    $dir = Get-PluginFolders $profileDir | Where-Object { $_.Name -like '*Ashmane*' } | Select-Object -First 1
-    if ($dir) { return $dir.FullName }
-    return $null
+function Get-ModVersion($modDir) {
+    $manifest = Join-Path $modDir 'manifest.json'
+    if (Test-Path $manifest) { return (Get-Content $manifest -Raw | ConvertFrom-Json).version_number }
+    return '?'
 }
 
 # ---------- setup ----------
 $root = $PSScriptRoot
-$ashmaneDir = Join-Path $root 'Ashmane-1.2.0'
-$ashmaneDll = Join-Path $ashmaneDir 'Ashmane.dll'
+$modsDir = Join-Path $root 'mods'
 $profilesDir = Join-Path $env:APPDATA 'r2modmanPlus-local\RiskOfRain2\profiles'
 $requiredDeps = @(
-    @{ Name = 'BepInExPack';      Pattern = '*BepInExPack*' },
-    @{ Name = 'R2API';            Pattern = '*R2API_Core*' },
-    @{ Name = 'Risk of Options';  Pattern = '*Risk_Of_Options*' }
+    @{ Name = 'BepInExPack';     Pattern = '*BepInExPack*' },
+    @{ Name = 'R2API';           Pattern = '*R2API_Core*' },
+    @{ Name = 'Risk of Options'; Pattern = '*Risk_Of_Options*' }
 )
 
 Write-Banner
 
-if (-not (Test-Path $ashmaneDll)) {
-    Write-Fail "Can't find Ashmane.dll in $ashmaneDir."
+$mods = @()
+if (Test-Path $modsDir) {
+    $mods = @(Get-ChildItem $modsDir -Directory | Sort-Object Name | ForEach-Object {
+        [pscustomobject]@{ Name = $_.Name; Path = $_.FullName; Version = (Get-ModVersion $_.FullName) }
+    })
+}
+if ($mods.Count -eq 0) {
+    Write-Fail "No mods found in $modsDir."
     Write-Step 'Make sure you downloaded the whole folder, not just this script.'
     Pause-Exit 1
 }
+
+Write-Step 'These mods will be installed:'
+foreach ($m in $mods) { Write-Host ('    • {0}  v{1}' -f $m.Name, $m.Version) -ForegroundColor White }
+Write-Host ''
 
 if (-not (Test-Path $profilesDir)) {
     Write-Fail 'r2modman does not appear to be set up on this computer yet.'
@@ -70,20 +79,19 @@ if (-not (Test-Path $profilesDir)) {
 $profileNames = @(Get-ChildItem $profilesDir -Directory | Select-Object -ExpandProperty Name | Sort-Object)
 if ($profileNames.Count -eq 0) {
     Write-Fail 'You have no r2modman profiles yet.'
-    Write-Step 'In r2modman: Profiles > Import, then pick r2modman-exports\Shmos.r2z.'
+    Write-Step 'Import the profile code from PROFILE_CODE.txt first (see SHARING-GUIDE.md), then run this again.'
     Pause-Exit 1
 }
 
 # ---------- pick a profile ----------
-Write-Step 'Which profile should Ashmane go into?'
+Write-Step 'Which profile should the mods go into?'
 Write-Host ''
 for ($i = 0; $i -lt $profileNames.Count; $i++) {
     $pDir = Join-Path $profilesDir $profileNames[$i]
-    $mods = (Get-PluginFolders $pDir).Count
-    $existing = Get-InstalledAshmane $pDir
-    $status = if ($existing) { 'Ashmane already installed' } else { 'no Ashmane yet' }
+    $plugins = Get-PluginFolders $pDir
+    $installed = @($mods | Where-Object { $plugins.Name -contains "$($_.Name)" }).Count
     Write-Host ('    [{0}] {1}' -f ($i + 1), $profileNames[$i]) -NoNewline -ForegroundColor White
-    Write-Host ('   {0} mod folders, {1}' -f $mods, $status) -ForegroundColor DarkGray
+    Write-Host ('   {0} mod folders, {1} of {2} Shmos mods already in' -f $plugins.Count, $installed, $mods.Count) -ForegroundColor DarkGray
 }
 Write-Host ''
 
@@ -100,7 +108,7 @@ while ($null -eq $choice) {
 }
 
 $profileDir = Join-Path $profilesDir $choice
-$target = Join-Path $profileDir 'BepInEx\plugins\Shmos-Ashmane'
+$pluginsDir = Join-Path $profileDir 'BepInEx\plugins'
 
 if (-not (Test-Path (Join-Path $profileDir 'BepInEx'))) {
     Write-Fail "Profile '$choice' has no BepInEx folder, so it doesn't look like a modded profile."
@@ -112,33 +120,38 @@ if (-not (Test-Path (Join-Path $profileDir 'BepInEx'))) {
 Write-Host ''
 Write-Step "Checking dependencies in '$choice'..."
 $missing = @()
+$plugins = Get-PluginFolders $profileDir
 foreach ($dep in $requiredDeps) {
-    $found = Get-PluginFolders $profileDir | Where-Object { $_.Name -like $dep.Pattern } | Select-Object -First 1
-    if ($found) { Write-Ok $dep.Name } else { Write-Warn "$($dep.Name) is missing"; $missing += $dep.Name }
+    if ($plugins | Where-Object { $_.Name -like $dep.Pattern }) { Write-Ok $dep.Name }
+    else { Write-Warn "$($dep.Name) is missing"; $missing += $dep.Name }
 }
 if ($missing.Count -gt 0) {
     Write-Host ''
-    Write-Warn 'Ashmane needs these to run. Import Shmos.r2z into this profile, or install them from r2modman first.'
-    $go = (Read-Host '  Install Ashmane anyway? (y/N)').Trim()
+    Write-Warn 'The Shmos mods need these. Import the profile code from PROFILE_CODE.txt into this profile, or install them from r2modman first.'
+    $go = (Read-Host '  Install the mods anyway? (y/N)').Trim()
     if ($go -notmatch '^(y|yes)$') { Write-Step 'Cancelled. Nothing was changed.'; Pause-Exit 0 }
 }
 
 # ---------- install ----------
-$existing = Get-InstalledAshmane $profileDir
+$replacing = @($mods | Where-Object { Test-Path (Join-Path $pluginsDir $_.Name) })
 Write-Host ''
-if ($existing) {
-    Write-Warn "Ashmane is already in '$choice'. It will be replaced with version 1.2.0."
-    $replace = (Read-Host '  Replace it? (Y/n)').Trim()
+if ($replacing.Count -gt 0) {
+    Write-Warn "$($replacing.Count) of these are already in '$choice' and will be replaced with the versions here."
+    $replace = (Read-Host '  Replace them? (Y/n)').Trim()
     if ($replace -match '^(n|no)$') { Write-Step 'Cancelled. Nothing was changed.'; Pause-Exit 0 }
 }
 
-New-Item -ItemType Directory -Path $target -Force | Out-Null
-Copy-Item $ashmaneDll $target -Force
+foreach ($m in $mods) {
+    $target = Join-Path $pluginsDir $m.Name
+    New-Item -ItemType Directory -Path $target -Force | Out-Null
+    Copy-Item (Join-Path $m.Path '*') $target -Recurse -Force
+    Write-Ok ('{0}  v{1}' -f $m.Name, $m.Version)
+}
 
 Write-Host ''
 Write-Host '  ────────────────────────────────────────────' -ForegroundColor DarkMagenta
-Write-Ok "Ashmane 1.2.0 installed into '$choice'"
+Write-Ok "Installed $($mods.Count) mods into '$choice'"
 Write-Host ''
 Write-Step 'Next: open r2modman, select this profile, and press "Start modded".'
-Write-Step 'Everyone in your lobby needs Ashmane 1.2.0.'
+Write-Step 'Everyone in your lobby needs the same mod versions.'
 Pause-Exit 0

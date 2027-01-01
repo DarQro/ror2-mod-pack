@@ -1,0 +1,12 @@
+{
+  "name": "RunKeeper",
+  "author": "Shmos",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Rejoin a multiplayer run after a disconnect with your character, items and place, and keep saved runs you can load later, even if someone is missing.",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2122",
+    "RiskofThunder-R2API_Core-5.3.0",
+    "KingEnderBrine-ProperSave-3.1.5"
+  ]
+}
