@@ -23,7 +23,7 @@ Everyone in a multiplayer lobby needs the mod.
 | Follower | Who comes out first: **Vanguard**, **Arcanist** or **Nightstalker** |
 | Passive | **Growing Legend** (every kill makes them bigger and stronger) or **Loyal Bodyguard** (they take 40% of your damage) |
 | Detonation | **Corpse Burst** (kills explode, and can chain) or **Soul Nova** (a pulse around you both every 4 seconds) |
-| Primary | **Spirit Bolt** or **Wisp Swarm**. Both send your follower after whatever you hit. |
+| Primary | **Spirit Bolt**, or **Wisp Swarm** (three homing wisps; hold to charge a beam). Both send your follower after whatever you hit. |
 | Secondary | **Signature** (see below) or **Vanquish** (they strike where you aim) |
 | Utility | **Switch** to the next follower |
 | Special | **Cataclysm** (see below) or **All Hands** (all three fight at once for 8 seconds, 30 s cooldown) |

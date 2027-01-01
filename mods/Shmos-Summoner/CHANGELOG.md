@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1
+
+- Wisp Swarm sends out three small magic missiles. Hold the button to charge a long beam that goes through enemies.
+- Spirit Bolt and Wisp Swarm no longer fire far too fast while the button is held.
+- Wisps and the Arcanist's bolts no longer laugh.
+
 ## 2.0.0
 
 - Renamed from Luminary to Summoner.
