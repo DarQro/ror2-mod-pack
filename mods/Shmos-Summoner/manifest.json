@@ -1,8 +1,8 @@
 {
-    "name": "Luminary",
-    "version_number": "1.0.0",
+    "name": "Summoner",
+    "version_number": "2.0.0",
     "website_url": "",
-    "description": "A new survivor who cannot fight. Hire a mercenary, empower them, and let your items proc from everything they hit. Adds 14 items and 2 equipment.",
+    "description": "A wizard with three champions: a knight, a mage and a hunter. Swap them mid-fight while they use all of your items. Adds 14 items and 2 equipment.",
     "dependencies": [
         "bbepis-BepInExPack-5.4.2122",
         "RiskofThunder-R2API_Core-5.3.0",
