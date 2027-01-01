@@ -1,0 +1,66 @@
+{
+ "mouth": {
+  "bone": "head",
+  "offset": [
+   0.0,
+   -0.12,
+   0.408
+  ]
+ },
+ "eye_l": {
+  "bone": "head",
+  "offset": [
+   -0.1056,
+   0.054,
+   0.24
+  ]
+ },
+ "eye_r": {
+  "bone": "head",
+  "offset": [
+   0.1056,
+   0.054,
+   0.24
+  ]
+ },
+ "tail_tip": {
+  "bone": "tail6",
+  "offset": [
+   0.0,
+   0.28,
+   -0.42
+  ]
+ },
+ "mane_center": {
+  "bone": "neck1",
+  "offset": [
+   0.0,
+   0.15,
+   0.04
+  ]
+ },
+ "paw_fl": {
+  "bone": "paw_fl",
+  "offset": [
+   0.0,
+   -0.045,
+   0.14
+  ]
+ },
+ "paw_fr": {
+  "bone": "paw_fr",
+  "offset": [
+   0.0,
+   -0.045,
+   0.14
+  ]
+ },
+ "chest_core": {
+  "bone": "chest",
+  "offset": [
+   0.0,
+   -0.1,
+   0.28
+  ]
+ }
+}

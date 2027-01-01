@@ -1,0 +1,4393 @@
+- manifestVersion: 1
+  name: RiskofThunder-RoR2BepInExPack
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/RoR2BepInExPack/
+  displayName: RoR2BepInExPack
+  description: Simplify the modding ecosystem of Risk of Rain 2, making it easier
+    for modders to create and maintain their mods while preventing harmful bugs.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553623965
+  loaders: []
+  dependencies: []
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 26
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-RoR2BepInExPack\icon.png
+- manifestVersion: 1
+  name: tsuyoikenko-Seamstress
+  authorName: tsuyoikenko
+  websiteUrl: https://thunderstore.io/package/tsuyoikenko/Seamstress/
+  displayName: Seamstress
+  description: Adds the Seamstress.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624006
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_TempVisualEffect-1.0.3
+    - RiskofThunder-R2API_Dot-1.0.3
+    - RiskofThunder-R2API_Orb-1.0.1
+    - RiskofThunder-R2API_Networking-1.0.3
+    - RiskofThunder-HookGenPatcher-1.2.5
+    - RiskofThunder-R2API_Core-5.1.5
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_RecalculateStats-1.5.0
+    - RiskofThunder-R2API_DamageType-1.1.5
+    - RiskofThunder-R2API_Skins-1.2.0
+    - RiskofThunder-RoR2BepInExPack-1.26.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 4
+    patch: 7
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\tsuyoikenko-Seamstress\icon.png
+- manifestVersion: 1
+  name: Dragonyck-ImprovedUI
+  authorName: Dragonyck
+  websiteUrl: https://thunderstore.io/package/Dragonyck/ImprovedUI/
+  displayName: ImprovedUI
+  description: Adds full item descriptions, scrollable Command panel, as well as a
+    pause, DPS meter, survivor stats, item counters, buff timer, fully
+    configurable.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624025
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Dragonyck-ImprovedUI\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Stages
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Stages/
+  displayName: R2API_Stages
+  description: API for Stage creation
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624112
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Stages\icon.png
+- manifestVersion: 1
+  name: JaceDaDorito-LocationsOfPrecipitation
+  authorName: JaceDaDorito
+  websiteUrl: https://thunderstore.io/package/JaceDaDorito/LocationsOfPrecipitation/
+  displayName: LocationsOfPrecipitation
+  description: A utils mod that features editor and runtime tools I use for making stages!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624140
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\JaceDaDorito-LocationsOfPrecipitation\icon.png
+- manifestVersion: 1
+  name: viliger-Catacombs
+  authorName: viliger
+  websiteUrl: https://thunderstore.io/package/viliger/Catacombs/
+  displayName: Catacombs
+  description: Ancient Lemurian burial ground. It was a mistake to crashland here...
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624168
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Director-2.3.2
+    - RiskofThunder-R2API_Sound-1.0.3
+    - JaceDaDorito-LocationsOfPrecipitation-1.1.2
+    - viliger-RegisterCommandChest-1.0.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\viliger-Catacombs\icon.png
+- manifestVersion: 1
+  name: Groove_Salad-DesolateReef
+  authorName: Groove_Salad
+  websiteUrl: https://thunderstore.io/package/Groove_Salad/DesolateReef/
+  displayName: DesolateReef
+  description: Adds DESOLATE REEF, a stage 2 that looks suspiciously like Void
+    Locus. Also removes Void Locus.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624238
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Prefab-1.0.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Groove_Salad-DesolateReef\icon.png
+- manifestVersion: 1
+  name: PlasmaCore3-Forgotten_Relics
+  authorName: PlasmaCore3
+  websiteUrl: https://thunderstore.io/package/PlasmaCore3/Forgotten_Relics/
+  displayName: Forgotten_Relics
+  description: Realms left to time. A content pack focused on maps and monsters
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624278
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2103
+    - RiskofThunder-R2API_Networking-1.0.0
+    - RiskofThunder-R2API_Prefab-1.0.0
+    - RiskofThunder-R2API_Sound-1.0.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 30
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\PlasmaCore3-Forgotten_Relics\icon.png
+- manifestVersion: 1
+  name: Bubbet-ZioConfigFile
+  authorName: Bubbet
+  websiteUrl: https://thunderstore.io/package/Bubbet/ZioConfigFile/
+  displayName: ZioConfigFile
+  description: ConfigFile but it uses Zio, which means it can do steam cloud.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624379
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.19
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Bubbet-ZioConfigFile\icon.png
+- manifestVersion: 1
+  name: Bubbet-ZioRiskOfOptions
+  authorName: Bubbet
+  websiteUrl: https://thunderstore.io/package/Bubbet/ZioRiskOfOptions/
+  displayName: ZioRiskOfOptions
+  description: Risk of Options support for Zio Config File
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624518
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1902
+    - Bubbet-ZioConfigFile-1.0.0
+    - Rune580-Risk_Of_Options-2.5.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Bubbet-ZioRiskOfOptions\icon.png
+- manifestVersion: 1
+  name: Dreams-LightDreamerSkin
+  authorName: Dreams
+  websiteUrl: https://thunderstore.io/package/Dreams/LightDreamerSkin/
+  displayName: LightDreamerSkin
+  description: The first Skin I managed to create from an idea and wanted to share
+    with whoever likes the Void Theme and wants to explore it with different
+    Characters.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624580
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2103
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Dreams-LightDreamerSkin\icon.png
+- manifestVersion: 1
+  name: Dreams-VoidDreamerVFSKIN
+  authorName: Dreams
+  websiteUrl: https://thunderstore.io/package/Dreams/VoidDreamerVFSKIN/
+  displayName: VoidDreamerVFSKIN
+  description: The first Skin I managed to create from an idea and wanted to share
+    with whoever likes the Void Theme and wants to explore it with different
+    Characters.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624636
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2103
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Dreams-VoidDreamerVFSKIN\icon.png
+- manifestVersion: 1
+  name: Moffein-Bandit_Dynamite_Toss
+  authorName: Moffein
+  websiteUrl: https://thunderstore.io/package/Moffein/Bandit_Dynamite_Toss/
+  displayName: Bandit_Dynamite_Toss
+  description: Adds Bandit's classic Dynamite Toss from RoR1 as an alt skill.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624683
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_DamageType-1.1.1
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_ContentManagement-1.0.5
+    - RiskofThunder-R2API_Core-5.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Moffein-Bandit_Dynamite_Toss\icon.png
+- manifestVersion: 1
+  name: KrononConspirator-Bulwark_Enforcer
+  authorName: KrononConspirator
+  websiteUrl: https://thunderstore.io/package/KrononConspirator/Bulwark_Enforcer/
+  displayName: Bulwark_Enforcer
+  description: The strongest bulwark of authority, the Truth Incarnate
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624720
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - tristanmcpherson-R2API-4.3.2
+    - KingEnderBrine-LobbySkinsFix-1.2.0
+    - EnforcerGang-Enforcer-3.3.9
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\KrononConspirator-Bulwark_Enforcer\icon.png
+- manifestVersion: 1
+  name: Slipskip-CutMandoSkin
+  authorName: Slipskip
+  websiteUrl: https://thunderstore.io/package/Slipskip/CutMandoSkin/
+  displayName: CutMandoSkin
+  description: The Cut Commando Skin Helot
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624756
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+    - tristanmcpherson-R2API-4.3.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Slipskip-CutMandoSkin\icon.png
+- manifestVersion: 1
+  name: Catsune-Voidbound_Railgunner_Skin
+  authorName: Catsune
+  websiteUrl: https://thunderstore.io/package/Catsune/Voidbound_Railgunner_Skin/
+  displayName: Voidbound_Railgunner_Skin
+  description: My first pass at a void-themed skin for railgunner
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624795
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1903
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Catsune-Voidbound_Railgunner_Skin\icon.png
+- manifestVersion: 1
+  name: tsuyoikenko-Scout
+  authorName: tsuyoikenko
+  websiteUrl: https://thunderstore.io/package/tsuyoikenko/Scout/
+  displayName: Scout
+  description: Adds the Scout, a speedy survivor that combos his trusty bat and scattergun.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624844
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_TempVisualEffect-1.0.2
+    - RiskofThunder-R2API_Dot-1.0.1
+    - RiskofThunder-R2API_Orb-1.0.1
+    - RiskofThunder-R2API_Networking-1.0.2
+    - RiskofThunder-HookGenPatcher-1.2.4
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - RiskofThunder-R2API_DamageType-1.1.1
+    - RiskofThunder-RoR2BepInExPack-1.19.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 0
+    minor: 9
+    patch: 6
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\tsuyoikenko-Scout\icon.png
+- manifestVersion: 1
+  name: duckduckgreyduck-ChillRework
+  authorName: duckduckgreyduck
+  websiteUrl: https://thunderstore.io/package/duckduckgreyduck/ChillRework/
+  displayName: ChillRework
+  description: Adds a new 'Chill' damage type for the 2R4R family of mods. Try
+    ArtificerExtended!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624882
+  loaders: []
+  dependencies:
+    - RiskofThunder-R2API_DamageType-1.0.4
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_ContentManagement-1.0.2
+    - RiskofThunder-R2API_RecalculateStats-1.2.0
+    - bbepis-BepInExPack-5.4.2113
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\duckduckgreyduck-ChillRework\icon.png
+- manifestVersion: 1
+  name: duckduckgreyduck-ArtificerExtended
+  authorName: duckduckgreyduck
+  websiteUrl: https://thunderstore.io/package/duckduckgreyduck/ArtificerExtended/
+  displayName: ArtificerExtended
+  description: Artificer Extended
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624919
+  loaders: []
+  dependencies:
+    - RiskOfBrainrot-JetHack-1.0.0
+    - RiskOfBrainrot-ChillRework-1.3.5
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Loadout-1.0.2
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Unlockable-1.0.2
+    - bbepis-BepInExPack-5.4.2116
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 3
+    minor: 8
+    patch: 5
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\duckduckgreyduck-ArtificerExtended\icon.png
+- manifestVersion: 1
+  name: HIFU-MandoGaming
+  authorName: HIFU
+  websiteUrl: https://thunderstore.io/package/HIFU/MandoGaming/
+  displayName: MandoGaming
+  description: Adds new skills to Commando. (1.4.0 - New Secondary, Unlocks)
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553624962
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2103
+    - RiskofThunder-R2API_Language-1.0.0
+    - RiskofThunder-R2API_Prefab-1.0.1
+    - RiskofThunder-R2API_ContentManagement-1.0.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 4
+    patch: 6
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\HIFU-MandoGaming\icon.png
+- manifestVersion: 1
+  name: Forced_Reassembly-SweepingBarrage
+  authorName: Forced_Reassembly
+  websiteUrl: https://thunderstore.io/package/Forced_Reassembly/SweepingBarrage/
+  displayName: SweepingBarrage
+  description: Adds Commando's unused Special ability, Sweeping Barrage back into
+    the game. Multiplayer Compatable
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625000
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Forced_Reassembly-SweepingBarrage\icon.png
+- manifestVersion: 1
+  name: Nuxlar-StickyGrenades
+  authorName: Nuxlar
+  websiteUrl: https://thunderstore.io/package/Nuxlar/StickyGrenades/
+  displayName: StickyGrenades
+  description: Adds a sticky grenade skill to Commando
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625043
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2111
+    - RiskofThunder-HookGenPatcher-1.2.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Nuxlar-StickyGrenades\icon.png
+- manifestVersion: 1
+  name: TailLover-DinoMulT
+  authorName: TailLover
+  websiteUrl: https://thunderstore.io/package/TailLover/DinoMulT/
+  displayName: DinoMulT
+  description: Mul-T skin changing his base colours, and replacing his head and
+    adding a mechanical tail - has physics
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625086
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.3.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\TailLover-DinoMulT\icon.png
+- manifestVersion: 1
+  name: KrononConspirator-SW_Anakin_Merc
+  authorName: KrononConspirator
+  websiteUrl: https://thunderstore.io/package/KrononConspirator/SW_Anakin_Merc/
+  displayName: SW_Anakin_Merc
+  description: "'You underestimate my power!'"
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625131
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - tristanmcpherson-R2API-4.3.2
+    - KingEnderBrine-LobbySkinsFix-1.2.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\KrononConspirator-SW_Anakin_Merc\icon.png
+- manifestVersion: 1
+  name: EmperorKermit-PlagueBandit
+  authorName: EmperorKermit
+  websiteUrl: https://thunderstore.io/package/EmperorKermit/PlagueBandit/
+  displayName: PlagueBandit
+  description: Plague Doctor Skin for the Bandit
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625179
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - tristanmcpherson-R2API-4.3.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\EmperorKermit-PlagueBandit\icon.png
+- manifestVersion: 1
+  name: Necrofearfire-Helldiver_Captain
+  authorName: Necrofearfire
+  websiteUrl: https://thunderstore.io/package/Necrofearfire/Helldiver_Captain/
+  displayName: Helldiver_Captain
+  description: Bring Freedom and Liberty to Risk of Rain 2. For Super Earth!
+    Captain skin inspired by Helldivers from the game Helldivers 2.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625222
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2102
+    - tristanmcpherson-R2API-4.4.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Necrofearfire-Helldiver_Captain\icon.png
+- manifestVersion: 1
+  name: Wolfo-WolfoQualityOfLife
+  authorName: Wolfo
+  websiteUrl: https://thunderstore.io/package/Wolfo/WolfoQualityOfLife/
+  displayName: WolfoQualityOfLife
+  description: Gives Merc Skins, Blight Acrid colored effects. Adds a lot of
+    information and visual Quality of Life. (This mod no longer affects game
+    play)
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625332
+  loaders: []
+  dependencies:
+    - Rune580-Risk_Of_Options-2.8.2
+    - tristanmcpherson-R2API-5.0.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 3
+    minor: 2
+    patch: 9
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Wolfo-WolfoQualityOfLife\icon.png
+- manifestVersion: 1
+  name: SussyBnuuy-Godzilla_Railgunner
+  authorName: SussyBnuuy
+  websiteUrl: https://thunderstore.io/package/SussyBnuuy/Godzilla_Railgunner/
+  displayName: Godzilla_Railgunner
+  description: A commissioned skin mod that makes Railgunner look like Godzilla.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625418
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2103
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\SussyBnuuy-Godzilla_Railgunner\icon.png
+- manifestVersion: 1
+  name: MelonGoonsquad-Cheese_Acrid_Skin
+  authorName: MelonGoonsquad
+  websiteUrl: https://thunderstore.io/package/MelonGoonsquad/Cheese_Acrid_Skin/
+  displayName: Cheese_Acrid_Skin
+  description: Adds a cheese skin for the Acrid survivor
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625474
+  loaders: []
+  dependencies:
+    - KingEnderBrine-LobbySkinsFix-1.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\MelonGoonsquad-Cheese_Acrid_Skin\icon.png
+- manifestVersion: 1
+  name: dotflare-LostThroughTimeSkinPack
+  authorName: dotflare
+  websiteUrl: https://thunderstore.io/package/dotflare/LostThroughTimeSkinPack/
+  displayName: LostThroughTimeSkinPack
+  description: Guess who's back, back again
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625563
+  loaders: []
+  dependencies:
+    - tristanmcpherson-R2API-4.3.2
+    - KingEnderBrine-LobbySkinsFix-1.2.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\dotflare-LostThroughTimeSkinPack\icon.png
+- manifestVersion: 1
+  name: FantomAs-BlackHole_Commando
+  authorName: FantomAs
+  websiteUrl: https://thunderstore.io/package/FantomAs/BlackHole_Commando/
+  displayName: BlackHole_Commando
+  description: Add BlackHole skin to commando
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625615
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.3.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\FantomAs-BlackHole_Commando\icon.png
+- manifestVersion: 1
+  name: Stars_In_The_Sky-ChirrStorm2
+  authorName: Stars_In_The_Sky
+  websiteUrl: https://thunderstore.io/package/Stars_In_The_Sky/ChirrStorm2/
+  displayName: ChirrStorm2
+  description: A very buggy skin pack for our favorite friend maker!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625673
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1903
+    - TeamMoonstorm-Starstorm2-0.6.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Stars_In_The_Sky-ChirrStorm2\icon.png
+- manifestVersion: 1
+  name: NexusShield-FortyK_Commisar_Captain
+  authorName: NexusShield
+  websiteUrl: https://thunderstore.io/package/NexusShield/FortyK_Commisar_Captain/
+  displayName: FortyK_Commisar_Captain
+  description: A FortyK Commisar skin for captain
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625728
+  loaders: []
+  dependencies: []
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\NexusShield-FortyK_Commisar_Captain\icon.png
+- manifestVersion: 1
+  name: swuff-star-SafeTravelsInSkybox
+  authorName: swuff-star
+  websiteUrl: https://thunderstore.io/package/swuff-star/SafeTravelsInSkybox/
+  displayName: SafeTravelsInSkybox
+  description: Adds the UES Safe Travels in the sky while playing as Captain.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625783
+  loaders: []
+  dependencies:
+    - RiskofThunder-R2API_SceneAsset-1.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\swuff-star-SafeTravelsInSkybox\icon.png
+- manifestVersion: 1
+  name: VTeam-Captain_Abilities_Offworld
+  authorName: VTeam
+  websiteUrl: https://thunderstore.io/package/VTeam/Captain_Abilities_Offworld/
+  displayName: Captain_Abilities_Offworld
+  description: Allows the Captain to use his abilities offworld.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625841
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\VTeam-Captain_Abilities_Offworld\icon.png
+- manifestVersion: 1
+  name: HIFU-HIFUCommandoTweaks
+  authorName: HIFU
+  websiteUrl: https://thunderstore.io/package/HIFU/HIFUCommandoTweaks/
+  displayName: HIFUCommandoTweaks
+  description: Tweaks Commando to be more fun and makes default abilities
+    sidegrades, fixes some bugs.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625898
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Language-1.0.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\HIFU-HIFUCommandoTweaks\icon.png
+- manifestVersion: 1
+  name: Necrofearfire-CloneCmd
+  authorName: Necrofearfire
+  websiteUrl: https://thunderstore.io/package/Necrofearfire/CloneCmd/
+  displayName: CloneCmd
+  description: Commando joins the Clone Army with these Star Wars inspired skins.
+    Play as Captain Rex or Commander Cody.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553625957
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2102
+    - tristanmcpherson-R2API-4.4.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 5
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Necrofearfire-CloneCmd\icon.png
+- manifestVersion: 1
+  name: Wolfo-AegisRemovesBarrierDecay
+  authorName: Wolfo
+  websiteUrl: https://thunderstore.io/package/Wolfo/AegisRemovesBarrierDecay/
+  displayName: AegisRemovesBarrierDecay
+  description: If you have Aegis, barrier no longer decays over time. A simple
+    suitable buff.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626014
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+    - RiskofThunder-R2API_Language-1.0.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Wolfo-AegisRemovesBarrierDecay\icon.png
+- manifestVersion: 1
+  name: EnforcerGang-Pilot
+  authorName: EnforcerGang
+  websiteUrl: https://thunderstore.io/package/EnforcerGang/Pilot/
+  displayName: Pilot
+  description: BETA RELEASE. Adds the Pilot from Risk of Rain Returns.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626079
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_DamageType-1.1.4
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - RiskofThunder-R2API_ContentManagement-1.0.5
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_ProcType-1.0.1
+    - Smooth_Salad-ShaderSwapper-1.0.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 0
+    minor: 4
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\EnforcerGang-Pilot\icon.png
+- manifestVersion: 1
+  name: wildbook-TooManyFriends
+  authorName: wildbook
+  websiteUrl: https://thunderstore.io/package/wildbook/TooManyFriends/
+  displayName: TooManyFriends
+  description: Ever felt like 4 players wasn't enough?
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626157
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1902
+    - tristanmcpherson-R2API-4.0.11
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\wildbook-TooManyFriends\icon.png
+- manifestVersion: 1
+  name: Moffein-FixGenesisLoopConsoleSpam
+  authorName: Moffein
+  websiteUrl: https://thunderstore.io/package/Moffein/FixGenesisLoopConsoleSpam/
+  displayName: FixGenesisLoopConsoleSpam
+  description: Fixes console spam from Genesis Loop when playing with certain
+    custom skins and survivors. Client-side and Vanilla-compatible!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626235
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-HookGenPatcher-1.2.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Moffein-FixGenesisLoopConsoleSpam\icon.png
+- manifestVersion: 1
+  name: Smooth_Salad-ShaderSwapper
+  authorName: Smooth_Salad
+  websiteUrl: https://thunderstore.io/package/Smooth_Salad/ShaderSwapper/
+  displayName: ShaderSwapper
+  description: A lightweight library for upgrading stubbed shaders to actual
+    shaders at runtime.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626303
+  loaders: []
+  dependencies: []
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Smooth_Salad-ShaderSwapper\icon.png
+- manifestVersion: 1
+  name: rob_gaming-Driver
+  authorName: rob_gaming
+  websiteUrl: https://thunderstore.io/package/rob_gaming/Driver/
+  displayName: Driver
+  description: Adds the Driver, a mostly grounded survivor focused on simple
+    gunplay. Back from getting milk!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626431
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.5
+    - RiskofThunder-R2API_ContentManagement-1.0.8
+    - RiskofThunder-R2API_Core-5.1.5
+    - RiskofThunder-R2API_DamageType-1.1.7
+    - RiskofThunder-R2API_Dot-1.0.3
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Networking-1.0.3
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_RecalculateStats-1.5.0
+    - RiskofThunder-R2API_Skins-1.2.0
+    - RiskofThunder-R2API_Sound-1.0.3
+    - KingEnderBrine-ScrollableLobbyUI-1.9.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\rob_gaming-Driver\icon.png
+- manifestVersion: 1
+  name: MagnusMagnuson-BiggerBazaar
+  authorName: MagnusMagnuson
+  websiteUrl: https://thunderstore.io/package/MagnusMagnuson/BiggerBazaar/
+  displayName: BiggerBazaar
+  description: Expands the Bazaar with random items that can be bought with money
+    you have left at the end of the stage (now lunar coins, too).
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626499
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2103
+    - tristanmcpherson-R2API-4.4.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 13
+    patch: 13
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\MagnusMagnuson-BiggerBazaar\icon.png
+- manifestVersion: 1
+  name: Felda-Actually_Faster
+  authorName: Felda
+  websiteUrl: https://thunderstore.io/package/Felda/Actually_Faster/
+  displayName: Actually_Faster
+  description: A mod that makes the printer, scrapper, chance shrine and cauldrons
+    go brrrrrt. This one actually works!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626562
+  loaders: []
+  dependencies: []
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Felda-Actually_Faster\icon.png
+- manifestVersion: 1
+  name: KingEnderBrine-ScrollableLobbyUI
+  authorName: KingEnderBrine
+  websiteUrl: https://thunderstore.io/package/KingEnderBrine/ScrollableLobbyUI/
+  displayName: ScrollableLobbyUI
+  description: Adds scrolling to lobby UI (skills, loadout, character select, difficulty)
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626634
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 9
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\KingEnderBrine-ScrollableLobbyUI\icon.png
+- manifestVersion: 1
+  name: EnforcerGang-MinerUnearthed
+  authorName: EnforcerGang
+  websiteUrl: https://thunderstore.io/package/EnforcerGang/MinerUnearthed/
+  displayName: MinerUnearthed
+  description: Adds the Miner from Risk of Rain 1. | translation updates
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626718
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Loadout-1.0.2
+    - RiskofThunder-R2API_Unlockable-1.0.2
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_DamageType-1.1.1
+    - RiskofThunder-R2API_Director-2.1.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 9
+    patch: 21
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\EnforcerGang-MinerUnearthed\icon.png
+- manifestVersion: 1
+  name: EnforcerGang-Rocket
+  authorName: EnforcerGang
+  websiteUrl: https://thunderstore.io/package/EnforcerGang/Rocket/
+  displayName: Rocket
+  description: Shoot feet, get kills. Multiplayer-compatible!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626825
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Core-5.1.5
+    - RiskofThunder-R2API_RecalculateStats-1.5.0
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Unlockable-1.0.2
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_DamageType-1.1.7
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\EnforcerGang-Rocket\icon.png
+- manifestVersion: 1
+  name: EnforcerGang-Enforcer
+  authorName: EnforcerGang
+  websiteUrl: https://thunderstore.io/package/EnforcerGang/Enforcer/
+  displayName: Enforcer
+  description: Adds the Enforcer from Risk of Rain 1 as a fully fleshed out
+    playable survivor.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553626946
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-R2API_Core-5.0.3
+    - RiskofThunder-R2API_Prefab-1.0.1
+    - RiskofThunder-R2API_RecalculateStats-1.0.0
+    - RiskofThunder-R2API_Director-1.0.0
+    - RiskofThunder-R2API_DamageType-1.0.0
+    - RiskofThunder-R2API_Language-1.0.0
+    - RiskofThunder-R2API_Sound-1.0.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 3
+    minor: 11
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\EnforcerGang-Enforcer\icon.png
+- manifestVersion: 1
+  name: marklow-HellfireCaptain
+  authorName: marklow
+  websiteUrl: https://thunderstore.io/package/marklow/HellfireCaptain/
+  displayName: HellfireCaptain
+  description: After investigating a mysterious message from Abyssal Depths,
+    Captain is forever changed. Now void compatible!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553627043
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1903
+    - tristanmcpherson-R2API-4.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\marklow-HellfireCaptain\icon.png
+- manifestVersion: 1
+  name: TheRealElysium-EmptyChestsBeGone
+  authorName: TheRealElysium
+  websiteUrl: https://thunderstore.io/package/TheRealElysium/EmptyChestsBeGone/
+  displayName: EmptyChestsBeGone
+  description: Removes empty lootables upon opening them.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553627135
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-1.3.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\TheRealElysium-EmptyChestsBeGone\icon.png
+- manifestVersion: 1
+  name: KingEnderBrine-LobbySkinsFix
+  authorName: KingEnderBrine
+  websiteUrl: https://thunderstore.io/package/KingEnderBrine/LobbySkinsFix/
+  displayName: LobbySkinsFix
+  description: Fixes issues with switching to modded skin and back to vanilla in lobby
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553627238
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2108
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\KingEnderBrine-LobbySkinsFix\icon.png
+- manifestVersion: 1
+  name: KrononConspirator-MadVeteran_Skinpack
+  authorName: KrononConspirator
+  websiteUrl: https://thunderstore.io/package/KrononConspirator/MadVeteran_Skinpack/
+  displayName: MadVeteran_Skinpack
+  description: Skinpack based on the concept or idea of a Meta Related to each and
+    (soon to be) every Survivor in RoR2.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553627342
+  loaders: []
+  dependencies:
+    - tristanmcpherson-R2API-4.3.2
+    - KingEnderBrine-LobbySkinsFix-1.2.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 4
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\KrononConspirator-MadVeteran_Skinpack\icon.png
+- manifestVersion: 1
+  name: Rune580-Risk_Of_Options
+  authorName: Rune580
+  websiteUrl: https://thunderstore.io/package/Rune580/Risk_Of_Options/
+  displayName: Risk_Of_Options
+  description: A convenient API for adding BepInEx ConfigEntry's to a option menu
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553627445
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 8
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Rune580-Risk_Of_Options\icon.png
+- manifestVersion: 1
+  name: Paladin_Alliance-PaladinMod
+  authorName: Paladin_Alliance
+  websiteUrl: https://thunderstore.io/package/Paladin_Alliance/PaladinMod/
+  displayName: PaladinMod
+  description: Adds Paladin, a fully fleshed out custom survivor | 2.0.0 animation overhaul
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553627557
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-R2API_Core-5.0.3
+    - RiskofThunder-R2API_Prefab-1.0.0
+    - RiskofThunder-R2API_Language-1.0.0
+    - RiskofThunder-R2API_Sound-1.0.0
+    - RiskofThunder-R2API_DamageType-1.0.0
+    - RiskofThunder-R2API_RecalculateStats-1.0.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 0
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Paladin_Alliance-PaladinMod\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-HookGenPatcher
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/HookGenPatcher/
+  displayName: HookGenPatcher
+  description: MMHOOK generation at runtime.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553627671
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1801
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 5
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-HookGenPatcher\icon.png
+- manifestVersion: 1
+  name: JaceDaDorito-FogboundLagoon
+  authorName: JaceDaDorito
+  websiteUrl: https://thunderstore.io/package/JaceDaDorito/FogboundLagoon/
+  displayName: FogboundLagoon
+  description: I can't even see my reflection in the water... only those
+    mysterious crimson lights...
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553627951
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2110
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Director-2.3.1
+    - RiskofThunder-R2API_Stages-1.0.2
+    - Smooth_Salad-ShaderSwapper-1.0.1
+    - JaceDaDorito-LocationsOfPrecipitation-1.1.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 6
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\JaceDaDorito-FogboundLagoon\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Core
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Core/
+  displayName: R2API_Core
+  description: Core R2API module
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553628076
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 5
+    minor: 1
+    patch: 5
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Core\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Colors
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Colors/
+  displayName: R2API_Colors
+  description: API for registering Colors to the game
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553628223
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Colors\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Addressables
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Addressables/
+  displayName: R2API_Addressables
+  description: R2API Submodule for implementing Addressables functionality
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553628334
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Addressables\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_ContentManagement
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_ContentManagement/
+  displayName: R2API_ContentManagement
+  description: API for adding content to the game
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553628452
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 8
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_ContentManagement\icon.png
+- manifestVersion: 1
+  name: TeamMoonstorm-MoonstormSharedUtils
+  authorName: TeamMoonstorm
+  websiteUrl: https://thunderstore.io/package/TeamMoonstorm/MoonstormSharedUtils/
+  displayName: MoonstormSharedUtils
+  description: An API focused with the intention of working in an editor
+    enviroment using ThunderKit, MSU is a modular API system designed for ease
+    of use and simplicity.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553628564
+  loaders: []
+  dependencies:
+    - RiskofThunder-R2API_Core-5.1.5
+    - RiskofThunder-R2API_ContentManagement-1.0.8
+    - RiskofThunder-R2API_ArtifactCode-1.0.1
+    - RiskofThunder-R2API_Colors-1.0.3
+    - RiskofThunder-R2API_DamageType-1.1.7
+    - RiskofThunder-R2API_Director-2.3.2
+    - RiskofThunder-R2API_Elites-1.0.7
+    - RiskofThunder-R2API_RecalculateStats-1.5.0
+    - RiskofThunder-R2API_Addressables-1.0.4
+    - RiskofThunder-R2API_Dot-1.0.3
+    - RiskofThunder-R2API_Networking-1.0.3
+    - RiskofThunder-R2API_Stages-1.0.2
+    - RiskofThunder-R2API_StringSerializerExtensions-1.0.0
+    - Rune580-Risk_Of_Options-2.8.2
+    - Smooth_Salad-ShaderSwapper-1.0.1
+    - Nebby-LoadingScreenSpriteFix-2.0.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 2
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\TeamMoonstorm-MoonstormSharedUtils\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Networking
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Networking/
+  displayName: R2API_Networking
+  description: Networking API around the Unity UNet Low Level API (LLAPI)
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553628682
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Networking\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_RecalculateStats
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_RecalculateStats/
+  displayName: R2API_RecalculateStats
+  description: API for manipulating Character Stats
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553628796
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 5
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_RecalculateStats\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_DamageType
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_DamageType/
+  displayName: R2API_DamageType
+  description: API for registering damage types
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553628944
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 7
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_DamageType\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Difficulty
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Difficulty/
+  displayName: R2API_Difficulty
+  description: API for adding custom in-game difficulties
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553629080
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.10
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Difficulty\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Orb
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Orb/
+  displayName: R2API_Orb
+  description: API for creation and management of custom Orb types.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553629218
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.8
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Orb\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_LobbyConfig
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_LobbyConfig/
+  displayName: R2API_LobbyConfig
+  description: API for modifying the in-game lobby rules
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553629358
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.8
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_LobbyConfig\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Language
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Language/
+  displayName: R2API_Language
+  description: API for modifying the language localisation of the game
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553629489
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.8
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Language\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Dot
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Dot/
+  displayName: R2API_Dot
+  description: API for adding custom damage over time effects
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553629611
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Dot\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Deployable
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Deployable/
+  displayName: R2API_Deployable
+  description: API for adding custom deployables
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553629740
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.8
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Deployable\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_CommandHelper
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_CommandHelper/
+  displayName: R2API_CommandHelper
+  description: API for registering console commands
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553629864
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_CommandHelper\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_ArtifactCode
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_ArtifactCode/
+  displayName: R2API_ArtifactCode
+  description: API for making Artifact Codes
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553630015
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.8
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_ArtifactCode\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Director
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Director/
+  displayName: R2API_Director
+  description: API for easily modifiying the Director (RoR2 monster / interactable
+    spawner) behaviour
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553630139
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.5
+    - RiskofThunder-R2API_Addressables-1.0.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 3
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Director\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Unlockable
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Unlockable/
+  displayName: R2API_Unlockable
+  description: API for adding custom achievements and unlockables
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553630272
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.8
+    - RiskofThunder-R2API_ContentManagement-1.0.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Unlockable\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_TempVisualEffect
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_TempVisualEffect/
+  displayName: R2API_TempVisualEffect
+  description: API for adding custom temporary visual effects for characters.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553630412
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_TempVisualEffect\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Sound
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Sound/
+  displayName: R2API_Sound
+  description: API for adding custom sounds or musics
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553630553
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_ContentManagement-1.0.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Sound\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Prefab
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Prefab/
+  displayName: R2API_Prefab
+  description: API for Prefab creation, networking and duplication
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553630690
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_ContentManagement-1.0.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Prefab\icon.png
+- manifestVersion: 1
+  name: TeamMoonstorm-Starstorm2
+  authorName: TeamMoonstorm
+  websiteUrl: https://thunderstore.io/package/TeamMoonstorm/Starstorm2/
+  displayName: Starstorm2
+  description: A sequel to Starstorm 1. Adds new survivors, mechanics, items,
+    skills, enemies, and more!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553632277
+  loaders: []
+  dependencies:
+    - TeamMoonstorm-MoonstormSharedUtils-2.0.0
+    - RiskofThunder-R2API_Deployable-1.0.1
+    - RiskofThunder-R2API_Difficulty-1.1.2
+    - RiskofThunder-R2API_Dot-1.0.1
+    - RiskofThunder-R2API_Networking-1.0.2
+    - RiskofThunder-R2API_Prefab-1.0.3
+    - RiskofThunder-R2API_Rulebook-1.0.1
+    - RiskofThunder-R2API_Stages-1.0.2
+    - RiskofThunder-R2API_TempVisualEffect-1.0.2
+    - JaceDaDorito-LocationsOfPrecipitation-1.1.2
+    - Smooth_Salad-ShaderSwapper-1.0.1
+    - KingEnderBrine-LobbySkinsFix-1.2.1
+    - KingEnderBrine-ScrollableLobbyUI-1.9.1
+    - score-MiscFixes-1.0.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 0
+    minor: 6
+    patch: 17
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\TeamMoonstorm-Starstorm2\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Loadout
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Loadout/
+  displayName: R2API_Loadout
+  description: API for registering skills, skins and entity states
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553632503
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.8
+    - RiskofThunder-R2API_ContentManagement-1.0.1
+    - RiskofThunder-R2API_Skins-1.0.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Loadout\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Items
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Items/
+  displayName: R2API_Items
+  description: API for adding custom items
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553632705
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Items\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Elites
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Elites/
+  displayName: R2API_Elites
+  description: API for adding custom elite types
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553632915
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.3
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 7
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Elites\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_SceneAsset
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_SceneAsset/
+  displayName: R2API_SceneAsset
+  description: API for retrieving assets that live exclusively in game scenes
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553633119
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.12
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_SceneAsset\icon.png
+- manifestVersion: 1
+  name: tristanmcpherson-R2API
+  authorName: tristanmcpherson
+  websiteUrl: https://thunderstore.io/package/tristanmcpherson/R2API/
+  displayName: R2API
+  description: A modding API for Risk of Rain 2
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553633335
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_ArtifactCode-1.0.1
+    - RiskofThunder-R2API_CommandHelper-1.0.1
+    - RiskofThunder-R2API_ContentManagement-1.0.1
+    - RiskofThunder-R2API_Core-5.0.10
+    - RiskofThunder-R2API_DamageType-1.0.4
+    - RiskofThunder-R2API_Deployable-1.0.1
+    - RiskofThunder-R2API_Difficulty-1.1.1
+    - RiskofThunder-R2API_Director-1.1.1
+    - RiskofThunder-R2API_Dot-1.0.1
+    - RiskofThunder-R2API_Elites-1.0.2
+    - RiskofThunder-R2API_Items-1.0.3
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Loadout-1.0.2
+    - RiskofThunder-R2API_LobbyConfig-1.0.1
+    - RiskofThunder-R2API_Networking-1.0.2
+    - RiskofThunder-R2API_Orb-1.0.1
+    - RiskofThunder-R2API_Prefab-1.0.3
+    - RiskofThunder-R2API_RecalculateStats-1.2.0
+    - RiskofThunder-R2API_SceneAsset-1.1.1
+    - RiskofThunder-R2API_Sound-1.0.2
+    - RiskofThunder-R2API_TempVisualEffect-1.0.2
+    - RiskofThunder-R2API_Unlockable-1.0.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 5
+    minor: 0
+    patch: 5
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\tristanmcpherson-R2API\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Skins
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Skins/
+  displayName: R2API_Skins
+  description: R2API Submodule for adding custom Skins and Skin-related utilities
+    to the game
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553633545
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Skins\icon.png
+- manifestVersion: 1
+  name: TeamSillyGuy-Bastian
+  authorName: TeamSillyGuy
+  websiteUrl: https://thunderstore.io/package/TeamSillyGuy/Bastian/
+  displayName: Bastian
+  description: A Rogue Translator Bot, left to fight a battle he was never made to fight.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553633745
+  loaders: []
+  dependencies:
+    - RiskofThunder-R2API_ContentManagement-1.0.0
+    - RiskofThunder-R2API_Language-1.0.0
+    - RiskofThunder-R2API_Skins-1.0.0
+    - RiskofThunder-R2API_Networking-1.0.0
+    - RiskofThunder-R2API_Prefab-1.0.1
+    - RiskofThunder-R2API_Sound-1.0.0
+    - RiskofThunder-R2API_RecalculateStats-1.0.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 2
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\TeamSillyGuy-Bastian\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-FixPluginTypesSerialization
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/FixPluginTypesSerialization/
+  displayName: FixPluginTypesSerialization
+  description: Fix custom Serializable structs and such not properly getting
+    deserialized by Unity.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553633944
+  loaders: []
+  dependencies: []
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-FixPluginTypesSerialization\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-BepInEx_GUI
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/BepInEx_GUI/
+  displayName: BepInEx_GUI
+  description: Graphical User Interface meant to replace the regular console host
+    that is used by BepInEx when the config setting is enabled.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553634204
+  loaders: []
+  dependencies: []
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 3
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-BepInEx_GUI\icon.png
+- manifestVersion: 1
+  name: bbepis-BepInExPack
+  authorName: bbepis
+  websiteUrl: https://thunderstore.io/package/bbepis/BepInExPack/
+  displayName: BepInExPack
+  description: Unified BepInEx all-in-one modding pack - plugin framework, detour library
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553634410
+  loaders: []
+  dependencies:
+    - RiskofThunder-BepInEx_GUI-3.0.1
+    - RiskofThunder-FixPluginTypesSerialization-1.0.3
+    - RiskofThunder-RoR2BepInExPack-1.9.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 5
+    minor: 4
+    patch: 2117
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\cache\bbepis-BepInExPack\5.4.2117\icon.png
+- manifestVersion: 1
+  name: NeonRain-Amp
+  authorName: NeonRain
+  websiteUrl: https://thunderstore.io/package/NeonRain/Amp/
+  displayName: Amp
+  description: Ride the lightning (SoTS Update!)
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553634687
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2101
+    - tristanmcpherson-R2API-4.4.1
+    - RiskofThunder-HookGenPatcher-1.2.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 2
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\NeonRain-Amp\icon.png
+- manifestVersion: 1
+  name: PopcornFactory-Arsonist_Mod
+  authorName: PopcornFactory
+  websiteUrl: https://thunderstore.io/package/PopcornFactory/Arsonist_Mod/
+  displayName: Arsonist_Mod
+  description: The Manic Incendiary - 3.0.2 -> Fixing damage from being loaded too late.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553634907
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.3
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_Networking-1.0.3
+    - RiskofThunder-R2API_Unlockable-1.0.2
+    - RiskofThunder-R2API_DamageType-1.1.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 3
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\PopcornFactory-Arsonist_Mod\icon.png
+- manifestVersion: 1
+  name: rob_gaming-Ravager
+  authorName: rob_gaming
+  websiteUrl: https://thunderstore.io/package/rob_gaming/Ravager/
+  displayName: Ravager
+  description: At that point, I had already lost.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553635134
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - tristanmcpherson-R2API-5.0.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 5
+    patch: 5
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\rob_gaming-Ravager\icon.png
+- manifestVersion: 1
+  name: LadPack-Bungus
+  authorName: LadPack
+  websiteUrl: https://thunderstore.io/package/LadPack/Bungus/
+  displayName: Bungus
+  description: A modpack for frens, compatible with SOTS. Adds a lot of QOL,
+    survivors, items, stages, and much more.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553635420
+  loaders: []
+  dependencies:
+    - RiskofThunder-RoR2BepInExPack-1.24.1
+    - RiskofThunder-FixPluginTypesSerialization-1.0.4
+    - RiskofThunder-BepInEx_GUI-3.0.3
+    - bbepis-BepInExPack-5.4.2117
+    - Rune580-Risk_Of_Options-2.8.2
+    - DropPod-LookingGlass-1.9.6
+    - RiskofThunder-HookGenPatcher-1.2.5
+    - RiskofThunder-R2API_Core-5.1.2
+    - RiskofThunder-R2API_Skins-1.2.0
+    - RiskofThunder-R2API_Addressables-1.0.4
+    - RiskofThunder-R2API_Unlockable-1.0.2
+    - RiskofThunder-R2API_TempVisualEffect-1.0.3
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_SceneAsset-1.1.2
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Orb-1.0.1
+    - RiskofThunder-R2API_Networking-1.0.2
+    - RiskofThunder-R2API_LobbyConfig-1.0.1
+    - RiskofThunder-R2API_Loadout-1.0.2
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Items-1.0.4
+    - RiskofThunder-R2API_Elites-1.0.4
+    - RiskofThunder-R2API_Dot-1.0.3
+    - RiskofThunder-R2API_Director-2.3.1
+    - RiskofThunder-R2API_Difficulty-1.1.2
+    - RiskofThunder-R2API_Deployable-1.0.1
+    - RiskofThunder-R2API_DamageType-1.1.2
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+    - RiskofThunder-R2API_CommandHelper-1.0.2
+    - RiskofThunder-R2API_ArtifactCode-1.0.1
+    - tristanmcpherson-R2API-5.0.5
+    - Wolfo-WolfoQualityOfLife-3.1.5
+    - TheRealElysium-EmptyChestsBeGone-1.1.1
+    - Smooth_Salad-ShaderSwapper-1.0.1
+    - itsschwer-DamageLog-1.2.2
+    - Goorakh-NoMoreMath-2.1.0
+    - rainyuu-Pingprovements-1.8.0
+    - DestroyedClone-BossDamageTracker-1.0.0
+    - MagnusMagnuson-BiggerBazaar-1.13.13
+    - noevain-RemoveTwisted-2.0.0
+    - HIFU-LookStraightDown-1.0.5
+    - RuneFox237-Teleporter_Turrets-1.0.3
+    - Cuppa-DontLeaveMeWithBlueOrbs-0.1.2
+    - KingEnderBrine-ProperSave-2.11.1
+    - Goorakh-RetryButton-1.0.2
+    - Paladin_Alliance-PaladinMod-2.0.3
+    - KingEnderBrine-ScrollableLobbyUI-1.9.0
+    - tsuyoikenko-Seamstress-1.3.7
+    - EnforcerGang-Enforcer-3.11.2
+    - Dragonyck-RTAutoSprintEx-2.2.3
+    - Nuxlar-UmbralMithrix-2.5.0
+    - Nuxlar-AltMithrixTheme-1.0.2
+    - EnforcerGang-MinerUnearthed-1.9.19
+    - EnforcerGang-Rocket-1.0.8
+    - marklow-HellfireCaptain-1.2.2
+    - KingEnderBrine-LobbySkinsFix-1.2.1
+    - KrononConspirator-MadVeteran_Skinpack-1.4.2
+    - PopcornFactory-Arsonist_Mod-2.2.1
+    - swuff-star-SafeTravelsInSkybox-1.1.1
+    - KrononConspirator-Bulwark_Enforcer-1.0.0
+    - A5TR0spud-EngineerSkin-0.2.2
+    - Moffein-ItemStats-1.3.2
+    - amogus_lovers-StandaloneAncientScepter-1.1.34
+    - rob_gaming-Ravager-1.4.1
+    - Moffein-TooManyFriends-1.2.5
+    - Moffein-TeammateRevival-4.2.0
+    - Wolfo-WolfoItemBuffs-1.0.3
+    - Wolfo-StormItemBuffs-1.1.5
+    - HIFU-HIFUCommandoTweaks-1.2.0
+    - SeahorseJerky-Wait_For_All_Ready_Votes-1.0.1
+    - Thrayonlosa-DropItem-2.1.6
+    - Zeon3008-DeadCellsCommandoPrisoner-1.0.0
+    - acats-EliteCostFix-1.0.1
+    - EnforcerGang-HAND_OVERCLOCKED-1.4.13
+    - Lawlzee-StageRecap-1.3.0
+    - dotflare-LostThroughTimeSkinPack-1.1.4
+    - Dreams-VoidDreamerVFSKIN-1.0.0
+    - Dreams-LightDreamerSkin-1.0.0
+    - Slipskip-CutMandoSkin-1.0.0
+    - Catsune-Hoodless_Railgunner-1.0.1
+    - NexusShield-FortyK_Commisar_Captain-1.0.2
+    - EmperorKermit-PlagueBandit-1.0.1
+    - Wolfo-LittleGameplayTweaks-3.2.1
+    - Nuxlar-CoolerEclipseLobby-1.0.0
+    - SandsweptTeam-Sandswept-0.9.3
+    - Goorakh-Mercenary_Skins_Fix-1.2.0
+    - RiskofThunder-R2API_StringSerializerExtensions-1.0.0
+    - RiskofThunder-R2API_Colors-1.0.1
+    - JaceDaDorito-LocationsOfPrecipitation-1.1.2
+    - RiskofThunder-R2API_Stages-1.0.2
+    - RiskofThunder-R2API_Rulebook-1.0.1
+    - TeamMoonstorm-MoonstormSharedUtils-2.1.0
+    - TeamMoonstorm-Starstorm2-0.6.9
+    - The_Bozos-RobomandoMod-1.0.5
+    - prodzpod-Bandit_Dynamite_Toss-1.1.5
+    - KrononConspirator-Paladin_Berserker-2.1.0
+    - nickal-BetterChef-1.0.4
+    - egpimp-EggsUtils-1.2.8
+    - egpimp-EggsSkills-2.4.5
+    - prodzpod-RealerMysticsRisky2Utils-2.0.20
+    - FortunesTeam-Skillsmas-1.3.8
+    - itsschwer-ServerSider-1.2.0
+    - Nuxlar-ScorchWurmTweaks-1.0.2
+    - Nuxlar-HalcyoniteFixes-1.0.1
+    - DragonycksModdingComms-BetterRunicLensMeteor-1.0.3
+    - DestroyedClone-HealthbarImmune-1.0.3
+    - Bog-Deputy-0.3.3
+    - Wolfo-WLoopWeather-1.1.0
+    - Le_Pen_Dargn-Ronin_Mercenary-1.0.0
+    - PlasmaCore3-Forgotten_Relics-1.1.30
+    - Goorakh-PizzaClientLagFix-1.3.1
+    - Goorakh-CollapseDisplay-1.3.1
+    - pseudopulse-EnemyImportance-1.0.0
+    - Rune580-StopStealingMyMouse-1.3.0
+    - pein-RiskOfRain2BlurFix-1.0.1
+    - JaceDaDorito-FogboundLagoon-1.1.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\LadPack-Bungus\icon.png
+- manifestVersion: 1
+  name: MintLightning-Bungus
+  authorName: MintLightning
+  websiteUrl: https://thunderstore.io/package/MintLightning/Bungus/
+  displayName: Bungus
+  description: Changes the name of Bustling Fungus to Bungus. That's it. That's
+    the whole mod.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553635634
+  loaders: []
+  dependencies:
+    - tristanmcpherson-R2API-4.3.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\MintLightning-Bungus\icon.png
+- manifestVersion: 1
+  name: MintLightning-Wungus
+  authorName: MintLightning
+  websiteUrl: https://thunderstore.io/package/MintLightning/Wungus/
+  displayName: Wungus
+  description: The highly anticipated sequel to the Bungus mod - Changes the name
+    of Weeping Fungus to Wungus.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553635849
+  loaders: []
+  dependencies:
+    - tristanmcpherson-R2API-4.3.5
+    - MintLightning-Bungus-1.0.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\MintLightning-Wungus\icon.png
+- manifestVersion: 1
+  name: KubeRoot-CommandQueue
+  authorName: KubeRoot
+  websiteUrl: https://thunderstore.io/package/KubeRoot/CommandQueue/
+  displayName: CommandQueue
+  description: Queue up items you want to automatically pick up with Command
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553636065
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 6
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\KubeRoot-CommandQueue\icon.png
+- manifestVersion: 1
+  name: DropPod-LookingGlass
+  authorName: DropPod
+  websiteUrl: https://thunderstore.io/package/DropPod/LookingGlass/
+  displayName: LookingGlass
+  description: A QoL UI mod that exposes statistics for items and the player,
+    adjusts the size and features of command and scrapper menus, and much more.
+    Fully open source and compatible with RiskUI!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553636286
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+    - Rune580-Risk_Of_Options-2.7.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 11
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\DropPod-LookingGlass\icon.png
+- manifestVersion: 1
+  name: Dragonyck-Bomber
+  authorName: Dragonyck
+  websiteUrl: https://thunderstore.io/package/Dragonyck/Bomber/
+  displayName: Bomber
+  description: The King of explosives
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553636520
+  loaders: []
+  dependencies:
+    - RiskofThunder-R2API_ContentManagement-1.0.0
+    - RiskofThunder-R2API_Language-1.0.0
+    - RiskofThunder-R2API_Skins-1.2.0
+    - RiskofThunder-R2API_Networking-1.0.0
+    - RiskofThunder-R2API_Prefab-1.0.1
+    - RiskofThunder-R2API_Sound-1.0.0
+    - RiskofThunder-R2API_RecalculateStats-1.0.0
+    - RiskofThunder-R2API_DamageType-1.1.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 4
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Dragonyck-Bomber\icon.png
+- manifestVersion: 1
+  name: OkIGotIt-Infinite_Shrine_of_the_Mountain
+  authorName: OkIGotIt
+  websiteUrl: https://thunderstore.io/package/OkIGotIt/Infinite_Shrine_of_the_Mountain/
+  displayName: Infinite_Shrine_of_the_Mountain
+  description: Allows you to use Shrine of the Mountain multiple times
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553636739
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.3.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\OkIGotIt-Infinite_Shrine_of_the_Mountain\icon.png
+- manifestVersion: 1
+  name: RandomlyAwesome-PassiveAgression
+  authorName: RandomlyAwesome
+  websiteUrl: https://thunderstore.io/package/RandomlyAwesome/PassiveAgression/
+  displayName: PassiveAgression
+  description: >-
+    Mod that adds 21+ alternate skills (including passives,as well as skills for
+    modded chars).
+
+    Multiplayer Compatible, untested.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553636963
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+    - RiskofThunder-R2API_Language-1.0.0
+    - RiskofThunder-R2API_Core-5.0.3
+    - RiskofThunder-R2API_ContentManagement-1.0.1
+    - RiskofThunder-R2API_Prefab-1.0.1
+    - RiskofThunder-R2API_DamageType-1.0.0
+    - RiskofThunder-R2API_RecalculateStats-1.0.0
+    - RiskofThunder-R2API_Items-1.0.0
+    - KingEnderBrine-ScrollableLobbyUI-1.7.6
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 3
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RandomlyAwesome-PassiveAgression\icon.png
+- manifestVersion: 1
+  name: StormRiders-Shaman
+  authorName: StormRiders
+  websiteUrl: https://thunderstore.io/package/StormRiders/Shaman/
+  displayName: Shaman
+  description: Adds the Shaman, a fragile summoner who commands an army of minions.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553637206
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - tristanmcpherson-R2API-5.0.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\StormRiders-Shaman\icon.png
+- manifestVersion: 1
+  name: EnforcerGang-SniperClassic
+  authorName: EnforcerGang
+  websiteUrl: https://thunderstore.io/package/EnforcerGang/SniperClassic/
+  displayName: SniperClassic
+  description: Adds the Sniper from Risk of Rain 1 along with his Spotter drone.
+    Multiplayer-compatible!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553637442
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Core-5.1.5
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Loadout-1.0.2
+    - RiskofThunder-R2API_Unlockable-1.0.2
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_DamageType-1.1.7
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\EnforcerGang-SniperClassic\icon.png
+- manifestVersion: 1
+  name: Frosthex-SorceressMod
+  authorName: Frosthex
+  websiteUrl: https://thunderstore.io/package/Frosthex/SorceressMod/
+  displayName: SorceressMod
+  description: Adds Sorceress, a gliding melee mage (meleege?), to the game!
+    Requires SeekersPatcher for now
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553637682
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-R2API_Core-5.0.3
+    - RiskofThunder-R2API_Prefab-1.0.1
+    - RiskofThunder-R2API_RecalculateStats-1.0.0
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Sound-1.0.2
+    - RiskofThunder-R2API_DamageType-1.0.4
+    - RiskofThunder-R2API_Dot-1.0.1
+    - Smooth_Salad-ShaderSwapper-1.0.1
+    - pseudopulse-SeekersPatcher-1.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 0
+    minor: 7
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Frosthex-SorceressMod\icon.png
+- manifestVersion: 1
+  name: Moffein-Heretic
+  authorName: Moffein
+  websiteUrl: https://thunderstore.io/package/Moffein/Heretic/
+  displayName: Heretic
+  description: Adds the Heretic as a selectable survivor with stats balanced
+    around the base cast. Grab all 4 Heresy items to power up!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553637934
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_ContentManagement-1.0.5
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Loadout-1.0.2
+    - RiskofThunder-R2API_Items-1.0.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 9
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Moffein-Heretic\icon.png
+- manifestVersion: 1
+  name: Gnome-ChefMod
+  authorName: Gnome
+  websiteUrl: https://thunderstore.io/package/Gnome/ChefMod/
+  displayName: ChefMod
+  description: Adds the CHEF robot from RoR1 as a survivor. Multiplayer-compatible!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553638183
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Core-5.1.3
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Loadout-1.0.2
+    - RiskofThunder-R2API_Unlockable-1.0.2
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_DamageType-1.1.3
+    - RiskofThunder-R2API_Networking-1.0.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 3
+    patch: 10
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Gnome-ChefMod\icon.png
+- manifestVersion: 1
+  name: Moffein-Raise_Monster_Level_Cap
+  authorName: Moffein
+  websiteUrl: https://thunderstore.io/package/Moffein/Raise_Monster_Level_Cap/
+  displayName: Raise_Monster_Level_Cap
+  description: DEPRECATED, use RiskyTweaks.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553638435
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 9
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Moffein-Raise_Monster_Level_Cap\icon.png
+- manifestVersion: 1
+  name: pseudopulse-SeekersPatcher
+  authorName: pseudopulse
+  websiteUrl: https://thunderstore.io/package/pseudopulse/SeekersPatcher/
+  displayName: SeekersPatcher
+  description: Patches ROR2 to add redirects for eight things renamed / replaced
+    in the recent patch that would prevent some mods loading.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553638681
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 3
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\pseudopulse-SeekersPatcher\icon.png
+- manifestVersion: 1
+  name: RiskOfBrainrot-MoreStats
+  authorName: RiskOfBrainrot
+  websiteUrl: https://thunderstore.io/package/RiskOfBrainrot/MoreStats/
+  displayName: MoreStats
+  description: MSU (More Stats and Utilities) is an API mod for utilizing
+    additional stats such as for jump count, barrier decay, shield regeneration
+    delay, fractional luck, execution, healing multipliers, and more.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553638918
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1801
+    - RiskofThunder-HookGenPatcher-1.2.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskOfBrainrot-MoreStats\icon.png
+- manifestVersion: 1
+  name: Wolfo-DLCSpawnPoolFixer
+  authorName: Wolfo
+  websiteUrl: https://thunderstore.io/package/Wolfo/DLCSpawnPoolFixer/
+  displayName: DLCSpawnPoolFixer
+  description: Fixes issues related to spawn pools and Radar Towers spawning.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553639163
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Wolfo-DLCSpawnPoolFixer\icon.png
+- manifestVersion: 1
+  name: Goorakh-UmbralMithrixFork
+  authorName: Goorakh
+  websiteUrl: https://thunderstore.io/package/Goorakh/UmbralMithrixFork/
+  displayName: UmbralMithrixFork
+  description: A reworked Mithrix fight. Fixed for SotS Items & Elites patch.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553639411
+  loaders: []
+  dependencies:
+    - Rune580-Risk_Of_Options-2.7.0
+    - RiskofThunder-R2API_ContentManagement-1.0.3
+    - RiskofThunder-R2API_Prefab-1.0.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 5
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Goorakh-UmbralMithrixFork\icon.png
+- manifestVersion: 1
+  name: pein-RiskOfRain2BlurFix
+  authorName: pein
+  websiteUrl: https://thunderstore.io/package/pein/RiskOfRain2BlurFix/
+  displayName: RiskOfRain2BlurFix
+  description: Removes forced anti-aliasing added in the Seekers of the Storm update.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553639665
+  loaders: []
+  dependencies: []
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\pein-RiskOfRain2BlurFix\icon.png
+- manifestVersion: 1
+  name: Rune580-StopStealingMyMouse
+  authorName: Rune580
+  websiteUrl: https://thunderstore.io/package/Rune580/StopStealingMyMouse/
+  displayName: StopStealingMyMouse
+  description: Stops RoR2 from stealing your mouse during load.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553639918
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 3
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Rune580-StopStealingMyMouse\icon.png
+- manifestVersion: 1
+  name: pseudopulse-EnemyImportance
+  authorName: pseudopulse
+  websiteUrl: https://thunderstore.io/package/pseudopulse/EnemyImportance/
+  displayName: EnemyImportance
+  description: Fixes SOTS deeming enemies "unimportant" and giving them
+    significantly shittier collision handling.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553640174
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\pseudopulse-EnemyImportance\icon.png
+- manifestVersion: 1
+  name: Goorakh-CollapseDisplay
+  authorName: Goorakh
+  websiteUrl: https://thunderstore.io/package/Goorakh/CollapseDisplay/
+  displayName: CollapseDisplay
+  description: Displays how much damage Collapse will deal on your health bar.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553640424
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+    - RiskofThunder-HookGenPatcher-1.2.5
+    - RiskofThunder-R2API_Core-5.1.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 3
+    patch: 6
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Goorakh-CollapseDisplay\icon.png
+- manifestVersion: 1
+  name: Goorakh-PizzaClientLagFix
+  authorName: Goorakh
+  websiteUrl: https://thunderstore.io/package/Goorakh/PizzaClientLagFix/
+  displayName: PizzaClientLagFix
+  description: Fixes unpredictable multiplayer lag for Mithrix's pizza (big spinny) attack
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553640674
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+    - RiskofThunder-HookGenPatcher-1.2.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 3
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Goorakh-PizzaClientLagFix\icon.png
+- manifestVersion: 1
+  name: Le_Pen_Dargn-Ronin_Mercenary
+  authorName: Le_Pen_Dargn
+  websiteUrl: https://thunderstore.io/package/Le_Pen_Dargn/Ronin_Mercenary/
+  displayName: Ronin_Mercenary
+  description: A simple skin mod for a friend
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553640932
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - tristanmcpherson-R2API-5.0.5
+    - KingEnderBrine-LobbySkinsFix-1.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Le_Pen_Dargn-Ronin_Mercenary\icon.png
+- manifestVersion: 1
+  name: Wolfo-WLoopWeather
+  authorName: Wolfo
+  websiteUrl: https://thunderstore.io/package/Wolfo/WLoopWeather/
+  displayName: WLoopWeather
+  description: Adds more Sots-style loop weather variants and adds config for loop
+    variants to happen pre-loop
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553641201
+  loaders: []
+  dependencies:
+    - Rune580-Risk_Of_Options-2.8.2
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+    - tristanmcpherson-R2API-5.0.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 4
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Wolfo-WLoopWeather\icon.png
+- manifestVersion: 1
+  name: Bog-Deputy
+  authorName: Bog
+  websiteUrl: https://thunderstore.io/package/Bog/Deputy/
+  displayName: Deputy
+  description: (Early Access) Adds The Deputy as a playable survivor. The Deputy
+    is a hyper-aggressive speed demon who dispenses justice via her twin
+    revolvers and lethal kick attacks.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553641466
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_DamageType-1.1.4
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Unlockable-1.0.2
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-HookGenPatcher-1.2.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 0
+    minor: 3
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Bog-Deputy\icon.png
+- manifestVersion: 1
+  name: DestroyedClone-HealthbarImmune
+  authorName: DestroyedClone
+  websiteUrl: https://thunderstore.io/package/DestroyedClone/HealthbarImmune/
+  displayName: HealthbarImmune
+  description: 1.0.3 - Fixed for SOTS | Turns the healthbar yellow and text to
+    IMMUNE when invincible.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553641731
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\DestroyedClone-HealthbarImmune\icon.png
+- manifestVersion: 1
+  name: DragonycksModdingComms-BetterRunicLensMeteor
+  authorName: DragonycksModdingComms
+  websiteUrl: https://thunderstore.io/package/DragonycksModdingComms/BetterRunicLensMeteor/
+  displayName: BetterRunicLensMeteor
+  description: ""
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553641990
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\DragonycksModdingComms-BetterRunicLensMeteor\icon.png
+- manifestVersion: 1
+  name: Nuxlar-HalcyoniteFixes
+  authorName: Nuxlar
+  websiteUrl: https://thunderstore.io/package/Nuxlar/HalcyoniteFixes/
+  displayName: HalcyoniteFixes
+  description: Fixes to Halcyonites pathing, hitbox, and AI
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553642248
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2111
+    - RiskofThunder-HookGenPatcher-1.2.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Nuxlar-HalcyoniteFixes\icon.png
+- manifestVersion: 1
+  name: Nuxlar-ScorchWurmTweaks
+  authorName: Nuxlar
+  websiteUrl: https://thunderstore.io/package/Nuxlar/ScorchWurmTweaks/
+  displayName: ScorchWurmTweaks
+  description: Tweaks and a fix for the Scorch Wurm enemy. Configurable.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553642506
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2111
+    - RiskofThunder-HookGenPatcher-1.2.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Nuxlar-ScorchWurmTweaks\icon.png
+- manifestVersion: 1
+  name: itsschwer-ServerSider
+  authorName: itsschwer
+  websiteUrl: https://thunderstore.io/package/itsschwer/ServerSider/
+  displayName: ServerSider
+  description: Loop after defeating Mithrix via a portal inside the Rescue Ship;
+    Configure pressure plates to stay pressed down for a duration; Quit to Lobby
+    button; Teleport out of bounds items; and other small gameplay changes
+    (check the README!) — [ server-side ]
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553642763
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+    - RiskofThunder-HookGenPatcher-1.2.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 6
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\itsschwer-ServerSider\icon.png
+- manifestVersion: 1
+  name: prodzpod-RealerMysticsRisky2Utils
+  authorName: prodzpod
+  websiteUrl: https://thunderstore.io/package/prodzpod/RealerMysticsRisky2Utils/
+  displayName: RealerMysticsRisky2Utils
+  description: Library for TheMysticSword's mods
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553643028
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.10
+    - RiskofThunder-R2API_Elites-1.0.3
+    - RiskofThunder-R2API_Networking-1.0.2
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Prefab-1.0.3
+    - RiskofThunder-R2API_RecalculateStats-1.2.0
+    - RiskofThunder-R2API_Sound-1.0.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 0
+    patch: 20
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\prodzpod-RealerMysticsRisky2Utils\icon.png
+- manifestVersion: 1
+  name: FortunesTeam-Skillsmas
+  authorName: FortunesTeam
+  websiteUrl: https://thunderstore.io/package/FortunesTeam/Skillsmas/
+  displayName: Skillsmas
+  description: Adds new skills. Has nothing to do with Christmas. Sorry! Reupload
+    maintained by FortunesTeam.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553643311
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Core-5.1.2
+    - RiskofThunder-R2API_DamageType-1.1.2
+    - RiskofThunder-R2API_Dot-1.0.3
+    - RiskofThunder-R2API_Language-1.0.0
+    - RiskofThunder-R2API_Networking-1.0.2
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - RiskofThunder-HookGenPatcher-1.2.5
+    - prodzpod-RealerMysticsRisky2Utils-2.0.17
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 3
+    patch: 8
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\FortunesTeam-Skillsmas\icon.png
+- manifestVersion: 1
+  name: egpimp-EggsUtils
+  authorName: egpimp
+  websiteUrl: https://thunderstore.io/package/egpimp/EggsUtils/
+  displayName: EggsUtils
+  description: Helpers and Utils for EggsMods
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553643589
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - tristanmcpherson-R2API-5.0.5
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+    - RiskofThunder-R2API_Core-5.1.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 10
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\egpimp-EggsUtils\icon.png
+- manifestVersion: 1
+  name: egpimp-EggsSkills
+  authorName: egpimp
+  websiteUrl: https://thunderstore.io/package/egpimp/EggsSkills/
+  displayName: EggsSkills
+  description: Adds new skills to survivors
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553643868
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - tristanmcpherson-R2API-5.0.5
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+    - RiskofThunder-R2API_Core-5.1.2
+    - egpimp-EggsUtils-1.2.10
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 4
+    patch: 11
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\egpimp-EggsSkills\icon.png
+- manifestVersion: 1
+  name: nickal-BetterChef
+  authorName: nickal
+  websiteUrl: https://thunderstore.io/package/nickal/BetterChef/
+  displayName: BetterChef
+  description: Fixes, buffs, and customization for Chef
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553644154
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_ContentManagement-1.0.5
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_DamageType-1.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 4
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\nickal-BetterChef\icon.png
+- manifestVersion: 1
+  name: KrononConspirator-Paladin_Berserker
+  authorName: KrononConspirator
+  websiteUrl: https://thunderstore.io/package/KrononConspirator/Paladin_Berserker/
+  displayName: Paladin_Berserker
+  description: Dreams. Win or lose...I'm sure you could spend your whole life chasing one.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553644433
+  loaders: []
+  dependencies:
+    - Paladin_Alliance-PaladinMod-2.0.3
+    - KingEnderBrine-LobbySkinsFix-1.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 1
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\KrononConspirator-Paladin_Berserker\icon.png
+- manifestVersion: 1
+  name: prodzpod-Bandit_Dynamite_Toss
+  authorName: prodzpod
+  websiteUrl: https://thunderstore.io/package/prodzpod/Bandit_Dynamite_Toss/
+  displayName: Bandit_Dynamite_Toss
+  description: Adds Bandit's classic Dynamite Toss from RoR1 as an alt skill.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553644715
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_DamageType-1.1.1
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_ContentManagement-1.0.5
+    - RiskofThunder-R2API_Core-5.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 6
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\prodzpod-Bandit_Dynamite_Toss\icon.png
+- manifestVersion: 1
+  name: The_Bozos-RobomandoMod
+  authorName: The_Bozos
+  websiteUrl: https://thunderstore.io/package/The_Bozos/RobomandoMod/
+  displayName: RobomandoMod
+  description: This mod adds everyone's least favorite survivor from Risk of Rain
+    Returns, in all of his stupid glory. He's not a good survivor, but that's
+    the point.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553645004
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-R2API_Core-5.0.3
+    - RiskofThunder-R2API_Prefab-1.0.1
+    - RiskofThunder-R2API_RecalculateStats-1.0.0
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Sound-1.0.2
+    - RiskofThunder-R2API_Networking-1.0.2
+    - Rune580-Risk_Of_Options-2.8.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 12
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\The_Bozos-RobomandoMod\icon.png
+- manifestVersion: 1
+  name: Goorakh-Mercenary_Skins_Fix
+  authorName: Goorakh
+  websiteUrl: https://thunderstore.io/package/Goorakh/Mercenary_Skins_Fix/
+  displayName: Mercenary_Skins_Fix
+  description: Attempts to fix Mercenary skins broken by the Devotion update.
+    Clientside. See README.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553645287
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+    - RiskofThunder-R2API_Core-5.1.5
+    - Rune580-Risk_Of_Options-2.8.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Goorakh-Mercenary_Skins_Fix\icon.png
+- manifestVersion: 1
+  name: SandsweptTeam-Sandswept
+  authorName: SandsweptTeam
+  websiteUrl: https://thunderstore.io/package/SandsweptTeam/Sandswept/
+  displayName: Sandswept
+  description: A content expansion that adds a variety of unique and high quality
+    content including enemies, interactables, survivors and more.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553645617
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Skins-1.2.0
+    - RiskofThunder-R2API_Dot-1.0.3
+    - RiskofThunder-R2API_Items-1.0.4
+    - RiskofThunder-R2API_Elites-1.0.7
+    - RiskofThunder-R2API_DamageType-1.1.7
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_RecalculateStats-1.5.0
+    - RiskofThunder-R2API_ContentManagement-1.0.8
+    - RiskofThunder-R2API_Networking-1.0.3
+    - RiskofThunder-R2API_Director-2.3.2
+    - RiskofThunder-R2API_ProcType-1.0.2
+    - KingEnderBrine-LobbySkinsFix-1.2.1
+    - RiskOfBrainrot-MoreStats-1.0.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\SandsweptTeam-Sandswept\icon.png
+- manifestVersion: 1
+  name: Nuxlar-CoolerEclipseLobby
+  authorName: Nuxlar
+  websiteUrl: https://thunderstore.io/package/Nuxlar/CoolerEclipseLobby/
+  displayName: CoolerEclipseLobby
+  description: Adds an eclipse to the Eclipse lobby
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553645962
+  loaders: []
+  dependencies:
+    - RiskofThunder-R2API_Prefab-1.0.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Nuxlar-CoolerEclipseLobby\icon.png
+- manifestVersion: 1
+  name: Wolfo-LittleGameplayTweaks
+  authorName: Wolfo
+  websiteUrl: https://thunderstore.io/package/Wolfo/LittleGameplayTweaks/
+  displayName: LittleGameplayTweaks
+  description: Greater enemy variety in spawnpools, interactables quality of life,
+    some things for Eclipse, Prismatic Runs, and some more.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553646255
+  loaders: []
+  dependencies:
+    - Wolfo-DLCSpawnPoolFixer-1.0.0
+    - Rune580-Risk_Of_Options-2.8.2
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+    - tristanmcpherson-R2API-5.0.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 3
+    minor: 3
+    patch: 5
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Wolfo-LittleGameplayTweaks\icon.png
+- manifestVersion: 1
+  name: Catsune-Hoodless_Railgunner
+  authorName: Catsune
+  websiteUrl: https://thunderstore.io/package/Catsune/Hoodless_Railgunner/
+  displayName: Hoodless_Railgunner
+  description: A couple of hoodless Railgunner skins, reminiscent of the mastery design
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553646592
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1903
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Catsune-Hoodless_Railgunner\icon.png
+- manifestVersion: 1
+  name: Lawlzee-StageRecap
+  authorName: Lawlzee
+  websiteUrl: https://thunderstore.io/package/Lawlzee/StageRecap/
+  displayName: StageRecap
+  description: At the end of each stage, StageRecap shows all the interactables on
+    the stage and how many you’ve collected. This helps players improve at full
+    looting stages.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553646879
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2108
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - Rune580-Risk_Of_Options-2.7.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 3
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Lawlzee-StageRecap\icon.png
+- manifestVersion: 1
+  name: EnforcerGang-HAND_OVERCLOCKED
+  authorName: EnforcerGang
+  websiteUrl: https://thunderstore.io/package/EnforcerGang/HAND_OVERCLOCKED/
+  displayName: HAND_OVERCLOCKED
+  description: Adds HAN-D, the classic robot janitor from Risk of Rain 1.
+    Multiplayer-compatible!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553647176
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Unlockable-1.0.2
+    - RiskofThunder-R2API_Sound-1.0.3
+    - RiskofThunder-R2API_DamageType-1.1.1
+    - Smooth_Salad-ShaderSwapper-1.0.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 5
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\EnforcerGang-HAND_OVERCLOCKED\icon.png
+- manifestVersion: 1
+  name: acats-EliteCostFix
+  authorName: acats
+  websiteUrl: https://thunderstore.io/package/acats/EliteCostFix/
+  displayName: EliteCostFix
+  description: Quick fix for elite spam in the new update
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553647496
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\acats-EliteCostFix\icon.png
+- manifestVersion: 1
+  name: Zeon3008-DeadCellsCommandoPrisoner
+  authorName: Zeon3008
+  websiteUrl: https://thunderstore.io/package/Zeon3008/DeadCellsCommandoPrisoner/
+  displayName: DeadCellsCommandoPrisoner
+  description: A commando from a different realm joins the crew of the UES Safe Travels.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553647786
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2103
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Zeon3008-DeadCellsCommandoPrisoner\icon.png
+- manifestVersion: 1
+  name: Thrayonlosa-DropItem
+  authorName: Thrayonlosa
+  websiteUrl: https://thunderstore.io/package/Thrayonlosa/DropItem/
+  displayName: DropItem
+  description: Drop items with /drop or clicking. Only host needs this mod
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553648078
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 2
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Thrayonlosa-DropItem\icon.png
+- manifestVersion: 1
+  name: SeahorseJerky-Wait_For_All_Ready_Votes
+  authorName: SeahorseJerky
+  websiteUrl: https://thunderstore.io/package/SeahorseJerky/Wait_For_All_Ready_Votes/
+  displayName: Wait_For_All_Ready_Votes
+  description: Adjusts the multiplayer ready-check to wait for all players to
+    ready up before starting the timer
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553648368
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1902
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\SeahorseJerky-Wait_For_All_Ready_Votes\icon.png
+- manifestVersion: 1
+  name: Wolfo-StormItemBuffs
+  authorName: Wolfo
+  websiteUrl: https://thunderstore.io/package/Wolfo/StormItemBuffs/
+  displayName: StormItemBuffs
+  description: Buffs and fixes many Seekers of the Storm items. Nerfs Twisted
+    Elites. Buffs can be turned off if only fixes desired.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553648668
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Wolfo-StormItemBuffs\icon.png
+- manifestVersion: 1
+  name: Wolfo-WolfoItemBuffs
+  authorName: Wolfo
+  websiteUrl: https://thunderstore.io/package/Wolfo/WolfoItemBuffs/
+  displayName: WolfoItemBuffs
+  description: Hunter's Harpoon works like in Returns. Aegis slows barrier decay.
+    Many small buffs to disliked items.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553648967
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+    - tristanmcpherson-R2API-5.0.5
+    - Rune580-Risk_Of_Options-2.8.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Wolfo-WolfoItemBuffs\icon.png
+- manifestVersion: 1
+  name: Moffein-TeammateRevival
+  authorName: Moffein
+  websiteUrl: https://thunderstore.io/package/Moffein/TeammateRevival/
+  displayName: TeammateRevival
+  description: Survivors can revive fallen teammates, but it comes at the price of
+    their own health and safety! Optional death curse mode. Highly configurable.
+    ( multiplayer heal spawn )
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553649274
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.4
+    - RiskofThunder-R2API_Core-5.1.3
+    - RiskofThunder-R2API_Networking-1.0.2
+    - RiskofThunder-R2API_Prefab-1.0.4
+    - RiskofThunder-R2API_Items-1.0.4
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 4
+    minor: 2
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Moffein-TeammateRevival\icon.png
+- manifestVersion: 1
+  name: Moffein-TooManyFriends
+  authorName: Moffein
+  websiteUrl: https://thunderstore.io/package/Moffein/TooManyFriends/
+  displayName: TooManyFriends
+  description: Wildbook's TooManyFriends recompiled for SotS. Increases max lobby
+    size for 16, allowing for big lobbies.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553649577
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_Core-5.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 5
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Moffein-TooManyFriends\icon.png
+- manifestVersion: 1
+  name: amogus_lovers-StandaloneAncientScepter
+  authorName: amogus_lovers
+  websiteUrl: https://thunderstore.io/package/amogus_lovers/StandaloneAncientScepter/
+  displayName: StandaloneAncientScepter
+  description: 1.1.34 - Fixed for SOTS, no new skills | A full port of
+    ThinkInvisible's Ancient Scepter, complete with a custom model, item
+    displays, and no extra dependencies.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553649897
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+    - RiskofThunder-R2API_Core-5.1.1
+    - RiskofThunder-R2API_DamageType-1.1.2
+    - RiskofThunder-R2API_Items-1.0.4
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_Orb-1.0.1
+    - RiskofThunder-R2API_Prefab-1.0.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 1
+    patch: 34
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\amogus_lovers-StandaloneAncientScepter\icon.png
+- manifestVersion: 1
+  name: Moffein-ItemStats
+  authorName: Moffein
+  websiteUrl: https://thunderstore.io/package/Moffein/ItemStats/
+  displayName: ItemStats
+  description: Makes item tooltips more detailed and shows item descriptions on
+    ping. Client-side and Vanilla-compatible.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553650203
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 3
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Moffein-ItemStats\icon.png
+- manifestVersion: 1
+  name: A5TR0spud-EngineerSkin
+  authorName: A5TR0spud
+  websiteUrl: https://thunderstore.io/package/A5TR0spud/EngineerSkin/
+  displayName: EngineerSkin
+  description: bungus gang bungus gang
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553650511
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2115
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 0
+    minor: 2
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\A5TR0spud-EngineerSkin\icon.png
+- manifestVersion: 1
+  name: Nuxlar-AltMithrixTheme
+  authorName: Nuxlar
+  websiteUrl: https://thunderstore.io/package/Nuxlar/AltMithrixTheme/
+  displayName: AltMithrixTheme
+  description: Alt song for mithrix's fight
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553650828
+  loaders: []
+  dependencies:
+    - RiskofThunder-R2API_Sound-1.0.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Nuxlar-AltMithrixTheme\icon.png
+- manifestVersion: 1
+  name: Nuxlar-UmbralMithrix
+  authorName: Nuxlar
+  websiteUrl: https://thunderstore.io/package/Nuxlar/UmbralMithrix/
+  displayName: UmbralMithrix
+  description: Now maintained by Goorakh at UmbralMithrixFork.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553651155
+  loaders: []
+  dependencies:
+    - Goorakh-UmbralMithrixFork-2.5.2
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 5
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Nuxlar-UmbralMithrix\icon.png
+- manifestVersion: 1
+  name: Dragonyck-RTAutoSprintEx
+  authorName: Dragonyck
+  websiteUrl: https://thunderstore.io/package/Dragonyck/RTAutoSprintEx/
+  displayName: RTAutoSprintEx
+  description: RTAutoSprint fully fixed and enhanced with more features for SOTS.
+    Sprint automatically, but only when you would be allowed to do so in the
+    first place.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553651457
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 2
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Dragonyck-RTAutoSprintEx\icon.png
+- manifestVersion: 1
+  name: KingEnderBrine-ProperSave
+  authorName: KingEnderBrine
+  websiteUrl: https://thunderstore.io/package/KingEnderBrine/ProperSave/
+  displayName: ProperSave
+  description: Saves your progress at the start of the stage so you can load later
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553651772
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1905
+    - RiskofThunder-HookGenPatcher-1.2.3
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 12
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\KingEnderBrine-ProperSave\icon.png
+- manifestVersion: 1
+  name: Goorakh-RetryButton
+  authorName: Goorakh
+  websiteUrl: https://thunderstore.io/package/Goorakh/RetryButton/
+  displayName: RetryButton
+  description: Adds a button to the defeat screen that restarts the last stage
+    instead of ending the run. Serverside.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553652089
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+    - RiskofThunder-HookGenPatcher-1.2.4
+    - RiskofThunder-R2API_Core-5.1.1
+    - KingEnderBrine-ProperSave-2.11.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Goorakh-RetryButton\icon.png
+- manifestVersion: 1
+  name: Cuppa-DontLeaveMeWithBlueOrbs
+  authorName: Cuppa
+  websiteUrl: https://thunderstore.io/package/Cuppa/DontLeaveMeWithBlueOrbs/
+  displayName: DontLeaveMeWithBlueOrbs
+  description: Keeps Newt Altars interactable until you exit the level.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553652391
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 0
+    minor: 1
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Cuppa-DontLeaveMeWithBlueOrbs\icon.png
+- manifestVersion: 1
+  name: RuneFox237-Teleporter_Turrets
+  authorName: RuneFox237
+  websiteUrl: https://thunderstore.io/package/RuneFox237/Teleporter_Turrets/
+  displayName: Teleporter_Turrets
+  description: Teleports Turrets to Teleporter on activation
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553652702
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.1903
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 3
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RuneFox237-Teleporter_Turrets\icon.png
+- manifestVersion: 1
+  name: HIFU-LookStraightDown
+  authorName: HIFU
+  websiteUrl: https://thunderstore.io/package/HIFU/LookStraightDown/
+  displayName: LookStraightDown
+  description: Allows you to look straight down, and straight up. Configurable. My
+    first SOTS mod update, I have like 50 mods to update HELP M-
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553653017
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 5
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\HIFU-LookStraightDown\icon.png
+- manifestVersion: 1
+  name: noevain-RemoveTwisted
+  authorName: noevain
+  websiteUrl: https://thunderstore.io/package/noevain/RemoveTwisted/
+  displayName: RemoveTwisted
+  description: Remove the worst elite type in the game
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553653328
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.4
+    - RiskofThunder-R2API_Director-2.1.3
+    - RiskofThunder-R2API_Elites-1.0.4
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\noevain-RemoveTwisted\icon.png
+- manifestVersion: 1
+  name: DestroyedClone-BossDamageTracker
+  authorName: DestroyedClone
+  websiteUrl: https://thunderstore.io/package/DestroyedClone/BossDamageTracker/
+  displayName: BossDamageTracker
+  description: When a boss dies, shows the top three damage dealers.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553653628
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - tristanmcpherson-R2API-3.0.59
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\DestroyedClone-BossDamageTracker\icon.png
+- manifestVersion: 1
+  name: rainyuu-Pingprovements
+  authorName: rainyuu
+  websiteUrl: https://thunderstore.io/package/rainyuu/Pingprovements/
+  displayName: Pingprovements
+  description: Several improvements to Pings, like multiple pings and adjustable
+    timers or colors per type
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553653945
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.9
+    - RiskofThunder-HookGenPatcher-1.2.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 8
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\rainyuu-Pingprovements\icon.png
+- manifestVersion: 1
+  name: Goorakh-NoMoreMath
+  authorName: Goorakh
+  websiteUrl: https://thunderstore.io/package/Goorakh/NoMoreMath/
+  displayName: NoMoreMath
+  description: Reduces the need for tedious head math, or maybe you're just bad at it.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553654259
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+    - RiskofThunder-HookGenPatcher-1.2.4
+    - RiskofThunder-R2API_Core-5.1.1
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 1
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Goorakh-NoMoreMath\icon.png
+- manifestVersion: 1
+  name: itsschwer-DamageLog
+  authorName: itsschwer
+  websiteUrl: https://thunderstore.io/package/itsschwer/DamageLog/
+  displayName: DamageLog
+  description: Adds a damage log to the HUD to show what you have taken damage
+    from recently — [ client-side ] — please read the README!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553654572
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 7
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\itsschwer-DamageLog\icon.png
+- manifestVersion: 1
+  name: score-MiscFixes
+  authorName: score
+  websiteUrl: https://thunderstore.io/package/score/MiscFixes/
+  displayName: MiscFixes
+  description: Fixes some bugs
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553654883
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 2
+    patch: 8
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\score-MiscFixes\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_Rulebook
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_Rulebook/
+  displayName: R2API_Rulebook
+  description: API for registering rules to the Rule Catalog
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553655182
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.8
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_Rulebook\icon.png
+- manifestVersion: 1
+  name: Nebby-LoadingScreenSpriteFix
+  authorName: Nebby
+  websiteUrl: https://thunderstore.io/package/Nebby/LoadingScreenSpriteFix/
+  displayName: LoadingScreenSpriteFix
+  description: API for adding new Loading Sprites to the Loading Screen, also
+    fixes sprite overlapping
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553655485
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2117
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 2
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\Nebby-LoadingScreenSpriteFix\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_StringSerializerExtensions
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_StringSerializerExtensions/
+  displayName: R2API_StringSerializerExtensions
+  description: Increased string serializer support
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553655780
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2109
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.0.11
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_StringSerializerExtensions\icon.png
+- manifestVersion: 1
+  name: RiskofThunder-R2API_ProcType
+  authorName: RiskofThunder
+  websiteUrl: https://thunderstore.io/package/RiskofThunder/R2API_ProcType/
+  displayName: R2API_ProcType
+  description: API for registering proc types
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553656096
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2113
+    - RiskofThunder-HookGenPatcher-1.2.3
+    - RiskofThunder-R2API_Core-5.1.5
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 2
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskofThunder-R2API_ProcType\icon.png
+- manifestVersion: 1
+  name: RiskOfBrainrot-ChillRework
+  authorName: RiskOfBrainrot
+  websiteUrl: https://thunderstore.io/package/RiskOfBrainrot/ChillRework/
+  displayName: ChillRework
+  description: Adds a new 'Chill' damage type for the 2R4R family of mods. Try
+    ArtificerExtended!
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553656396
+  loaders: []
+  dependencies:
+    - RiskofThunder-R2API_DamageType-1.1.2
+    - RiskofThunder-R2API_Language-1.0.1
+    - RiskofThunder-R2API_ContentManagement-1.0.6
+    - RiskofThunder-R2API_RecalculateStats-1.4.0
+    - bbepis-BepInExPack-5.4.2116
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 3
+    patch: 5
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskOfBrainrot-ChillRework\icon.png
+- manifestVersion: 1
+  name: RiskOfBrainrot-JetHack
+  authorName: RiskOfBrainrot
+  websiteUrl: https://thunderstore.io/package/RiskOfBrainrot/JetHack/
+  displayName: JetHack
+  description: Fixes hover-toggle to remember its previous state after Ion
+    Surging. Client-sided and mod compatible.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553656693
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2116
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 0
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\profiles\FrenzV2\BepInEx\plugins\RiskOfBrainrot-JetHack\icon.png
+- manifestVersion: 1
+  name: viliger-RegisterCommandChest
+  authorName: viliger
+  websiteUrl: https://thunderstore.io/package/viliger/RegisterCommandChest/
+  displayName: RegisterCommandChest
+  description: Registers unused Command Chest to game's catalogue. Mod does
+    nothing on its own.
+  gameVersion: "0"
+  networkMode: both
+  packageType: other
+  installMode: managed
+  installedAtTime: 1743553656998
+  loaders: []
+  dependencies:
+    - bbepis-BepInExPack-5.4.2102
+  incompatibilities: []
+  optionalDependencies: []
+  versionNumber:
+    major: 1
+    minor: 0
+    patch: 1
+  enabled: true
+  icon: C:\Users\Chandler\AppData\Roaming\r2modmanPlus-local\RiskOfRain2\cache\viliger-RegisterCommandChest\1.0.1\icon.png
