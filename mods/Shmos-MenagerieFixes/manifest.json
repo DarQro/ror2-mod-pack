@@ -1,0 +1,9 @@
+{
+  "name": "MenagerieFixes",
+  "version_number": "0.1.0",
+  "website_url": "",
+  "description": "Animation, melee effect and Tumbrel ball toggle fixes for Menagerie 0.1.0. Client-side.",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2122"
+  ]
+}
