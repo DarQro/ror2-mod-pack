@@ -1,6 +1,6 @@
 {
     "name": "Menagerie",
-    "version_number": "0.1.0",
+    "version_number": "0.1.1",
     "website_url": "",
     "description": "A new survivor: a courier with a blaster and a bracer that turns them into eight very different creatures, or whatever they last scanned.",
     "dependencies": [
