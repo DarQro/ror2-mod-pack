@@ -47,6 +47,13 @@ Void items need Survivors of the Void, the Food item needs Alloyed Collective an
 
 ## Changes
 
+**1.4.0**
+- Cinder and Boreal magic now follows both forms from idle through sprinting, jumps, long falls and landings.
+- Coiled Glaive cuts leave luminous crescents. Rend tears three trails through the air, and bite attacks pull a seal inward.
+- Soulpiercer draws a spinning seal while aiming, a crescent around the flying blade and a collapsing ring on perfect catches.
+- Gravebloom, Howl, Pounce and form changes raise a crown of shards. Ashen Roll and Wraith Step pass through glowing gates.
+- Damage, cooldowns and animation timings are unchanged.
+
 **1.3.0**
 - Soulpiercer accepts left-click catches after you release aim. Perfect catches can reset it indefinitely, with three timing zones and a 20% damage bonus after the third perfect catch.
 - Form swaps are free. The damage and barrier effects share a 5-second cooldown, and shifts no longer lift you into the air.
