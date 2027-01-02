@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2
+
+- The Summoner's Empathy Cores give one red and one green probe. With Artifact of Swarms they gave four.
+
 ## 2.0.1
 
 - Wisp Swarm sends out three small magic missiles. Hold the button to charge a long beam that goes through enemies.
