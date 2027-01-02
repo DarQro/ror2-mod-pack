@@ -13,7 +13,8 @@ using UnityEngine.UI;
 
 namespace ItemQueue
 {
-    /// The "Item queue" button and editor in the lobby. Shown to everyone while Artifact of Foresight is on.
+    /// The item queue editor while Artifact of Foresight is on. In the lobby it edits the saved queue.
+    /// During a run its button is on the scoreboard, and it edits what is left of this run's queue.
     internal sealed class QueuePanel : MonoBehaviour
     {
         private static readonly Color Dim = new Color(0f, 0f, 0f, 0.75f);
@@ -31,9 +32,11 @@ namespace ItemQueue
             public Image underline;
         }
 
+        private HUD hud; // null in the lobby
+        private int shownVersion;
         private GameObject template;
         private GameObject openButton;
-        private LanguageTextMeshController openLabel;
+        private Action<string> setOpenLabel;
         private Transform savedRuns;
         private Vector2 home;
         private GameObject root;
@@ -57,6 +60,17 @@ namespace ItemQueue
             }
         }
 
+        [HarmonyPatch]
+        internal static class RunPatches
+        {
+            [HarmonyPostfix, HarmonyPatch(typeof(HUD), nameof(HUD.Awake))]
+            private static void HudCreated(HUD __instance)
+            {
+                try { __instance.gameObject.AddComponent<QueuePanel>().BuildForRun(__instance); }
+                catch (Exception e) { ItemQueuePlugin.Log.LogError($"Could not add the Edit item queue button: {e}"); }
+            }
+        }
+
         private static bool ArtifactSelected
         {
             get
@@ -73,7 +87,8 @@ namespace ItemQueue
             template = transform.GetChild(2).GetChild(4).GetChild(0).gameObject;
             openButton = MakeButton(template.transform.parent, "Item queue", Open).gameObject;
             openButton.name = "[ItemQueue] Item queue";
-            openLabel = openButton.GetComponentInChildren<LanguageTextMeshController>(true);
+            LanguageTextMeshController label = openButton.GetComponentInChildren<LanguageTextMeshController>(true);
+            setOpenLabel = text => label.token = text;
             RectTransform rect = openButton.GetComponent<RectTransform>();
             rect.anchorMin = rect.anchorMax = new Vector2(1f, 1.5f);
             home = rect.anchoredPosition;
@@ -81,11 +96,42 @@ namespace ItemQueue
             UpdateOpenLabel();
         }
 
+        private void BuildForRun(HUD owner)
+        {
+            hud = owner;
+            queue = new List<PickupIndex>();
+            // Below the scoreboard, which already shows the cursor while it is open.
+            MPButton button = TextButton(hud.scoreboardPanel.transform, "", Open, out TextMeshProUGUI label);
+            ColorBlock colors = button.colors;
+            colors.normalColor = Back;
+            colors.highlightedColor = colors.selectedColor = new Color(0.2f, 0.24f, 0.33f, 1f);
+            button.colors = colors;
+            openButton = button.gameObject;
+            openButton.name = "[ItemQueue] Edit item queue";
+            Place(openButton.GetComponent<RectTransform>(), new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(-150, -56), new Vector2(150, -8));
+            setOpenLabel = text => label.text = text;
+            openButton.SetActive(false);
+        }
 
+        private void UpdateInRun()
+        {
+            bool show = ItemQueuePlugin.ForesightOn && Queue.Version > 0 && hud.localUserViewer != null &&
+                hud.localUserViewer == LocalUserManager.GetFirstLocalUser();
+            if (openButton.activeSelf != show) openButton.SetActive(show);
+            if (show && shownVersion != Queue.Version)
+            {
+                shownVersion = Queue.Version;
+                queue = Queue.Mine;
+                UpdateOpenLabel();
+                if (root && root.activeSelf) Refresh();
+            }
+            if (root && root.activeSelf && (!show || !hud.scoreboardPanel.activeSelf)) Close();
+        }
 
         private void Update()
         {
             if (!openButton) return;
+            if (hud) { UpdateInRun(); return; }
             bool show = ArtifactSelected && !Run.instance;
             if (openButton.activeSelf != show) openButton.SetActive(show);
             if (show)
@@ -111,6 +157,9 @@ namespace ItemQueue
         private void Close()
         {
             if (root) root.SetActive(false);
+            // The game treats a selected button as an open menu, even a hidden one, and would hold the player still.
+            MPEventSystem events = hud && hud.localUserViewer != null ? hud.localUserViewer.eventSystem : null;
+            if (events && events.currentSelectedGameObject && !events.currentSelectedGameObject.activeInHierarchy) events.SetSelectedGameObject(null);
         }
 
         // ---- contents ----
@@ -141,13 +190,14 @@ namespace ItemQueue
 
         private static bool ExpansionOn(PickupDef def)
         {
+            if (Run.instance) return Run.instance.IsPickupAvailable(def.pickupIndex);
             ExpansionDef expansion = def.requiredExpansion;
             return !expansion || expansion.enabledChoice == null || !PreGameController.instance ||
                 PreGameController.instance.readOnlyRuleBook.IsChoiceActive(expansion.enabledChoice);
         }
 
         private static bool Unlocked(PickupDef def) =>
-            !def.unlockableDef || LocalUserManager.readOnlyLocalUsersList.Any(u => u.userProfile.HasUnlockable(def.unlockableDef));
+            Run.instance || !def.unlockableDef || LocalUserManager.readOnlyLocalUsersList.Any(u => u.userProfile.HasUnlockable(def.unlockableDef));
 
         private void Show(Tab tab)
         {
@@ -181,12 +231,17 @@ namespace ItemQueue
 
         private void Changed()
         {
-            Queue.StoreSaved(queue);
+            if (hud) Queue.ClientEdit(queue);
+            else Queue.StoreSaved(queue);
             UpdateOpenLabel();
             Refresh();
         }
 
-        private void UpdateOpenLabel() => openLabel.token = queue.Count == 0 ? "Item queue" : $"Item queue ({queue.Count})";
+        private void UpdateOpenLabel()
+        {
+            string name = hud ? "Edit item queue" : "Item queue";
+            setOpenLabel(queue.Count == 0 ? name : $"{name} ({queue.Count})");
+        }
 
         private void Refresh()
         {
@@ -206,7 +261,9 @@ namespace ItemQueue
             List<int> slots = SlotsOf(current);
             queueLabel.text = slots.Count == 0 ? $"{current.name} queue" : $"{current.name} queue: click to remove, drag to reorder";
             emptyLabel.gameObject.SetActive(slots.Count == 0);
-            emptyLabel.text = $"Nothing queued. {current.name} drops will be random.";
+            emptyLabel.text = hud && ItemQueuePlugin.IsOn(RoR2Content.Artifacts.commandArtifactDef)
+                ? $"Nothing queued. You'll pick {current.name.ToLowerInvariant()} drops yourself."
+                : $"Nothing queued. {current.name} drops will be random.";
             for (int i = 0; i < slots.Count; i++)
             {
                 int slot = slots[i];
@@ -238,7 +295,7 @@ namespace ItemQueue
             int column = Mathf.Clamp(Mathf.FloorToInt(at.x / (Chip + Gap)), 0, columns - 1);
             int row = Mathf.Max(0, Mathf.FloorToInt(-at.y / (Chip + Gap)));
             // Chips replaced this frame are destroyed at the end of it and sit in front until then.
-            int first = chips.GetComponentsInChildren<QueueChip>().Min(c => c.transform.GetSiblingIndex());
+            int first = chips.GetComponentsInChildren<QueueChip>().Select(c => c.transform.GetSiblingIndex()).DefaultIfEmpty(0).Min();
             return Mathf.Clamp(first + row * columns + column, first, chips.childCount - 1);
         }
 
@@ -246,7 +303,7 @@ namespace ItemQueue
 
         private void BuildPanel()
         {
-            root = Box("[ItemQueue] Panel", transform, Dim).gameObject;
+            root = Box("[ItemQueue] Panel", hud ? hud.mainContainer.transform : transform, Dim).gameObject;
             Stretch(root.GetComponent<RectTransform>());
             RectTransform box = Box("Box", root.transform, Back).rectTransform;
             box.anchorMin = new Vector2(0.13f, 0.07f);
@@ -259,7 +316,9 @@ namespace ItemQueue
             Place(close.GetComponent<RectTransform>(), new Vector2(1, 1), new Vector2(1, 1), new Vector2(-188, -68), new Vector2(-28, -20));
             Button clear = MakeButton(box, "Clear all", () => { queue.Clear(); Changed(); });
             Place(clear.GetComponent<RectTransform>(), new Vector2(1, 1), new Vector2(1, 1), new Vector2(-360, -68), new Vector2(-200, -20));
-            TextMeshProUGUI help = Text(box, "A drop becomes the next item of its tier in your queue. Each item is used once.", 22f, Muted);
+            TextMeshProUGUI help = Text(box, hud
+                ? "Changes only affect this run. Your lobby queue stays as it was."
+                : "A drop becomes the next item of its tier in your queue. Each item is used once.", 22f, Muted);
             Place(help.rectTransform, new Vector2(0, 1), new Vector2(1, 1), new Vector2(28, -108), new Vector2(-28, -76));
 
             RectTransform row = new GameObject("Tabs", typeof(RectTransform)).GetComponent<RectTransform>();
@@ -355,8 +414,20 @@ namespace ItemQueue
             return button;
         }
 
+        private static MPButton TextButton(Transform parent, string label, UnityAction action, out TextMeshProUGUI text)
+        {
+            MPButton button = FlatButton(parent, new Color(1f, 1f, 1f, 0.1f));
+            button.onClick.AddListener(action);
+            text = Text(button.transform, label, 22f, Color.white);
+            text.alignment = TextAlignmentOptions.Center;
+            Stretch(text.rectTransform);
+            return button;
+        }
+
+        /// The lobby has a button to copy. The HUD doesn't, so a plain one is made there.
         private Button MakeButton(Transform parent, string label, UnityAction action)
         {
+            if (!template) return TextButton(parent, label, action, out _);
             GameObject go = Instantiate(template, parent);
             go.name = label;
             go.SetActive(true);

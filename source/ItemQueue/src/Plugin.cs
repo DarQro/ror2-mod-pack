@@ -29,7 +29,7 @@ namespace ItemQueue
     public sealed class ItemQueuePlugin : BaseUnityPlugin
     {
         public const string Guid = "com.shmos.itemqueue";
-        public const string Version = "1.0.0";
+        public const string Version = "1.1.0";
         internal const string ProperSaveGuid = "com.KingEnderBrine.ProperSave";
 
         internal static ManualLogSource Log;
@@ -41,6 +41,8 @@ namespace ItemQueue
         /// Monsters drop items straight into inventories, one player at a time.
         internal static ArtifactDef Tribute;
 
+        internal static Sprite PickIcon;
+
         internal static bool ForesightOn => IsOn(Foresight);
         internal static bool TributeOn => IsOn(Tribute);
 
@@ -51,12 +53,14 @@ namespace ItemQueue
         {
             Log = Logger;
             SavedQueue = Config.Bind("Queue", "Items", "",
-                "Your item queue. Edit it in the lobby with the Item queue button.");
+                "Your item queue. Edit it in the lobby with the Item queue button. Changes made during a run are not saved here.");
 
             Foresight = AddArtifact("ShmosForesight", "FORESIGHT", "foresight", "Artifact of Foresight",
-                "Random drops become the next item of the same tier in your queue. Set it with the Item queue button in the lobby.");
+                "Random drops become the next item of the same tier in your queue. Set it with the Item queue button in the lobby, or hold the scoreboard key during a run.");
             Tribute = AddArtifact("ShmosTribute", "TRIBUTE", "tribute", "Artifact of Tribute",
-                "Monsters can drop items on death, but chests no longer spawn. Items go straight to players' inventories, taking turns.");
+                "Monsters can drop items on death, but chests no longer spawn. Items go straight to players' inventories, taking turns. With Artifact of Command, each player picks theirs.");
+
+            PickIcon = Icon("pick.png");
 
             Harmony harmony = new Harmony(Guid);
             Patch(harmony, typeof(Net.Patches));
@@ -64,6 +68,8 @@ namespace ItemQueue
             Patch(harmony, typeof(Queue.ChosenItemPatches));
             Patch(harmony, typeof(Delivery.Patches));
             Patch(harmony, typeof(QueuePanel.Patches));
+            Patch(harmony, typeof(QueuePanel.RunPatches));
+            Patch(harmony, typeof(PickPrompt.Patches));
             Delivery.Init();
             if (Chainloader.PluginInfos.ContainsKey(ProperSaveGuid))
             {

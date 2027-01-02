@@ -66,10 +66,12 @@ namespace ItemQueue
 
             for (int i = 0; i < MaxRerolls && rolled.isValid; i++)
             {
-                if ((ItemQueuePlugin.ForesightOn && Queue.TryTake(master, ref rolled, true)) || FitsInventory(master.inventory, rolled.pickupIndex))
+                bool queued = ItemQueuePlugin.ForesightOn && Queue.TryTake(master, ref rolled, true);
+                if (queued || FitsInventory(master.inventory, rolled.pickupIndex))
                 {
                     Queue.State.TookTurn(next);
-                    Give(master, rolled);
+                    // With Artifact of Command on, anything the queue didn't decide is the player's choice.
+                    if (queued || !Picks.TryAdd(master, next, rolled)) Give(master, rolled);
                     return true;
                 }
                 // For example equipment for someone whose slot is full. Roll again so they still get something.

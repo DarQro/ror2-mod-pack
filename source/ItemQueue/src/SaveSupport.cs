@@ -2,7 +2,7 @@ using ProperSave;
 
 namespace ItemQueue
 {
-    /// Keeps remaining queues and turns in ProperSave saves. Only touched when ProperSave is installed.
+    /// Keeps remaining queues, turns and waiting picks in ProperSave saves. Only touched when ProperSave is installed.
     internal static class SaveSupport
     {
         internal static void Init()
@@ -11,7 +11,9 @@ namespace ItemQueue
             Loading.OnLoadingEnded += save =>
             {
                 string text = save?.TryGetModdedData<string>(ItemQueuePlugin.Guid);
-                if (text != null) Queue.State = RunState.Load(text);
+                if (text == null) return;
+                Queue.State = RunState.Load(text);
+                Queue.SendAll();
             };
         }
     }

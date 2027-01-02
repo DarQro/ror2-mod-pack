@@ -65,21 +65,49 @@ namespace ItemQueue
         internal static string Key(NetworkUser user) =>
             (user.id.value != 0 ? user.id.value.ToString() : user.id.strValue ?? "") + ":" + user.id.subId;
 
-        /// The first queue a player sends counts for the whole run, so rejoining can't refill it.
+        /// Sent once by every player who enters the run. Only the first one counts, so rejoining can't refill a queue.
         internal static void ServerSubmit(NetworkUser user, List<PickupIndex> items)
         {
             if (!Run.instance) return;
-            int skipped = 0;
-            if (!State.Queues.ContainsKey(Key(user)))
-            {
-                List<PickupIndex> usable = items.Where(p => PickupCatalog.GetPickupDef(p) != null &&
-                    PickupTransmutationManager.GetGroupFromPickupIndex(p) != null && Run.instance.IsPickupAvailable(p)).ToList();
-                skipped = items.Count - usable.Count;
-                State.Queues[Key(user)] = usable.Select(p => PickupCatalog.GetPickupDef(p).internalName).ToList();
-            }
-            Net.SendState(user, Remaining(user), skipped);
+            Picks.Send(user);
+            if (!ItemQueuePlugin.ForesightOn) return;
+            int skipped = State.Queues.ContainsKey(Key(user)) ? 0 : Store(user, items);
+            SendState(user, skipped);
             Net.SendMarks(user, InstanceTracker.GetInstancesList<GenericPickupController>()
                 .Where(p => p.GetComponent<Marked>()).Select(p => p.netId).ToList());
+        }
+
+        /// A queue changed during the run. If an item was used in the meantime the edit is out of date,
+        /// and accepting it would bring that item back, so the player gets the current queue instead.
+        internal static void ServerEdit(NetworkUser user, List<PickupIndex> items, int taken)
+        {
+            if (!Run.instance || !ItemQueuePlugin.ForesightOn || !State.Queues.ContainsKey(Key(user))) return;
+            int skipped = 0;
+            if (taken == State.Taken(Key(user)) && (skipped = Store(user, items)) == 0) return;
+            SendState(user, skipped);
+        }
+
+        /// Returns how many items were left out because this run doesn't have them.
+        private static int Store(NetworkUser user, List<PickupIndex> items)
+        {
+            List<string> usable = items.Where(p => PickupCatalog.GetPickupDef(p) != null &&
+                    PickupTransmutationManager.GetGroupFromPickupIndex(p) != null && Run.instance.IsPickupAvailable(p))
+                .Select(p => PickupCatalog.GetPickupDef(p).internalName).ToList();
+            State.Queues[Key(user)] = usable;
+            return items.Count - usable.Count;
+        }
+
+        private static void SendState(NetworkUser user, int skipped) =>
+            Net.SendState(user, Remaining(user), skipped, State.Taken(Key(user)));
+
+        /// After a save is loaded, for players who were told about the run before that.
+        internal static void SendAll()
+        {
+            foreach (NetworkUser user in NetworkUser.readOnlyInstancesList)
+            {
+                if (State.Queues.ContainsKey(Key(user))) SendState(user, 0);
+                Picks.Send(user);
+            }
         }
 
         private static List<PickupIndex> Remaining(NetworkUser user) =>
@@ -95,9 +123,9 @@ namespace ItemQueue
             int i = Match(queue, pickup, master.inventory, delivery);
             if (i < 0) return false;
             pickup = pickup.WithPickupIndex(queue[i]);
-            queue.RemoveAt(i);
             State.Queues[Key(user)].RemoveAt(i);
-            Net.SendState(user, queue, 0);
+            State.TookOne(Key(user));
+            SendState(user, 0);
             return true;
         }
 
@@ -108,6 +136,12 @@ namespace ItemQueue
 
         private static Run sentFor;
         private static List<PickupIndex> mine = new List<PickupIndex>();
+        private static int mineTaken;
+
+        /// Goes up whenever the host sends a new queue. 0 until the first one arrives.
+        internal static int Version { get; private set; }
+
+        internal static List<PickupIndex> Mine => mine.ToList();
         private static readonly HashSet<NetworkInstanceId> marks = new HashSet<NetworkInstanceId>();
 
         internal static void ClientUpdate()
@@ -117,10 +151,12 @@ namespace ItemQueue
                 if (sentFor is null) return;
                 sentFor = null;
                 mine.Clear();
+                Version = 0;
+                Picks.ClientReset();
                 marks.Clear();
                 return;
             }
-            if (sentFor == Run.instance || !ItemQueuePlugin.ForesightOn || !Stage.instance || ClientScene.readyConnection == null) return;
+            if (sentFor == Run.instance || !(ItemQueuePlugin.ForesightOn || ItemQueuePlugin.TributeOn) || !Stage.instance || ClientScene.readyConnection == null) return;
             List<NetworkUser> users = LocalUserManager.readOnlyLocalUsersList.Select(u => u.currentNetworkUser).ToList();
             if (users.Count == 0 || users.Any(u => !u)) return;
             sentFor = Run.instance;
@@ -128,13 +164,30 @@ namespace ItemQueue
             foreach (NetworkUser user in users) Net.SubmitQueue(user, saved);
         }
 
-        internal static void ClientState(List<PickupIndex> items, int skipped)
+        /// The local player changed their queue during the run.
+        internal static void ClientEdit(List<PickupIndex> items)
+        {
+            NetworkUser user = LocalUserManager.GetFirstLocalUser()?.currentNetworkUser;
+            if (!user) return;
+            mine = items.ToList();
+            Net.EditQueue(user, mine, mineTaken);
+            UpdatePreviews();
+        }
+
+        internal static void ClientState(List<PickupIndex> items, int skipped, int taken)
         {
             mine = items;
+            mineTaken = taken;
+            Version++;
             if (skipped > 0)
                 Chat.AddMessage(skipped == 1
                     ? "<style=cEvent>1 queued item isn't available in this run and was skipped.</style>"
                     : $"<style=cEvent>{skipped} queued items aren't available in this run and were skipped.</style>");
+            UpdatePreviews();
+        }
+
+        private static void UpdatePreviews()
+        {
             foreach (GenericPickupController pickup in InstanceTracker.GetInstancesList<GenericPickupController>())
                 if (marks.Contains(pickup.netId)) pickup.ForcePickupDisplayUpdate();
         }
