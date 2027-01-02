@@ -1,0 +1,10 @@
+{
+  "name": "ModCheck",
+  "author": "Shmos",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Says why you were disconnected or could not join, and lists the mods to install, change or turn off to match the host.",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2122"
+  ]
+}
