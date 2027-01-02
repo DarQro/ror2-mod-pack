@@ -21,3 +21,7 @@ The rest of the mod set comes from Thunderstore through a profile code in `PROFI
 - Don't edit `mods\`, `source\`, `PROFILE_CODE.txt`, or `setup.ps1`.
 - Don't install or update other mods unless they ask.
 - r2modman may be open. If a file is locked, ask them to close r2modman and try again.
+
+## For the owner's sessions
+
+If the owner asks for a mod change, build, or install, also follow `AGENTS.md`: update `mods\` with the new version, commit, and push to `origin master`. A friend's session doesn't do this; it only sets up the mods as described above.
