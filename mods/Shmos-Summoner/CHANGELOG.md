@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.1
+
+- Votive Candle: each hit has a 25% chance to heal, instead of always healing.
+
 ## 2.1.0
 
 Five items now work for you and all of your minions together:
