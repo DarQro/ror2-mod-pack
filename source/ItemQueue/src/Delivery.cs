@@ -46,19 +46,20 @@ namespace ItemQueue
 
         private static void OnCardWeight(DirectorCard card, ref float weight) { if (!SacrificeOn) SacrificeArtifactManager.CalcCardWeight(card, ref weight); }
 
-        /// Gives a monster's drop to the player whose turn it is. Dead players are included, because they
-        /// keep their items for the next stage. Returns false when nobody could take it.
+        /// Gives a monster's drop to the player whose turn it is. Dead players are passed over and get
+        /// nothing for the turns they miss. Returns false when nobody could take it.
         private static bool Deliver(UniquePickup rolled)
         {
             Dictionary<string, CharacterMaster> masters = new Dictionary<string, CharacterMaster>();
             List<string> order = new List<string>();
+            List<string> dead = new List<string>();
             foreach (PlayerCharacterMasterController player in PlayerCharacterMasterController.instances)
             {
                 if (!player.isConnected || !player.networkUser || !player.master || !player.master.inventory) continue;
                 string key = Queue.Key(player.networkUser);
                 if (masters.ContainsKey(key)) continue;
                 masters[key] = player.master;
-                order.Add(key);
+                (player.master.IsDeadAndOutOfLivesServer() ? dead : order).Add(key);
             }
             string next = Queue.State.NextTurn(order);
             if (next == null) return false;
@@ -69,6 +70,7 @@ namespace ItemQueue
                 bool queued = ItemQueuePlugin.ForesightOn && Queue.TryTake(master, ref rolled, true);
                 if (queued || FitsInventory(master.inventory, rolled.pickupIndex))
                 {
+                    Queue.State.Skip(dead, next);
                     Queue.State.TookTurn(next);
                     // With Artifact of Command on, anything the queue didn't decide is the player's choice.
                     if (queued || !Picks.TryAdd(master, next, rolled)) Give(master, rolled);

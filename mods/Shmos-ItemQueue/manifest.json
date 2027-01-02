@@ -1,7 +1,7 @@
 {
   "name": "ItemQueue",
   "author": "Shmos",
-  "version_number": "1.1.0",
+  "version_number": "1.2.0",
   "website_url": "",
   "description": "Two artifacts: queue up the items you want before the run, and have monster drops go straight into players' inventories in turns. Use either or both.",
   "dependencies": [

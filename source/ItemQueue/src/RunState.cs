@@ -41,6 +41,14 @@ namespace ItemQueue
             return players.First(p => Turns[p] == lowest);
         }
 
+        /// Players who are out lose the turns that pass, so they don't collect them all on returning.
+        internal void Skip(IEnumerable<string> players, string taker)
+        {
+            int turn = Turns.TryGetValue(taker, out int t) ? t : 0;
+            foreach (string p in players)
+                if (!Turns.TryGetValue(p, out int n) || n < turn) Turns[p] = turn;
+        }
+
         internal void TookTurn(string player) => Turns[player] = (Turns.TryGetValue(player, out int n) ? n : 0) + 1;
 
         /// Position of the first queued item that fits, or -1.

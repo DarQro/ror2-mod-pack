@@ -29,7 +29,7 @@ namespace ItemQueue
     public sealed class ItemQueuePlugin : BaseUnityPlugin
     {
         public const string Guid = "com.shmos.itemqueue";
-        public const string Version = "1.1.0";
+        public const string Version = "1.2.0";
         internal const string ProperSaveGuid = "com.KingEnderBrine.ProperSave";
 
         internal static ManualLogSource Log;

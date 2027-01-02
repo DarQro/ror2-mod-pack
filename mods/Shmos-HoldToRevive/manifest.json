@@ -1,9 +1,9 @@
 {
   "name": "HoldToRevive",
   "author": "Shmos",
-  "version_number": "1.0.0",
+  "version_number": "1.1.0",
   "website_url": "",
-  "description": "Revive dead teammates: stand at their body and hold Interact (E by default) for 6 seconds.",
+  "description": "Revive dead teammates: stand at their body and hold Interact (E by default) for 6 seconds. You have 45 seconds to start.",
   "dependencies": [
     "bbepis-BepInExPack-5.4.2122",
     "RiskofThunder-R2API_Core-5.3.0"

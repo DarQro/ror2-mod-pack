@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>HoldToRevive</AssemblyName>
+    <RootNamespace>HoldToRevive</RootNamespace>
+    <Version>1.1.0</Version>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <PathMap>$(MSBuildProjectDirectory)=HoldToRevive</PathMap>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GameManaged Condition="'$(GameManaged)' == ''">E:\SteamLibrary\steamapps\common\Risk of Rain 2\Risk of Rain 2_Data\Managed</GameManaged>
+    <ProfileBepInEx Condition="'$(ProfileBepInEx)' == ''">$(APPDATA)\r2modmanPlus-local\RiskOfRain2\profiles\Shmos\BepInEx</ProfileBepInEx>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="$(GameManaged)\RoR2.dll" Private="false" />
+    <Reference Include="$(GameManaged)\HGCSharpUtils.dll" Private="false" />
+    <Reference Include="$(GameManaged)\HGUnityUtils.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Assembly-CSharp.dll" Private="false" Condition="Exists('$(GameManaged)\Assembly-CSharp.dll')" />
+    <Reference Include="$(GameManaged)\LegacyResourcesAPI.dll" Private="false" Condition="Exists('$(GameManaged)\LegacyResourcesAPI.dll')" />
+    <Reference Include="$(GameManaged)\com.unity.multiplayer-hlapi.Runtime.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Rewired_Core.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="$(ProfileBepInEx)\core\BepInEx.dll" Private="false" />
+    <Reference Include="$(ProfileBepInEx)\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(ProfileBepInEx)\plugins\RiskofThunder-R2API_Core\R2API.Core\R2API.Core.dll" Private="false" />
+  </ItemGroup>
+</Project>

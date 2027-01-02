@@ -21,7 +21,7 @@ Like Artifact of Sacrifice, but nobody has to run for the items.
 
 - Monsters sometimes drop an item, and it goes straight into a player's inventory. Most chests are gone.
 - Players take turns, wherever they are: player 1 gets the first item, player 2 the next, and so on.
-- Dead players keep their turn and have the items when they return.
+- Dead players are skipped. They get nothing for the turns they miss.
 - Equipment is only given to someone with a free slot. Otherwise they get another roll.
 - Teleporter rewards and other drops still land on the ground.
 - With Artifact of Command also on, you pick your items yourself. They wait for you, and a die appears next to the inventory and sprint hints, with a number if more than one is waiting. Press Interact to pick one from the usual Command window.
