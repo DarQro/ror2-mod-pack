@@ -2,7 +2,13 @@
 
 A fast melee survivor with two bodies: an ember knight with a coiled glaive, and the great cat bound beneath the armor. Dark fantasy look, inspired by feral druids, frost death knights, Acrid and Railgunner.
 
-Everyone in a multiplayer lobby needs the mod.
+Everyone in a multiplayer lobby needs Ashmane 1.5.0 and R2API Networking 1.0.4.
+
+## Primal Awakening
+
+The ten diamonds beneath your crosshair track Fury. Perfect catches earn 25. Consuming Rot earns 20 per afflicted target. Go from a knight attack to a beast attack or back within three seconds for 25. At 100, shift to awaken. The diamonds count down the ten seconds of echo attacks. Fury builds again after Awakening ends.
+
+Try throwing Soulpiercer, shifting to beast and pouncing after it. Shift back as the catch marker hits the bright zone to catch automatically and dive with the glaive. A near miss still refunds half the cooldown.
 
 ## How it plays
 
@@ -43,9 +49,18 @@ Void items need Survivors of the Void, the Food item needs Alloyed Collective an
 
 ## Settings
 
-`BepInEx/config/com.shmos.ashmane.cfg` has the size of the catch window and the Cinderlord Fang drop chance.
+`BepInEx/config/com.shmos.ashmane.cfg` controls the catch window, Cinderlord Fang drop chance and Primal volume. Set Primal volume to 0 to mute the extra audio.
 
 ## Changes
+
+**1.5.0**
+- Primal Awakening lasts 10 seconds. A spectral cat mirrors the beast, three glaives orbit the knight, and attacks echo for 140% damage.
+- Perfect catches empower the next throw. Two add side blades, three add a vortex, and five call down five falling blades.
+- Shift during a melee cut for a 240% spinning claw attack. Shift during Pounce for a 560% diving slam. Soulpiercer stays in flight across form changes.
+- Devour executes non-boss enemies at 15% health or lower. Devour kills spread two Rot stacks within 8 meters and draw the soul back through spectral jaws.
+- Direct Pounce kills refill the skill. Hold utility to chain toward visible enemies near your aim.
+- Leveling up adds glowing seals, horns, a fiery or icy mane, and light trails. Added local catch, growl, rumble, charge and roar effects.
+- Requires R2API Networking 1.0.4 and matching Ashmane versions in multiplayer.
 
 **1.4.0**
 - Cinder and Boreal magic now follows both forms from idle through sprinting, jumps, long falls and landings.

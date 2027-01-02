@@ -1,5 +1,14 @@
 # Ashmane changelog
 
+**1.5.0**
+- Primal Awakening lasts 10 seconds. A spectral cat mirrors the beast, three glaives orbit the knight, and attacks echo for 140% damage.
+- Perfect catches empower the next throw. Two add side blades, three add a vortex, and five call down five falling blades.
+- Shift during a melee cut for a 240% spinning claw attack. Shift during Pounce for a 560% diving slam. Soulpiercer stays in flight across form changes.
+- Devour executes non-boss enemies at 15% health or lower. Devour kills spread two Rot stacks within 8 meters and draw the soul back through spectral jaws.
+- Direct Pounce kills refill the skill. Hold utility to chain toward visible enemies near your aim.
+- Leveling up adds glowing seals, horns, a fiery or icy mane, and light trails. Added local catch, growl, rumble, charge and roar effects.
+- Requires R2API Networking 1.0.4 and matching Ashmane versions in multiplayer.
+
 **1.4.0**
 - Cinder and Boreal magic now follows both forms from idle through sprinting, jumps, long falls and landings.
 - Coiled Glaive cuts leave luminous crescents. Rend tears three trails through the air, and bite attacks pull a seal inward.
