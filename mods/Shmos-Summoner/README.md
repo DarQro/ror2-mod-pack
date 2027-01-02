@@ -47,8 +47,8 @@ Skins: **Crimson** (black followers) and **Azure** (white followers).
 
 | Tier | Items |
 | --- | --- |
-| Common | Votive Candle, Tithe Coin |
-| Uncommon | Sunlit Censer, Gilded Aegis |
+| Common | Tithe Coin |
+| Uncommon | Votive Candle, Sunlit Censer, Gilded Aegis |
 | Legendary | Crown of Noon, Banner of the Sworn |
 | Boss | Champion's Signet (10% chance from teleporter bosses) |
 | Lunar | Blood Ledger, Eclipse Lantern (equipment) |

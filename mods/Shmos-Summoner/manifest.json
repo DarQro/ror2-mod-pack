@@ -1,6 +1,6 @@
 {
     "name": "Summoner",
-    "version_number": "2.0.3",
+    "version_number": "2.1.0",
     "website_url": "",
     "description": "A wizard with three champions: a knight, a mage and a hunter. Swap them mid-fight while they use all of your items. Adds 14 items and 2 equipment.",
     "dependencies": [

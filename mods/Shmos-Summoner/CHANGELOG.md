@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.1.0
+
+Five items now work for you and all of your minions together:
+
+- Votive Candle: hits heal all of you for 1. Now an uncommon item, and so is its void version, Guttering Candle.
+- Tithe Coin: enemies you hit take 15% more damage from minions for 5 seconds. No longer pays gold.
+- Gilded Aegis: kills give all of you a barrier of 15. No longer tied to the Utility skill.
+- Sunlit Censer: kills give all of you damage and attack speed.
+- Blood Ledger: you and your minions deal 35% more damage, but you have 20% less maximum health. No longer costs gold.
+
+The Nightstalker's turret is now a medieval ballista: a wooden crossbow on a braced timber post.
+
 ## 2.0.3
 
 - Switch has a 1 second cooldown (was 4).
