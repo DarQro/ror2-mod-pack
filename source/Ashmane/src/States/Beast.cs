@@ -28,7 +28,7 @@ namespace Ashmane.States
                 form.Beast.Play(Bite ? "bite" : step == 0 ? "swipe_l" : "swipe_r", duration * 1.05f);
                 if (!Bite) form.Beast.Claws(step == 0 ? -1 : 1, duration, -Mathf.Asin(Mathf.Clamp(aim.y, -1f, 1f)) * Mathf.Rad2Deg, Element);
             }
-            if (isAuthority) attack = Overlap(Bite ? "AshBite" : "AshRend", Bite ? 2f : 1.2f, Rot.Type(DamageSource.Primary, Bite ? 2 : 0), Bite ? 400f : 150f);
+            if (isAuthority) attack = Overlap(Bite ? "AshBite" : "AshRend", Bite ? 2.3f : 1.35f, Rot.Type(DamageSource.Primary, Bite ? 2 : 0), Bite ? 400f : 150f);
         }
 
         public override void FixedUpdate()
@@ -40,7 +40,7 @@ namespace Ashmane.States
                 swung = true;
                 Util.PlaySound(Bite ? "Play_acrid_m2_bite_shoot" : "Play_acrid_m1_slash", gameObject);
                 var aim = GetAimRay().direction;
-                if (Bite && form.Beast) form.Beast.Bare(Vfx.Bite(Element, Mouth(aim), Util.QuaternionSafeLookRotation(aim), .8f, BeastAnimator.CloseTime(duration * 1.05f), duration * .7f, transform));
+                if (Bite && form.Beast) form.Beast.Bare(Vfx.Bite(Element, Mouth(aim), Util.QuaternionSafeLookRotation(aim), 1f, BeastAnimator.CloseTime(duration * 1.05f), duration * .7f, transform));
             }
             if (!isAuthority) return;
             if (t >= .24f && t <= .6f && attack.Fire())
@@ -91,7 +91,8 @@ namespace Ashmane.States
                 bitten = true;
                 Util.PlaySound("Play_acrid_R_devour_attack", gameObject);
                 var aim = GetAimRay().direction;
-                if (form.Beast) form.Beast.Bare(Vfx.Bite(Element, Mouth(aim), Util.QuaternionSafeLookRotation(aim), 1.1f, BeastAnimator.CloseTime(duration), duration * .65f, transform));
+                if (form.Beast) form.Beast.Bare(Vfx.Bite(Element, Mouth(aim), Util.QuaternionSafeLookRotation(aim), 1.35f, BeastAnimator.CloseTime(duration), duration * .65f, transform));
+                if (form.Look) form.Look.Flare(.35f);
             }
             // Only the owner's bite does harm. Everyone else looks for something in front of the jaws, for the show of it.
             if (!isAuthority) { if (!fed && t >= .3f && t <= .7f && ItemEffects.AnyEnemyNear(Mouth(GetAimRay().direction), 2f, teamComponent.teamIndex)) Feed(); return; }
@@ -111,7 +112,7 @@ namespace Ashmane.States
         public override InterruptPriority GetMinimumInterruptPriority() => fixedAge < duration * .6f ? InterruptPriority.PrioritySkill : InterruptPriority.Any;
     }
 
-    /// <summary>Howl: spread affliction by voice alone, and work yourself into a frenzy.</summary>
+    /// <summary>Howl: strike nearby enemies with a roar, spread affliction, and work yourself into a frenzy.</summary>
     public class Howl : AshState
     {
         public const float Radius = 20f, BuffTime = 6f;
@@ -123,7 +124,7 @@ namespace Ashmane.States
             base.OnEnter();
             duration = .6f / attackSpeedStat;
             if (form.Beast) form.Beast.Play("roar", duration * 1.2f);
-            Util.PlaySound("Play_acrid_R_shoot", gameObject);
+            Util.PlaySound("Play_bison_charge_attack_tell", gameObject);
         }
 
         public override void FixedUpdate()
@@ -135,13 +136,17 @@ namespace Ashmane.States
         void Voice()
         {
             howled = true;
-            Util.PlaySound("Play_bison_charge_attack_tell", gameObject);
-            if (form.Look) form.Look.Flare(.5f);
-            Vfx.Place(Vfx.slam[Element], characterBody.footPosition, Quaternion.identity, 1.5f, 2f);
+            Util.PlaySound("Play_acrid_R_shoot", gameObject);
+            if (form.Look) form.Look.Flare(.65f);
             if (NetworkServer.active)
             {
+                var at = characterBody.corePosition;
+                Vfx.Shockwave(characterBody.footPosition, Element, Radius);
+                Vfx.Spawn(Vfx.burst[Element], at, 2.8f);
                 characterBody.AddTimedBuff(Buffs.howl, BuffTime);
-                foreach (var e in ItemEffects.EnemiesNear(characterBody.corePosition, Radius, teamComponent.teamIndex)) Rot.Afflict(characterBody, e, 2);
+                if (!isAuthority) crit = RollCrit();
+                Blast(at, Radius, 2f, Rot.Type(DamageSource.Secondary, 0), 0f, proc: .5f);
+                foreach (var e in ItemEffects.EnemiesNear(at, Radius, teamComponent.teamIndex)) Rot.Afflict(characterBody, e, 2);
             }
         }
 
@@ -221,7 +226,8 @@ namespace Ashmane.States
         {
             done = true;
             var at = characterBody.footPosition;
-            Vfx.Spawn(Vfx.slam[form.Element], at, 1f); Vfx.Spawn(Vfx.burst[form.Element], at, Radius * .2f);
+            Vfx.Shockwave(at, form.Element, Radius);
+            Vfx.Spawn(Vfx.slam[form.Element], at, 1.5f); Vfx.Spawn(Vfx.burst[form.Element], at, Radius * .25f);
             ShakeEmitter.CreateSimpleShakeEmitter(at, new Wave { amplitude = .45f, frequency = 12f }, .18f, 20f, true);
             var r = new BlastAttack
             {
@@ -285,6 +291,7 @@ namespace Ashmane.States
     public abstract class Shift : AshState
     {
         const float Duration = .28f;
+        public const float BurstCooldown = 5f;
         protected abstract bool ToBeast { get; }
 
         public override void OnEnter()
@@ -294,22 +301,25 @@ namespace Ashmane.States
             form.SetForm(ToBeast);
             if (form.Look) form.Look.ShiftSweeps(ToBeast);
             Util.PlaySound(ToBeast ? "Play_acrid_R_shoot" : "Play_merc_m2_uppercut", gameObject);
-            Util.PlaySound("Play_fireballsOnHit_impact", gameObject);
+            if (ToBeast) { if (form.Beast) form.Beast.Play("shift", .38f); }
+            else Swing("GroundLight3", .52f, true);
+
             if (NetworkServer.active)
             {
                 if (ToBeast) { if (!characterBody.HasBuff(Buffs.beast)) characterBody.AddBuff(Buffs.beast); }
-                else
+                else if (characterBody.HasBuff(Buffs.beast)) characterBody.RemoveBuff(Buffs.beast);
+
+                if (!characterBody.HasBuff(Buffs.shiftBurstCooldown))
                 {
-                    if (characterBody.HasBuff(Buffs.beast)) characterBody.RemoveBuff(Buffs.beast);
-                    healthComponent.AddBarrier(healthComponent.fullCombinedHealth * .08f);
+                    characterBody.AddTimedBuff(Buffs.shiftBurstCooldown, BurstCooldown);
+                    if (!ToBeast) healthComponent.AddBarrier(healthComponent.fullCombinedHealth * .08f);
+                    if (!isAuthority) crit = RollCrit();
+                    float radius = ToBeast ? 8f : 7f;
+                    Vfx.Shockwave(characterBody.footPosition, Element, radius);
+                    Vfx.Spawn(Vfx.burst[Element], characterBody.corePosition, 2.25f);
+                    Blast(characterBody.corePosition, radius, ToBeast ? 3f : 2.5f, Rot.Type(DamageSource.Special, ToBeast ? 2 : 1), 600f);
                 }
             }
-            if (ToBeast) { if (form.Beast) form.Beast.Play("shift", .5f); }
-            else Swing("GroundLight3", .7f, true);
-            if (!isAuthority) return;
-            float radius = ToBeast ? 8f : 7f;
-            Blast(characterBody.corePosition, radius, ToBeast ? 3f : 2.5f, Rot.Type(DamageSource.Special, ToBeast ? 2 : 1), 600f);
-            if (!isGrounded) characterMotor.velocity.y = Mathf.Max(characterMotor.velocity.y, 8f);
         }
 
         public override void FixedUpdate()

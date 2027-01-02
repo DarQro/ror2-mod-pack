@@ -44,7 +44,7 @@ namespace Ashmane
             return g;
         }
 
-        float frozenAt = -1f, frozen;
+        float frozenAt = -1f;
 
         void Update()
         {
@@ -56,8 +56,8 @@ namespace Ashmane
                 float per = Width / FormController.FlightTime, half = owner.HalfWindow;
                 perfect.sizeDelta = new Vector2(half * 2f * per, Height); good.sizeDelta = new Vector2((half + FormController.GoodMargin) * 2f * per, Height);
                 perfect.anchoredPosition = good.anchoredPosition = new Vector2(X(FormController.WindowCentre), 0f);
-                perfectImage.color = Color.Lerp(hot, Color.white, .25f);
-                frozen = owner.Progress;
+                perfectImage.color = Color.Lerp(hot, Color.white, owner.Heated ? .6f : .25f);
+                cursorImage.color = owner.Heated ? Color.Lerp(hot, Color.white, .5f) : Color.white;
             }
             else
             {
@@ -68,8 +68,9 @@ namespace Ashmane
                 if (owner.Verdict == 0) perfectImage.color = new Color(.3f, .27f, .27f);
                 group.alpha = owner.Verdict == 0 ? .75f : Mathf.Clamp01(1.4f - t * 4f);
             }
-            cursor.anchoredPosition = new Vector2((frozen - .5f) * Width, 0f);
-            for (int i = 0; i < pips.Length; i++) pips[i].color = i < owner.chain ? Color.Lerp(hot, Color.white, .3f) : new Color(.16f, .14f, .14f, .95f);
+            float progress = owner.Verdict < 0 ? owner.Progress : owner.VerdictProgress;
+            cursor.anchoredPosition = new Vector2((progress - .5f) * Width, 0f);
+            for (int i = 0; i < pips.Length; i++) pips[i].color = i < owner.chain ? Color.Lerp(hot, Color.white, owner.Heated ? .65f : .3f) : new Color(.16f, .14f, .14f, .95f);
         }
     }
 }

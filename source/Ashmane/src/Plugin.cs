@@ -35,7 +35,7 @@ namespace Ashmane
     [BepInPlugin(Guid, "Ashmane", Version)]
     public class AshmanePlugin : BaseUnityPlugin
     {
-        public const string Guid = "com.shmos.ashmane", Version = "1.2.0";
+        public const string Guid = "com.shmos.ashmane", Version = "1.3.0";
         internal static AshmanePlugin instance;
 
         void Awake()

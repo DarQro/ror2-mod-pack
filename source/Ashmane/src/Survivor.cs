@@ -110,8 +110,8 @@ namespace Ashmane
             var roll = Build.Skill<SkillDef>("AshenRoll", typeof(States.AshenRoll), "Body", 5f, "AshenRoll", High, combat: false, sprintStop: false);
             roll.baseMaxStock = 2;
             var step = Build.Skill<SkillDef>("WraithStep", typeof(States.WraithStep), "Body", 6f, "WraithStep", High, sprintStop: false, keywords: RotKey);
-            var toBeast = Build.Skill<SkillDef>("BeastShift", typeof(States.BeastShift), "Weapon", 5f, "BeastShift", High, sprintStop: false, keywords: RotKey);
-            var toKnight = Build.Skill<SkillDef>("KnightShift", typeof(States.KnightShift), "Weapon", 5f, "KnightShift", High, sprintStop: false, keywords: RotKey);
+            var toBeast = Build.Skill<SkillDef>("BeastShift", typeof(States.BeastShift), "Weapon", 0f, "BeastShift", High, sprintStop: false, keywords: RotKey);
+            var toKnight = Build.Skill<SkillDef>("KnightShift", typeof(States.KnightShift), "Weapon", 0f, "KnightShift", High, sprintStop: false, keywords: RotKey);
             var rend = Build.Skill<SteppedSkillDef>("Rend", typeof(States.Rend), "Weapon", 0f, "Rend", Any, sprintStop: false, keywords: new[] { Agile, RotKey });
             rend.stepCount = 3; rend.stepGraceDuration = .35f;
             var devour = Build.Skill<SkillDef>("Devour", typeof(States.Devour), "Weapon", 6f, "Devour", Skill, sprintStop: false, keywords: new[] { Agile, RotKey });

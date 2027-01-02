@@ -19,7 +19,7 @@ namespace Ashmane
             new[] { new Key(0f, .5f, .1f, .2f, .4f, .7f, .3f), new Key(.16f, .55f, .35f, -.10f, .35f, .75f, -.56f), new Key(.32f, .10f, .05f, .72f, -.55f, -.18f, .82f), new Key(.52f, -.32f, -.25f, .42f, -.82f, -.45f, .35f), new Key(1f, -.15f, -.20f, .35f, -.70f, -.35f, .45f) },
             new[] { new Key(0f, -.2f, -.2f, .35f, -.7f, -.4f, .3f), new Key(.16f, -.30f, -.30f, .25f, -.76f, -.42f, -.49f), new Key(.33f, .18f, -.12f, .72f, .45f, -.05f, .89f), new Key(.52f, .65f, .32f, .28f, .78f, .52f, .35f), new Key(1f, .5f, .2f, .3f, .6f, .65f, .2f) },
             new[] { new Key(0f, .4f, .5f, .1f, .3f, .8f, -.4f), new Key(.18f, .28f, .76f, .28f, .16f, .68f, -.72f), new Key(.34f, .05f, .18f, .78f, -.08f, -.25f, .96f), new Key(.50f, -.12f, -.42f, .48f, -.28f, -.68f, .68f), new Key(.74f, -.12f, -.42f, .46f, -.28f, -.70f, .66f), new Key(1.25f, .1f, -.3f, .4f, .1f, -.5f, .8f) },
-            new[] { new Key(0f, .3f, .2f, .3f, .2f, .5f, .6f), new Key(.22f, .12f, .40f, .48f, -.05f, -.82f, .57f), new Key(.43f, .05f, -.22f, .52f, 0f, -.98f, .20f), new Key(.68f, .05f, -.22f, .52f, 0f, -.98f, .20f), new Key(.95f, .18f, .15f, .45f, .15f, -.65f, .74f) }
+            new[] { new Key(0f, .3f, .2f, .3f, .2f, .5f, .6f), new Key(.20f, .26f, .73f, .18f, .12f, .78f, -.61f), new Key(.32f, .09f, .32f, .67f, -.05f, -.72f, .68f), new Key(.43f, .02f, -.38f, .60f, 0f, -.98f, .20f), new Key(.68f, .07f, -.28f, .43f, -.28f, -.68f, .66f), new Key(.95f, .18f, .15f, .45f, .15f, -.65f, .74f) }
         };
         /// <summary>When the blade is moving, as a share of the swing.</summary>
         public static readonly Vector2[] strike = { default, new Vector2(.16f, .52f), new Vector2(.16f, .52f), new Vector2(.18f, .50f), new Vector2(.22f, .43f) };

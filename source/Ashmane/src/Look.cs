@@ -97,8 +97,9 @@ namespace Ashmane
 
             if (!blade) blade = Sweep.Create(transform, "AshmaneBladeTrail");
             var path = cutPath; var span = Cuts.strike[step];
-            if (step == 4) { blade.Stop(); return; }
-            bool heavy = step == 3; float reach = heavy ? 1.85f : 1.7f; var normal = cutNormal;
+            bool heavy = step >= 3;
+            float reach = heavy ? 2.02f : 1.83f;
+            var normal = cutNormal;
             blade.Strike((int lane, float t, float lead, out Vector3 a, out Vector3 b) =>
             {
                 Cuts.Sample(path, t, out var hand, out var along);
@@ -107,26 +108,26 @@ namespace Ashmane
                 float mid = Mathf.Sin(Mathf.InverseLerp(span.x, span.y, t) * Mathf.PI), tip = 1.25f + (reach - 1.25f) * Mathf.Sqrt(mid);
                 if (lane == 0) { a = grip + dir * Mathf.Lerp(1.1f, .55f, mid); b = grip + dir * tip; return; }
                 // From behind, a sheet in the plane of the cut is only a line. The edge gets a thickness of its own.
-                Vector3 centre = grip + dir * (tip * .8f), across = f * normal * ((heavy ? .26f : .23f) * mid);
+                Vector3 centre = grip + dir * (tip * .8f), across = f * normal * ((heavy ? .36f : .3f) * mid);
                 a = centre - across; b = centre + across;
-            }, 2, Element, swingDuration, span.x, span.y, heavy ? .86f : .76f, 1.25f);
+            }, 2, Element, swingDuration, span.x, span.y, heavy ? .86f : .76f, heavy ? 1.85f : 1.55f);
             blade.Tick(swingElapsed);
         }
 
         /// <summary>The blade bites for a moment when it meets something. A miss runs straight through.</summary>
         public void OnHit() { if (hitAge > swingDuration) hitAge = 0f; }
 
-        /// <summary>Two narrow sheets of flame leave the flanks when the shape changes, and the head and back stay clear.</summary>
+        /// <summary>Two flame arcs trace the shape change and leave the silhouette visible.</summary>
         public void ShiftSweeps(bool toBeast)
         {
             if (!shiftSweep) shiftSweep = Sweep.Create(transform, "AshmaneShiftTrail");
             shiftSweep.Strike((int lane, float t, float lead, out Vector3 a, out Vector3 b) =>
             {
                 float side = lane == 0 ? -1f : 1f, u = Mathf.InverseLerp(0f, .6f, t), turn = Mathf.Lerp(toBeast ? 150f : 20f, toBeast ? 25f : 140f, u) * Mathf.Deg2Rad;
-                float radius = Mathf.Lerp(.9f, 2.3f, u), high = Mathf.Lerp(toBeast ? 1.5f : .5f, toBeast ? .45f : 1.5f, u), width = .24f * Mathf.Sin(u * Mathf.PI);
+                float radius = Mathf.Lerp(.8f, 2.65f, u), high = Mathf.Lerp(toBeast ? 1.85f : .42f, toBeast ? .4f : 2.1f, u), width = .36f * Mathf.Sin(u * Mathf.PI);
                 Vector3 p = transform.position + Facing() * new Vector3(side * Mathf.Sin(turn) * radius, high, Mathf.Cos(turn) * radius);
                 a = p - Vector3.up * width; b = p + Vector3.up * width;
-            }, 2, Element, .42f, 0f, .6f, 1f);
+            }, 2, Element, .42f, 0f, .6f, 1f, 1.55f);
         }
 
         /// <summary>The mane burns higher for a moment.</summary>
@@ -695,7 +696,7 @@ namespace Ashmane
                     bool heavy = swingStep >= 3;
                     // Cut 1 & 3 sweep right-to-left (+coil -> -strike); Cut 2 returns left-to-right (-coil -> +strike).
                     float dir = swingStep == 2 ? -1f : swingStep == 4 ? .25f : 1f;
-                    float amp = swingFullBody ? .55f : 1f;
+                    float amp = swingFullBody ? .78f : 1f;
 
                     float windEnd = heavy ? .22f : .19f;
                     float strikeEnd = heavy ? .48f : .45f;
@@ -704,7 +705,7 @@ namespace Ashmane
                     float th = Mathf.Clamp01(t + .03f);
                     float hipWave = SwingWave(th, windEnd, strikeEnd, heavy ? 11f : 8f, heavy ? -15f : -11f) * dir;
                     float torsoWave = SwingWave(t, windEnd, strikeEnd, heavy ? 22f : 15f, heavy ? -28f : -20f) * dir;
-                    float pitchWave = SwingWave(t, windEnd, strikeEnd, heavy ? -10f : -4.5f, heavy ? 13f : 8f);
+                    float pitchWave = SwingWave(t, windEnd, strikeEnd, heavy ? -14f : -6f, swingStep == 4 ? 26f : heavy ? 18f : 10f);
                     float impactBump = t > windEnd && t < strikeEnd + .16f
                         ? Mathf.Sin(Mathf.Clamp01((t - windEnd) / (strikeEnd + .16f - windEnd)) * Mathf.PI)
                         : 0f;
@@ -712,7 +713,7 @@ namespace Ashmane
                     targetHipYaw = swingFullBody ? hipWave * amp : 0f;
                     targetTorsoYaw = torsoWave * amp;
                     targetPitch = pitchWave * amp;
-                    targetDrop = (swingStep == 4 ? .24f : heavy ? .12f : .055f) * impactBump * (swingFullBody ? 1f : .55f);
+                    targetDrop = (swingStep == 4 ? .32f : heavy ? .16f : .07f) * impactBump * (swingFullBody ? 1f : .55f);
                 }
             }
 
@@ -911,7 +912,7 @@ namespace Ashmane
                 armDrive = cock + Smooth01((sinceRel - .022f) / .083f);
                 // 5. Follow-through dip (0.10 -> 0.20s) relaxing back into ready catch height (0.20 -> 0.36s)
                 followDrop = sinceRel < .10f ? 0f : Mathf.Sin(Mathf.Clamp01((sinceRel - .10f) / .26f) * Mathf.PI);
-                lungePitch = Mathf.Sin(Mathf.Clamp01(sinceRel / .22f) * Mathf.PI) * 12f;
+                lungePitch = Mathf.Sin(Mathf.Clamp01(sinceRel / .22f) * Mathf.PI) * 17f;
             }
             else
             {
@@ -930,8 +931,8 @@ namespace Ashmane
             float swayB = Mathf.Cos(aimHoldTime * 1.45f) * holdAmp;
 
             // Torso coil -> whip -> catch recoil.
-            float hipTwist = Mathf.Lerp(11f, -12f, hipDrive) * hand * w;
-            float chestTwist = (Mathf.Lerp(32f, -24f, chestDrive) * hand + 19f * hand * recoil) * w + 15f * hand * recoil * (1f - w);
+            float hipTwist = Mathf.Lerp(15f, -16f, hipDrive) * hand * w;
+            float chestTwist = (Mathf.Lerp(38f, -29f, chestDrive) * hand + 23f * hand * recoil) * w + 18f * hand * recoil * (1f - w);
             float totalPitch = (spineElev + lungePitch + 1.3f * swayA) * w - 7f * recoil;
 
             if (Mathf.Abs(hipTwist) > .01f) Turn(hips, hipTwist, Vector3.up);

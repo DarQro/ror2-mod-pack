@@ -36,7 +36,7 @@ namespace Ashmane
             var set = toBeast ? beast : knight;
             var l = body.skillLocator;
             l.primary = set[0]; l.secondary = set[1]; l.utility = set[2]; l.special = set[3];
-            if (toBeast) { if (Flying) chain = 0; EndFlight(); }
+            if (toBeast) { chain = 0; EndFlight(); }
             if (Look) { Look.beastForm = toBeast; Look.roll = 0f; Look.Show(); }
             body.MarkAllStatsDirty();
         }
@@ -53,11 +53,28 @@ namespace Ashmane
         void FixedUpdate()
         {
             Slide();
+            var input = body.inputBank;
+            if (!input || !input.skill1.down) catchUsedPrimary = false;
             if (!Flying) { if (chain > 0 && Time.fixedTime > chainUntil) chain = 0; return; }
             float t = Time.fixedTime - thrownAt;
-            if (body.hasEffectiveAuthority && !judged && body.inputBank && body.inputBank.skill2.justPressed) { body.inputBank.skill2.hasPressBeenClaimed = true; TryCatch(); }
-            // Only the owner knows whether it was caught. Everyone else sees it come to the hand at the middle of the window.
-            if (Flying && t >= (body.hasEffectiveAuthority ? FlightTime : WindowCentre)) { if (!judged) chain = 0; EndFlight(); }
+            if (!body.hasEffectiveAuthority)
+            {
+                if (t >= WindowCentre) EndFlight();
+                return;
+            }
+            if (t >= FlightTime)
+            {
+                if (Verdict < 0) { Verdict = 0; VerdictProgress = 1f; chain = 0; }
+                EndFlight();
+                return;
+            }
+            // The catch belongs to the flight, including when the aim state has already ended.
+            if (Verdict >= 0 || !input || t <= .25f) return;
+            bool primary = input.skill1.justPressed, secondary = input.skill2.justPressed;
+            if (!primary && !secondary) return;
+            if (primary) { catchUsedPrimary = true; input.skill1.hasPressBeenClaimed = true; }
+            if (secondary) input.skill2.hasPressBeenClaimed = true;
+            Attempt(t);
         }
 
         void OnDestroy() { DropBar(); View(false); }
@@ -137,25 +154,30 @@ namespace Ashmane
 
         public const float FlightTime = 1.35f, WindowCentre = .95f, GoodMargin = .13f;
         public const int MaxChain = 3;
-        static readonly float[] windows = { .28f, .23f, .18f, .15f };
+        public const float HeatedMultiplier = 1.2f;
+        static readonly float[] windows = { .28f, .23f, .18f };
         public int chain;
         public bool Flying { get; private set; }
+        public bool Heated => chain == MaxChain;
+        public bool CatchUsedPrimary => catchUsedPrimary && body.inputBank && body.inputBank.skill1.down;
         public float Progress => Mathf.Clamp01((Time.time - thrownAt) / FlightTime);
-        public float HalfWindow => windows[Mathf.Min(chain, MaxChain)] * .5f * Settings.catchWindow.Value;
+        public float HalfWindow => windows[Mathf.Min(chain, windows.Length - 1)] * .5f * Settings.catchWindow.Value;
         /// <summary>-1 undecided, 0 missed, 1 good, 2 perfect.</summary>
         public int Verdict { get; private set; } = -1;
+        public float VerdictProgress { get; private set; }
         /// <summary>How long a perfect catch keeps the next throw empowered.</summary>
         public const float ChainTime = 5f;
         /// <summary>Server time of the last Devour that healed, so that a bite through a crowd heals once.</summary>
         [System.NonSerialized] public float fedAt = -9f;
-        float thrownAt, chainUntil; bool judged;
+        float thrownAt, chainUntil;
+        bool catchUsedPrimary;
         FlyingGlaive glaive;
         OverlayController bar;
 
         public void BeginFlight(Vector3 from, Vector3 to)
         {
             DropGlaive();
-            Flying = true; judged = false; Verdict = -1; thrownAt = Time.fixedTime;
+            Flying = true; Verdict = -1; thrownAt = Time.fixedTime;
             if (Look && Look.glaive)
             {
                 glaive = FlyingGlaive.Throw(Look, from, to, FlightTime, Element);
@@ -167,12 +189,9 @@ namespace Ashmane
             bar.onInstanceAdded += (c, g) => { if (g.TryGetComponent(out CatchBar b)) b.owner = this; };
         }
 
-        /// <summary>The first moment after the throw does not count, so a double press is not a missed catch.</summary>
-        public void TryCatch() { float t = Time.fixedTime - thrownAt; if (Flying && !judged && t > .25f) Attempt(t); }
-
         void Attempt(float t)
         {
-            judged = true;
+            VerdictProgress = t / FlightTime;
             float off = Mathf.Abs(t - WindowCentre);
             var skill = knight[1];
             if (off <= HalfWindow)
@@ -181,8 +200,10 @@ namespace Ashmane
                 Util.PlaySound("Play_railgunner_m2_reload_pass", gameObject);
                 Util.PlaySound("Play_merc_sword_impact", gameObject);
                 Vfx.Spawn(Vfx.spark[Element], Look && Look.glaive ? Look.glaive.transform.position + Look.glaive.transform.up * .3f : body.corePosition, .8f);
-                if (chain < MaxChain) { chain++; chainUntil = Time.fixedTime + ChainTime; if (skill.stock < skill.maxStock) skill.stock++; if (skill.stock >= skill.maxStock) skill.rechargeStopwatch = 0f; }
-                else chain = 0;
+                chain = Mathf.Min(chain + 1, MaxChain);
+                chainUntil = Time.fixedTime + ChainTime;
+                if (skill.stock < skill.maxStock) skill.stock++;
+                if (skill.stock >= skill.maxStock) skill.rechargeStopwatch = 0f;
                 // Keep the button held after the catch and the next throw is already being aimed.
                 if (body.inputBank) body.inputBank.skill2.hasPressBeenClaimed = false;
                 EndFlight(true);
@@ -230,9 +251,11 @@ namespace Ashmane
     /// <summary>Glaive skills cannot be used while the glaive is in the air.</summary>
     public class GlaiveSkillDef : SteppedSkillDef
     {
-        public override bool CanExecute(GenericSkill slot) => base.CanExecute(slot) && Held(slot);
+        public override bool CanExecute(GenericSkill slot) => base.CanExecute(slot) && Held(slot, checkCatchInput: true);
         public override bool IsReady(GenericSkill slot) => base.IsReady(slot) && Held(slot);
-        static bool Held(GenericSkill slot) => !slot.characterBody || !slot.characterBody.TryGetComponent(out FormController f) || !f.Flying;
+        static bool Held(GenericSkill slot, bool checkCatchInput = false) =>
+            !slot.characterBody || !slot.characterBody.TryGetComponent(out FormController f) ||
+            !f.Flying && !(checkCatchInput && slot == f.knight[0] && f.CatchUsedPrimary);
     }
 
     [HarmonyPatch(typeof(CharacterBody), nameof(CharacterBody.RecalculateStats))]

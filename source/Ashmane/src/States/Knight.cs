@@ -28,7 +28,7 @@ namespace Ashmane.States
             StartAimMode();
             Swing("GroundLight" + (step + 1), duration);
             if (characterDirection) characterDirection.forward = GetAimRay().direction;
-            if (isAuthority) attack = Overlap(Heavy ? "AshGlaiveHeavy" : "AshGlaive", Heavy ? 3.2f : 1.8f, Rot.Type(DamageSource.Primary, Heavy ? 2 : 0), Heavy ? 700f : 250f, Heavy ? 350f : 0f);
+            if (isAuthority) attack = Overlap(Heavy ? "AshGlaiveHeavy" : "AshGlaive", Heavy ? 3.6f : 2f, Rot.Type(DamageSource.Primary, Heavy ? 2 : 0), Heavy ? 700f : 250f, Heavy ? 350f : 0f);
         }
 
         public override void FixedUpdate()
@@ -88,11 +88,10 @@ namespace Ashmane.States
             if (form.Flying)
             {
                 wanted = false;
-                if (inputBank.skill1.justPressed) form.TryCatch();
             }
             else
             {
-                wanted |= player ? inputBank.skill1.justPressed : ready;
+                wanted |= player ? inputBank.skill1.justPressed && !form.CatchUsedPrimary : ready;
                 if (form.knight[1].stock < 1) { if (held > .1f) outer.SetNextStateToMain(); return; }
                 if (wanted && ready) { outer.SetNextState(new Soulpiercer()); return; }
             }
@@ -107,7 +106,7 @@ namespace Ashmane.States
     public class Soulpiercer : AshState
     {
         const float Windup = .06f, Recover = .2f, Range = 70f;
-        static readonly float[] power = { 6f, 7.2f, 8.4f, 9.6f };
+        static readonly float[] power = { 6f, 7.2f, 8.4f, 8.4f * FormController.HeatedMultiplier };
         bool thrown;
 
         public override void OnEnter()
@@ -184,8 +183,9 @@ namespace Ashmane.States
                 if (isAuthority)
                 {
                     var at = characterBody.footPosition;
-                    // A wide ring along the ground. The flash stays small so the knight is still visible over it.
-                    Vfx.Spawn(Vfx.slam[Element], at, 2f); Vfx.Spawn(Vfx.burst[Element], at + Vector3.up * .2f, Radius * .12f);
+                    Vfx.Shockwave(at, Element, Radius);
+                    Vfx.Spawn(Vfx.slam[Element], at, 2.6f); Vfx.Spawn(Vfx.burst[Element], at + Vector3.up * .4f, 2.2f);
+                    ShakeEmitter.CreateSimpleShakeEmitter(at, new Wave { amplitude = .4f, frequency = 13f }, .16f, 18f, true);
                     Blast(at + Vector3.up, Radius, 3.5f, Rot.Type(DamageSource.Secondary, 4), 400f, Vector3.up * 600f);
                 }
             }

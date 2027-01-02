@@ -241,7 +241,7 @@ namespace Ashmane
             if (!claws) claws = Sweep.Create(transform, "AshmaneClawTrail");
             Transform paw = bones[side < 0 ? legs[0].paw : legs[1].paw];
             Quaternion tilt = Quaternion.AngleAxis(Mathf.Clamp(pitch, -50f, 50f) * .6f, Vector3.right);
-            Vector3 centre = new Vector3(0f, 1f, .3f), a = new Vector3(side * 1.9f, 1.35f, .6f), b = new Vector3(side * 1.8f, .9f, 2.9f), c = new Vector3(-side * .65f, -.5f, 1.7f);
+            Vector3 centre = new Vector3(0f, 1f, .3f), a = new Vector3(side * 2.1f, 1.55f, .6f), b = new Vector3(side * 1.95f, 1.05f, 3.15f), c = new Vector3(-side * .8f, -.5f, 1.75f);
             Vector3 At(float u) => centre + tilt * (a * ((1f - u) * (1f - u)) + b * (2f * u * (1f - u)) + c * (u * u));
             const float From = .13f, To = .36f;
             claws.Strike((int lane, float t, float lead, out Vector3 inner, out Vector3 outer) =>
@@ -250,9 +250,9 @@ namespace Ashmane
                 Vector3 tip = transform.InverseTransformPoint(paw.position + paw.forward * .18f);
                 Vector3 p = At(u) + (tip - At(head)) * (near * near * near);
                 Vector3 across = new Vector3(side * .45f, .9f, 0f), spread = across * ((lane - 1.5f) * Mathf.Lerp(.36f, .12f, near * near));
-                float width = .19f * Mathf.Sin(Mathf.Clamp01(near * .92f + .04f) * Mathf.PI) * (lane == 0 || lane == 3 ? .7f : 1f);
+                float width = .24f * Mathf.Sin(Mathf.Clamp01(near * .92f + .04f) * Mathf.PI) * (lane == 0 || lane == 3 ? .7f : 1f);
                 inner = transform.TransformPoint(p + spread - across * width); outer = transform.TransformPoint(p + spread + across * width);
-            }, 4, element, length, From, To, .74f, 2.2f);
+            }, 4, element, length, From, To, .79f, 2.65f);
         }
 
         /// <summary>How a pounce ended, told to every machine.</summary>
@@ -361,7 +361,7 @@ namespace Ashmane
             bool off = airborne || motor && !motor.isGrounded;
             airTime = off ? airTime + dt : 0f;
             bool leap = Launched(motor, owner, off, velocity.y);
-            if (leap && (action == shift || action == roar) && actionTime > .08f) Stop();
+            if (leap && action == shift && actionTime > .08f) Stop();
             // A bump in the ground at speed is not a jump: the gallop runs on over it.
             bool air = off && (airborne || jumped || airTime > .13f || velocity.y < -6f && airTime > .07f);
             if (!off) jumped = false;

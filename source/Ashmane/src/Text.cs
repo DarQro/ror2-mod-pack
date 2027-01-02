@@ -23,8 +23,8 @@ namespace Ashmane
             T("SUBTITLE", "Last Hunter of the Kindled Court");
             T("DESCRIPTION", "The Ashmane is a fast melee hunter with two bodies: a knight with a coiled glaive and the great cat bound beneath the armor.<color=#CCD3E0>\n\n"
                 + "< ! > Cinder Rot can kill. Stack it as the knight, then shift and Devour the stacks for a burst of damage and healing.\n\n"
-                + "< ! > Both shifts hit everything around you, and each form's cooldowns keep running while you wear the other. Change often.\n\n"
-                + "< ! > Hold Soulpiercer to draw the glaive back and aim, then throw with your primary. Press either button again as the glaive reaches the bright part of the bar. A perfect catch lets you throw again at once, harder each time.\n\n"
+                + "< ! > Shift freely between forms. The damaging shift burst is ready every 5s and is shared by both forms.\n\n"
+                + "< ! > Hold Soulpiercer to aim, then press primary to throw. Catch with either button in the bright zone, even after releasing aim. Three perfect catches heat up the glaive for 20% bonus throw damage. Keep the streak alive with perfect catches.\n\n"
                 + "< ! > The beast is faster, jumps one extra time and never stops sprinting to bite. Landing Pounce on a crowd brings it back sooner.\n\n"
                 + "< ! > The knight is sturdier, and Ashen Roll passes through almost anything if you time it.\n</color>");
             T("OUTRO", "..and so they left, and somewhere behind them the last fire went on burning.");
@@ -34,20 +34,20 @@ namespace Ashmane
             T("SKIN_CINDER", "Cinder"); T("SKIN_BOREAL", "Boreal");
             T("KEYWORD_ROT", Key("Rot", "A stack of your chosen affliction.\n" + D("Cinder Rot") + ": " + D("120% damage") + " over 4s. Stacks without limit and " + X("can kill") + ".\n" + U("Frostbite") + ": slows by " + U("8%") + ". At 6 stacks it shatters."));
             T("KEYWORD_FROST", Key("Frostbite", "Each stack slows by " + U("8%") + " for 6s. At " + U("6 stacks") + " it shatters for " + D("360% damage") + " in 6m and " + U("freezes") + " the target."));
-            T("KEYWORD_CATCH", Key("Catch", "The glaive returns after the throw. Press the skill again (or your primary, if you are still aiming) in the " + D("bright window") + " to throw again at once for " + D("+120% damage") + " within 5s, up to 3 times. A " + U("near miss") + " refunds half the cooldown. You cannot use glaive skills while it is away."));
+            T("KEYWORD_CATCH", Key("Catch", "Press either attack button in the " + D("bright window") + " as the glaive returns to reset Soulpiercer. Each of the first two perfect catches adds 120% base damage to the next throw and narrows the zone. The third heats the glaive for " + D("20% more throw damage") + " and the zone stays the same size. Keep catching perfectly and throwing within 5s to stay heated. A " + U("near miss") + " refunds half the cooldown."));
 
             Skill("CINDERROT", "Cinder Rot", "Your heavy blows inflict " + D("Cinder Rot") + ", burning for " + D("120% damage") + " over 4s. It stacks without limit and " + X("can kill") + ".");
             Skill("FROSTROT", "Boreal Rot", "Your heavy blows inflict " + U("Frostbite") + " instead, slowing by " + U("8%") + " per stack. At " + U("6 stacks") + " it shatters for " + D("360% damage") + " and " + U("freezes") + ".");
-            Skill("COILEDGLAIVE", "Coiled Glaive", "Sweep twice for " + D("180% damage") + ", then cleave for " + D("320% damage") + " and inflict " + D("2 Rot") + ".");
-            Skill("SOULPIERCER", "Soulpiercer", U("Hold") + " to take aim, then press your " + U("primary") + " to hurl your glaive through everything in line for " + D("600% damage") + " and inflict " + D("3 Rot") + ". " + U("Catch") + " it as it returns to throw again, harder.");
+            Skill("COILEDGLAIVE", "Coiled Glaive", "Sweep twice for " + D("200% damage") + ", then cleave for " + D("360% damage") + " and inflict " + D("2 Rot") + ".");
+            Skill("SOULPIERCER", "Soulpiercer", U("Hold") + " to aim, then press " + U("primary") + " to hurl your glaive through enemies for " + D("600% damage") + " and inflict " + D("3 Rot") + ". " + U("Catch") + " with either attack button to throw again.");
             Skill("GRAVEBLOOM", "Gravebloom", "Drive your glaive into the ground for " + D("350% damage") + " in 10m and inflict " + D("4 Rot") + ".");
             Skill("ASHENROLL", "Ashen Roll", U("Dive") + " forward. You " + U("cannot be hit") + " while rolling. " + U("Jump") + " out of it to leap with its speed. Holds 2 charges.");
             Skill("WRAITHSTEP", "Wraith Step", U("Pass through") + " enemies for " + D("200% damage") + " and inflict " + D("2 Rot") + ". You " + U("cannot be hit") + " during the step.");
-            Skill("BEASTSHIFT", "Loose the Beast", "Become the " + U("beast") + ", bursting for " + D("300% damage") + " and inflicting " + D("2 Rot") + ". The beast moves " + U("20% faster") + " and has " + U("an extra jump") + ".");
-            Skill("KNIGHTSHIFT", "Don the Ash", "Become the " + U("knight") + ", bursting for " + D("250% damage") + ", inflicting " + D("1 Rot") + " and gaining " + H("8% barrier") + ". The knight has " + U("15 more armor") + ".");
-            Skill("REND", "Rend", U("Agile") + ". Claw twice for " + D("120% damage") + ", then bite for " + D("200% damage") + " and inflict " + D("2 Rot") + ".");
+            Skill("BEASTSHIFT", "Loose the Beast", "Freely become the " + U("beast") + ". If the shift burst is ready, deal " + D("300% damage") + " and inflict " + D("2 Rot") + ". Both forms share a 5s burst cooldown. The beast moves " + U("20% faster") + " and has " + U("an extra jump") + ".");
+            Skill("KNIGHTSHIFT", "Don the Ash", "Freely become the " + U("knight") + ". If the shift burst is ready, deal " + D("250% damage") + ", inflict " + D("1 Rot") + " and gain " + H("8% barrier") + ". Both forms share a 5s burst cooldown. The knight has " + U("15 more armor") + ".");
+            Skill("REND", "Rend", U("Agile") + ". Claw twice for " + D("135% damage") + ", then bite for " + D("230% damage") + " and inflict " + D("2 Rot") + ".");
             Skill("DEVOUR", "Devour", U("Agile") + ". Bite for " + D("350% damage") + " and swallow all " + D("Rot") + " on the target for " + D("+100% damage per stack") + ". A bite that lands heals " + H("8% of your maximum health") + ". Kills cut all cooldowns by " + U("2s") + ".");
-            Skill("HOWL", "Howl", U("Agile") + ". Inflict " + D("2 Rot") + " on all enemies within 20m. Gain " + D("30% attack speed") + " and " + U("15% movement speed") + " for 6s.");
+            Skill("HOWL", "Howl", U("Agile") + ". Deal " + D("200% damage") + " and inflict " + D("2 Rot") + " on enemies within 20m. Gain " + D("30% attack speed") + " and " + U("15% movement speed") + " for 6s.");
             Skill("POUNCE", "Pounce", U("Stunning") + ". Leap and crash down for " + D("320% damage") + ", inflicting " + D("2 Rot") + ". " + U("Springs off") + " enemies it strikes in the air. Each enemy hit cuts the cooldown by " + U("1s") + ", up to 3s.");
 
             Item("CHARCOALRESIN", "Charcoal Resin", "Chance on hit to inflict a rot that can kill.",

@@ -11,6 +11,7 @@ namespace Ashmane
     {
         /// <summary>Index 0 is cinder, 1 is boreal.</summary>
         public static GameObject[] bite, spark, burst, slam, blink, lance, fist;
+        static GameObject[] shockwave;
         /// <summary>Shown while the glaive is drawn back.</summary>
         public static GameObject aimCrosshair, dust;
         public static GameObject shatter, voidBurst, drain, lunarBurst;
@@ -39,6 +40,8 @@ namespace Ashmane
             drain = Recolor("RoR2/Base/Common/VFX/OmniImpactVFXSlash.prefab", "AshmaneDrain", new Color(1f, .12f, .08f));
             flame = new[] { Tongue(0), Tongue(1) };
             streak = new[] { Streak(0), Streak(1) };
+            var ring = ShockwaveEffect.RingMesh();
+            shockwave = new[] { ShockwaveEffect.Prefab(0, ring), ShockwaveEffect.Prefab(1, ring) };
             ghost = Tinted("RoR2/Base/Huntress/matHuntressFlashExpanded.mat");
             bite = new[] { Jaws(0), Jaws(1) };
             ember = Tinted("RoR2/Base/Common/VFX/matGenericFire.mat");
@@ -320,6 +323,109 @@ namespace Ashmane
         {
             if (!prefab) return;
             EffectManager.SpawnEffect(prefab, new EffectData { origin = at, start = at, scale = scale, rotation = Util.QuaternionSafeLookRotation(up ?? Vector3.up) }, transmit);
+        }
+
+        public static void Shockwave(Vector3 at, int element, float radius)
+        {
+            EffectManager.SpawnEffect(shockwave[element], new EffectData { origin = at, scale = radius, rotation = Quaternion.identity }, true);
+        }
+    }
+
+    /// <summary>Two burning rings expand around the impact and fade as they reach the edge.</summary>
+    public class ShockwaveEffect : MonoBehaviour
+    {
+        const float Duration = .48f, EchoDelay = .09f;
+        static readonly int AlphaBoost = Shader.PropertyToID("_AlphaBoost");
+        public MeshRenderer front, echo;
+        EffectComponent effect;
+        MaterialPropertyBlock properties;
+        float radius, age;
+
+        internal static GameObject Prefab(int element, Mesh mesh)
+        {
+            var g = Build.Empty("AshmaneShockwave" + element);
+            var wave = g.AddComponent<ShockwaveEffect>();
+            MeshRenderer Ring(string name)
+            {
+                var child = new GameObject(name);
+                child.transform.SetParent(g.transform, false);
+                child.AddComponent<MeshFilter>().sharedMesh = mesh;
+                var renderer = child.AddComponent<MeshRenderer>();
+                renderer.sharedMaterial = Vfx.streak[element];
+                renderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+                renderer.receiveShadows = false;
+                renderer.enabled = false;
+                return renderer;
+            }
+            wave.front = Ring("Front");
+            wave.echo = Ring("Echo");
+            g.AddComponent<EffectComponent>().applyScale = false;
+            g.AddComponent<VFXAttributes>().vfxPriority = VFXAttributes.VFXPriority.Medium;
+            g.AddComponent<DestroyOnTimer>().duration = Duration + EchoDelay;
+            ContentAddition.AddEffect(g);
+            return g;
+        }
+
+        internal static Mesh RingMesh()
+        {
+            const int Segments = 64;
+            var vertices = new Vector3[(Segments + 1) * 2];
+            var uv = new Vector2[vertices.Length];
+            var colors = new Color[vertices.Length];
+            var triangles = new int[Segments * 6];
+            for (int i = 0; i <= Segments; i++)
+            {
+                float angle = i * (2f * Mathf.PI / Segments);
+                var outward = new Vector3(Mathf.Cos(angle), 0f, Mathf.Sin(angle));
+                int v = i * 2;
+                vertices[v] = outward * .87f + Vector3.up * .034f;
+                vertices[v + 1] = outward + Vector3.up * .008f;
+                uv[v] = new Vector2(.78f, 0f);
+                uv[v + 1] = new Vector2(.78f, 1f);
+                colors[v] = colors[v + 1] = Color.white;
+                if (i == Segments) continue;
+                int t = i * 6;
+                triangles[t] = v;
+                triangles[t + 1] = v + 2;
+                triangles[t + 2] = v + 1;
+                triangles[t + 3] = v + 1;
+                triangles[t + 4] = v + 2;
+                triangles[t + 5] = v + 3;
+            }
+            var mesh = new Mesh { name = "AshmaneShockwaveRing", vertices = vertices, uv = uv, colors = colors, triangles = triangles };
+            mesh.RecalculateNormals();
+            mesh.RecalculateBounds();
+            return mesh;
+        }
+
+        void Awake()
+        {
+            effect = GetComponent<EffectComponent>();
+            properties = new MaterialPropertyBlock();
+        }
+
+        void OnEnable()
+        {
+            age = 0f;
+            front.enabled = echo.enabled = false;
+        }
+
+        void Update()
+        {
+            if (age == 0f) radius = effect.effectData.scale;
+            age += Time.deltaTime;
+            Draw(front, age / Duration, radius, 3f);
+            Draw(echo, (age - EchoDelay) / Duration, radius * .8f, 1.75f);
+        }
+
+        void Draw(MeshRenderer ring, float t, float reach, float brightness)
+        {
+            ring.enabled = t >= 0f && t < 1f;
+            if (!ring.enabled) return;
+            float remaining = 1f - t;
+            ring.transform.localScale = Vector3.one * Mathf.Lerp(.08f, 1f, 1f - remaining * remaining) * reach;
+            properties.SetFloat(AlphaBoost, brightness * remaining);
+            ring.SetPropertyBlock(properties);
         }
     }
 

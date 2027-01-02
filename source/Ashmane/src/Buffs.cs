@@ -6,7 +6,7 @@ namespace Ashmane
 {
     internal static class Buffs
     {
-        public static BuffDef beast, rot, frost, howl, prowl, oath, oathCooldown, brand;
+        public static BuffDef beast, rot, frost, howl, prowl, oath, oathCooldown, brand, shiftBurstCooldown;
 
         public static void Init()
         {
@@ -19,6 +19,7 @@ namespace Ashmane
             oath = Make("AshenCovenant", "Oath", new Color(1f, .75f, .4f));
             oathCooldown = Make("AshenCovenantCooldown", "Oath", new Color(.5f, .5f, .55f), cooldown: true);
             brand = Make("DarkBrand", "Brand", new Color(.45f, .6f, 1f));
+            shiftBurstCooldown = Make("ShiftBurstCooldown", "Beast", new Color(.58f, .5f, .44f), cooldown: true);
         }
 
         static BuffDef Make(string name, string icon, Color color, bool stack = false, bool debuff = false, bool cooldown = false)
