@@ -16,7 +16,7 @@ namespace Ashmane
 
         public static GameObject Prefab => prefab ? prefab : prefab = Make();
 
-        static Image Box(Transform parent, string name, Color c, Vector2 size, Vector2 at, float turn = 0f)
+        internal static Image Box(Transform parent, string name, Color c, Vector2 size, Vector2 at, float turn = 0f)
         {
             var g = new GameObject(name, typeof(RectTransform)) { layer = 5 };
             var r = (RectTransform)g.transform; r.SetParent(parent, false);
@@ -40,7 +40,7 @@ namespace Ashmane
             b.perfectImage = Box(g.transform, "Perfect", Color.white, new Vector2(10f, Height), Vector2.zero); b.perfect = b.perfectImage.rectTransform;
             b.cursorImage = Box(g.transform, "Cursor", Color.white, new Vector2(3f, Height + 12f), Vector2.zero); b.cursor = b.cursorImage.rectTransform;
             b.pips = new Image[FormController.MaxChain];
-            for (int i = 0; i < b.pips.Length; i++) b.pips[i] = Box(g.transform, "Pip" + i, iron, new Vector2(7f, 7f), new Vector2((i - 1) * 15f, -16f), 45f);
+            for (int i = 0; i < b.pips.Length; i++) b.pips[i] = Box(g.transform, "Pip" + i, iron, new Vector2(7f, 7f), new Vector2((i - 2) * 15f, -16f), 45f);
             return g;
         }
 

@@ -40,6 +40,7 @@ namespace Ashmane
             if (info.HasModdedDamageType(devour))
             {
                 // Only a bite that landed swallows anything. A killing bite leaves the stacks, so effects on afflicted deaths still see them.
+                if (Worth(r.victimBody) > 0f) HuntEvent.Send(r, HuntEvent.Feed);
                 if (r.victim.alive) Consume(r.victimBody);
                 if (!r.attackerBody.TryGetComponent(out FormController f) || Time.fixedTime - f.fedAt > .25f)
                 {

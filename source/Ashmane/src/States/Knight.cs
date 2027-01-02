@@ -38,6 +38,8 @@ namespace Ashmane.States
             if (!swung && t >= Begin)
             {
                 swung = true;
+                form.Slash(GetAimRay().direction, step, duration);
+                form.Strike(GetAimRay().direction, true);
                 Util.PlaySound(Heavy ? "Play_merc_m1_hard_swing" : "Play_merc_sword_swing", gameObject);
             }
             if (!isAuthority) return;
@@ -108,11 +110,15 @@ namespace Ashmane.States
         const float Windup = .06f, Recover = .2f, Range = 70f;
         static readonly float[] power = { 6f, 7.2f, 8.4f, 8.4f * FormController.HeatedMultiplier };
         bool thrown;
+        byte tier;
+        public override void OnSerialize(NetworkWriter w) { base.OnSerialize(w); w.Write(tier); }
+        public override void OnDeserialize(NetworkReader r) { base.OnDeserialize(r); tier = r.ReadByte(); }
 
         public override void OnEnter()
         {
             base.OnEnter();
             StartAimMode(1f);
+            if (isAuthority) tier = (byte)form.chain;
             form.TakeAim();
             if (form.Look) form.Look.Release();
         }
@@ -143,7 +149,7 @@ namespace Ashmane.States
                 AddRecoil(-2f, -3f, -.5f, .5f);
                 new BulletAttack
                 {
-                    owner = gameObject, weapon = gameObject, origin = aim.origin, aimVector = aim.direction, damage = damageStat * power[Mathf.Min(form.chain, FormController.MaxChain)], isCrit = crit, force = 150f,
+                    owner = gameObject, weapon = gameObject, origin = aim.origin, aimVector = aim.direction, damage = damageStat * power[Mathf.Min(form.chain, power.Length - 1)], isCrit = crit, force = 150f,
                     procCoefficient = 1f, damageType = Rot.Type(DamageSource.Secondary, 3), radius = 1.1f, maxDistance = Range, falloffModel = BulletAttack.FalloffModel.None, smartCollision = true,
                     tracerEffectPrefab = Vfx.lance[Element], hitEffectPrefab = Vfx.spark[Element], muzzleName = "GroundLight3", filterCallback = BulletAttack.ignoreAlliesFilterCallback,
                     allowTrajectoryAimAssist = false, teamIndexOverride = teamComponent.teamIndex, stopperMask = LayerIndex.world.mask, minSpread = 0f, maxSpread = 0f
@@ -151,6 +157,8 @@ namespace Ashmane.States
                 if (characterMotor && !isGrounded) characterMotor.velocity.y = Mathf.Max(characterMotor.velocity.y, 6f);
             }
             // The glaive visibly turns around at most 45 m out, so it can be followed by eye.
+            form.Gate(from, aim.direction, 1.45f);
+            form.Volley(from, aim, end, tier);
             form.BeginFlight(from, from + Vector3.ClampMagnitude(end - from, 45f));
         }
 
@@ -179,6 +187,9 @@ namespace Ashmane.States
             if (!struck && fixedAge >= windup)
             {
                 struck = true;
+                form.Bloom(3.6f);
+                form.Sound(Voice.quake);
+                form.Strike(GetAimRay().direction,true);
                 Util.PlaySound("Play_acrid_m2_explode", gameObject);
                 if (isAuthority)
                 {
@@ -207,6 +218,7 @@ namespace Ashmane.States
             base.OnEnter();
             if (isAuthority) direction = inputBank.moveVector == Vector3.zero ? Flat(characterDirection.forward) : Flat(inputBank.moveVector);
             Invulnerable(Safe);
+            form.Gate(characterBody.corePosition, GetAimRay().direction, 1.1f);
             if (form.Look) { form.Look.rollLength = Duration; form.Look.roll = Duration; }
             PlayAnimation("FullBody, Override", "BufferEmpty"); PlayAnimation("Gesture, Override", "BufferEmpty"); PlayAnimation("Gesture, Additive", "BufferEmpty");
             Util.PlaySound("Play_commando_shift", gameObject);
@@ -272,6 +284,7 @@ namespace Ashmane.States
             if (isAuthority) direction = GetAimRay().direction;
             Invulnerable(Duration + .1f);
             var t = GetModelTransform();
+            form.Gate(characterBody.corePosition, GetAimRay().direction, 1.65f, true);
             Ghost.Leave(form.Look, Element);
             if (t && t.TryGetComponent(out model)) model.invisibilityCount++;
             Object.Destroy(Vfx.Trail(transform, Element, 2f, .3f).gameObject, Duration + .35f);
@@ -301,6 +314,7 @@ namespace Ashmane.States
             // Leaving the smoke at a run instead of standing still.
             if (isAuthority) { characterMotor.velocity = direction * (form.SprintSpeed * 1.6f); form.Glide(characterMotor.velocity, .3f); }
             if (form.Look) form.Look.Lunge();
+            form.Gate(characterBody.corePosition, GetAimRay().direction, 1.45f);
             Vfx.Place(Vfx.blink[Element], characterBody.corePosition, Quaternion.identity, .7f);
             Util.PlaySound("Play_merc_shift_end", gameObject);
             base.OnExit();

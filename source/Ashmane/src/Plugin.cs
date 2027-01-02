@@ -24,6 +24,7 @@ namespace Ashmane
     }
 
     [BepInDependency(R2API.ContentManagement.R2APIContentManager.PluginGUID)]
+    [BepInDependency(R2API.Networking.NetworkingAPI.PluginGUID)]
     [BepInDependency(ItemAPI.PluginGUID)]
     [BepInDependency(LanguageAPI.PluginGUID)]
     [BepInDependency(PrefabAPI.PluginGUID)]
@@ -35,7 +36,7 @@ namespace Ashmane
     [BepInPlugin(Guid, "Ashmane", Version)]
     public class AshmanePlugin : BaseUnityPlugin
     {
-        public const string Guid = "com.shmos.ashmane", Version = "1.3.0";
+        public const string Guid = "com.shmos.ashmane", Version = "1.5.0";
         internal static AshmanePlugin instance;
 
         void Awake()
@@ -44,6 +45,8 @@ namespace Ashmane
             Log.src = Logger;
             Settings.Init(Config);
             Step("effects", Vfx.Init);
+            Step("voice", Voice.Init);
+            Step("hunt", HuntEvent.Init);
             Step("buffs", Buffs.Init);
             Step("rot", Rot.Init);
             Step("survivor", Survivor.Init);
@@ -63,9 +66,10 @@ namespace Ashmane
 
     internal static class Settings
     {
-        public static ConfigEntry<float> catchWindow, fangChance;
+        public static ConfigEntry<float> catchWindow, fangChance, volume;
         public static void Init(ConfigFile c)
         {
+            volume = c.Bind("Audio", "Primal volume", .8f, new ConfigDescription("Extra local Ashmane sound effects.", new AcceptableValueRange<float>(0f,1f)));
             catchWindow = c.Bind("Soulpiercer", "Catch window size", 1f, new ConfigDescription("Multiplies how long the perfect catch window lasts. 1 is the intended difficulty.", new AcceptableValueRange<float>(.5f, 2.5f)));
             fangChance = c.Bind("Items", "Cinderlord Fang drop chance", 10f, new ConfigDescription("Percent chance, per player, for a teleporter boss to drop a Cinderlord Fang.", new AcceptableValueRange<float>(0f, 100f)));
         }

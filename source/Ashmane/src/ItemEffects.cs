@@ -44,7 +44,15 @@ namespace Ashmane
             // The second half of a delayed hit was already multiplied when it first landed.
             if (info.delayedDamageSecondHalf) return;
             int n;
-            if (info.HasModdedDamageType(Rot.devour)) info.damage += a.damage * Rot.Worth(victim.body);
+            if (info.HasModdedDamageType(Rot.devour))
+            {
+                info.damage += a.damage * Rot.Worth(victim.body);
+                if (!victim.body.isBoss && victim.combinedHealthFraction <= .15f)
+                {
+                    info.damageType |= DamageType.BypassArmor | DamageType.BypassBlock;
+                    info.damage = Mathf.Max(info.damage, victim.combinedHealth + victim.barrier + 1f);
+                }
+            }
             baseDamage = info.damage;
             if (!a.inventory) return;
             bool dot = info.dotIndex != DotController.DotIndex.None;

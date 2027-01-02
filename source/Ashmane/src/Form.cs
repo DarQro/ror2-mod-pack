@@ -8,7 +8,7 @@ using UnityEngine.Networking;
 namespace Ashmane
 {
     /// <summary>Holds both skill sets, swaps between knight and beast, and runs the glaive catch.</summary>
-    public class FormController : MonoBehaviour
+    public partial class FormController : MonoBehaviour
     {
         public CharacterBody body;
         public GenericSkill passive;
@@ -36,7 +36,9 @@ namespace Ashmane
             var set = toBeast ? beast : knight;
             var l = body.skillLocator;
             l.primary = set[0]; l.secondary = set[1]; l.utility = set[2]; l.special = set[3];
-            if (toBeast) { chain = 0; EndFlight(); }
+            if (!toBeast && Flying && body.healthComponent && body.healthComponent.alive && body.inputBank && body.hasEffectiveAuthority && Verdict < 0 &&
+                Mathf.Abs(Time.fixedTime - thrownAt - WindowCentre) <= HalfWindow + GoodMargin)
+                Attempt(Time.fixedTime - thrownAt);
             if (Look) { Look.beastForm = toBeast; Look.roll = 0f; Look.Show(); }
             body.MarkAllStatsDirty();
         }
@@ -45,6 +47,7 @@ namespace Ashmane
         {
             bool alive = body.healthComponent && body.healthComponent.alive;
             View(alive);
+            Meter(alive);
             if (!alive) { if (IsBeast) SetForm(false); EndFlight(); return; }
             // The buff is the server's record of the form. If a state was lost on the way, follow it.
             if (Time.time - changedAt > 1.5f && body.HasBuff(Buffs.beast) != IsBeast) SetForm(!IsBeast);
@@ -55,6 +58,7 @@ namespace Ashmane
             Slide();
             var input = body.inputBank;
             if (!input || !input.skill1.down) catchUsedPrimary = false;
+            if (IsBeast && Flying && body.hasEffectiveAuthority && Time.fixedTime - thrownAt < FlightTime) return;
             if (!Flying) { if (chain > 0 && Time.fixedTime > chainUntil) chain = 0; return; }
             float t = Time.fixedTime - thrownAt;
             if (!body.hasEffectiveAuthority)
@@ -77,7 +81,7 @@ namespace Ashmane
             Attempt(t);
         }
 
-        void OnDestroy() { DropBar(); View(false); }
+        void OnDestroy() { if (cat) Destroy(cat); DropBar(); Meter(false); View(false); }
 
         // ---- Camera: closer while aiming, wider while rushing. ----
 
@@ -153,12 +157,12 @@ namespace Ashmane
         // ---- Soulpiercer: throw, then press the button again as the glaive comes home. ----
 
         public const float FlightTime = 1.35f, WindowCentre = .95f, GoodMargin = .13f;
-        public const int MaxChain = 3;
+        public const int MaxChain = 5;
         public const float HeatedMultiplier = 1.2f;
         static readonly float[] windows = { .28f, .23f, .18f };
         public int chain;
         public bool Flying { get; private set; }
-        public bool Heated => chain == MaxChain;
+        public bool Heated => chain >= 3;
         public bool CatchUsedPrimary => catchUsedPrimary && body.inputBank && body.inputBank.skill1.down;
         public float Progress => Mathf.Clamp01((Time.time - thrownAt) / FlightTime);
         public float HalfWindow => windows[Mathf.Min(chain, windows.Length - 1)] * .5f * Settings.catchWindow.Value;
@@ -197,6 +201,10 @@ namespace Ashmane
             if (off <= HalfWindow)
             {
                 Verdict = 2;
+                Gain(25);
+                Sound(Voice.chime);
+                Gate(Look && Look.glaive ? Look.glaive.transform.position : body.corePosition,
+                    body.inputBank.aimDirection, 1.1f + chain*.17f, true);
                 Util.PlaySound("Play_railgunner_m2_reload_pass", gameObject);
                 Util.PlaySound("Play_merc_sword_impact", gameObject);
                 Vfx.Spawn(Vfx.spark[Element], Look && Look.glaive ? Look.glaive.transform.position + Look.glaive.transform.up * .3f : body.corePosition, .8f);

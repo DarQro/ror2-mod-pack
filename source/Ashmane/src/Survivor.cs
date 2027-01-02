@@ -117,8 +117,9 @@ namespace Ashmane
             var devour = Build.Skill<SkillDef>("Devour", typeof(States.Devour), "Weapon", 6f, "Devour", Skill, sprintStop: false, keywords: new[] { Agile, RotKey });
             var howl = Build.Skill<SkillDef>("Howl", typeof(States.Howl), "Weapon", 10f, "Howl", Skill, sprintStop: false, keywords: new[] { Agile, RotKey });
             var pounce = Build.Skill<SkillDef>("Pounce", typeof(States.Pounce), "Body", 6f, "Pounce", High, sprintStop: false, keywords: new[] { Stun, RotKey });
-            foreach (var d in new SkillDef[] { pierce, bloom, roll, step, toBeast, toKnight, devour, howl, pounce }) d.mustKeyPress = true;
+            foreach (var d in new SkillDef[] { pierce, bloom, roll, step, toBeast, toKnight, devour, howl }) d.mustKeyPress = true;
 
+            pounce.mustKeyPress = false;
             f.knight = new[]
             {
                 Build.Slot(g, "Primary", null, combo), Build.Slot(g, "Secondary", null, pierce, bloom),

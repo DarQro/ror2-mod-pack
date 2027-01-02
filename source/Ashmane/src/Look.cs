@@ -19,6 +19,7 @@ namespace Ashmane
         [System.NonSerialized] public float aimUntil = -1f;
 
         CharacterModel model;
+        internal bool SpellsVisible => !model || (model.invisibilityCount == 0 && model.visibility >= VisibilityLevel.Revealed);
         ModelSkinController skins;
         readonly List<(ParticleSystem fx, bool beast, float rate)> flames = new List<(ParticleSystem, bool, float)>();
         int element = -1;
@@ -209,7 +210,7 @@ namespace Ashmane
                 if (!f.fx) continue;
                 bool on = !hidden && (f.beast ? beastForm || companion : !beastForm && !glaiveAway);
                 var e = f.fx.emission;
-                e.rateOverTime = on ? f.beast && Time.time < flareUntil ? f.rate * 2.6f : f.rate : 0f;
+                e.rateOverTime = on ? f.rate * (Time.time < flareUntil ? 2.6f : 1f) : 0f;
             }
             if (companion || (displayTimer -= Time.deltaTime) > 0f || !model) return;
             displayTimer = .25f;

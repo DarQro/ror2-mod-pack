@@ -225,6 +225,9 @@ namespace Ashmane
         public static float CloseTime(float length) => Mathf.Min(.09f, .22f * length);
 
         /// <summary>The luminous jaws of the current bite. They let go as soon as the next strike starts.</summary>
+        float spinStart=-10f;
+        internal void Spin() => spinStart=Time.time;
+
         public void Bare(JawSnap jaws) => teeth = jaws;
 
         /// <summary>Devour has something between its teeth: shake it.</summary>
@@ -387,7 +390,10 @@ namespace Ashmane
                 bones[i].localPosition = pos[i];
                 bones[i].localRotation = rot[i];
             }
-            if (support) SupportPaws();
+            float spin = Mathf.Clamp01((Time.time-spinStart)/.36f);
+            if (spin < 1f)
+                transform.localRotation *= Quaternion.Euler(0,360*Mathf.SmoothStep(0,1,spin),-16*Mathf.Sin(spin*Mathf.PI));
+            else if (support) SupportPaws();
             Look(dt);
             if (claws) claws.Tick(dt);
         }

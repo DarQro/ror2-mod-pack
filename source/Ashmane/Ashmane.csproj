@@ -3,7 +3,7 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <AssemblyName>Ashmane</AssemblyName>
     <RootNamespace>Ashmane</RootNamespace>
-    <Version>1.3.0</Version>
+    <Version>1.5.0</Version>
     <LangVersion>latest</LangVersion>
     <DebugType>none</DebugType>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
@@ -30,6 +30,7 @@
     <Reference Include="$(GameManaged)\Unity.ResourceManager.dll" Private="false" />
     <Reference Include="$(GameManaged)\UnityEngine.dll" Private="false" />
     <Reference Include="$(GameManaged)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.AudioModule.dll" Private="false" />
     <Reference Include="$(GameManaged)\UnityEngine.AnimationModule.dll" Private="false" />
     <Reference Include="$(GameManaged)\UnityEngine.ImageConversionModule.dll" Private="false" />
     <Reference Include="$(GameManaged)\UnityEngine.ParticleSystemModule.dll" Private="false" />
