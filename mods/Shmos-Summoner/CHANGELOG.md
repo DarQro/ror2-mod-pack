@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.3
+
+- Switch has a 1 second cooldown (was 4).
+- Changing the Arcanist's element has a 1 second cooldown (was 5) and no longer casts a burst. She still casts bursts herself.
+- Each follower's right click has its own cooldown. Attack cooldowns, shields and item buffs are no longer refilled by switching, and Switch triggers Gilded Aegis at most every 4 seconds.
+- New look for the Nightstalker's turret: a low ballista on four clawed legs.
+
 ## 2.0.2
 
 - The Summoner's Empathy Cores give one red and one green probe. With Artifact of Swarms they gave four.

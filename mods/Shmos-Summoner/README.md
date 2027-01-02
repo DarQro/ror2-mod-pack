@@ -25,13 +25,13 @@ Everyone in a multiplayer lobby needs the mod.
 | Detonation | **Corpse Burst** (kills explode, and can chain) or **Soul Nova** (a pulse around you both every 4 seconds) |
 | Primary | **Spirit Bolt**, or **Wisp Swarm** (three homing wisps; hold to charge a beam). Both send your follower after whatever you hit. |
 | Secondary | **Signature** (see below) or **Vanquish** (they strike where you aim) |
-| Utility | **Switch** to the next follower |
+| Utility | **Switch** to the next follower (1 s cooldown) |
 | Special | **Cataclysm** (see below) or **All Hands** (all three fight at once for 8 seconds, 30 s cooldown) |
 
 | | Signature | Cataclysm |
 | --- | --- | --- |
 | **Vanguard** | Leaps to your side and raises a shield for 6 seconds. Nothing outside can hurt anyone inside, and nearby enemies are taunted. | Crashes down from the sky |
-| **Arcanist** | Changes to her next element and casts its burst where you aim | Meteors, a blizzard, a thunderstorm or a roaming tornado |
+| **Arcanist** | Changes to her next element (1 s cooldown) | Meteors, a blizzard, a thunderstorm or a roaming tornado |
 | **Nightstalker** | Sets up a crossbow turret with poisoned bolts. Stays until you switch. | Leaps into the crowd and spins, firing at everything |
 
 | Element | Bolt | Burst |
